@@ -146,6 +146,27 @@
     if (lw === "y") return true;
     return false;
   };
+  // Monosílabos ÁTONOS que empiezan por vocal: artículos, la preposición «en»,
+  // conjunciones y el auxiliar «haber». No llevan acento de intensidad, así que
+  // su sinalefa no es «violenta» aunque el silabeo los dé como tónicos (todo
+  // monosílabo lo es por defecto). Los acentuados (él, ésta…) sí son tónicos.
+  const MONOS_ATONOS = new Set(["a", "e", "o", "u", "y", "en", "el", "al", "un", "os", "ha", "he", "han", "has"]);
+  // ¿la palabra EMPIEZA por su vocal tónica? (oro → ó-ro, huye → hú-ye, alma →
+  // ál-ma). La sinalefa que cae sobre una tónica es «violenta»: ante vocal
+  // tónica lo habitual es el hiato, sobre todo si hacer la sinalefa daría un
+  // cómputo distinto al del resto del poema (Quilis). Se usa para avisar y
+  // proponer el corte, no para deshacer la sinalefa por defecto.
+  function startsTonic(w) {
+    if (!startsVowel(w)) return false;
+    if (MONOS_ATONOS.has(w.toLowerCase())) return false;
+    const s = syllabify(w);
+    return tonicIndex(s) === 0;
+  }
+  // La conjunción «y» entre dos vocales suena como consonante /ʝ/: no hace
+  // sinalefa con la palabra de delante, solo con la de detrás («ro-sa-ya-zu-
+  // ce-na»). No afecta a la «y» a principio de verso ni tras consonante (ahí
+  // sí liga hacia atrás), ni a «e/o/u» copulativas (que son vocales y sí ligan).
+  const esYConsonante = w => w === "y" || w === "Y";
 
   // vocal nuclear de una sílaba (tónica del diptongo / abierta / débil)
   function nucleusVowel(syll) {
@@ -278,12 +299,21 @@
     let natural = 0;
     words.forEach(w => { w.sylls = syllabify(w.text); natural += w.sylls.length; });
 
-    // sinalefas entre palabras adyacentes
+    // sinalefas entre palabras adyacentes.
+    // sinTonic[k] = la sinalefa k cae sobre la vocal tónica de la palabra
+    // siguiente (sinalefa «violenta»): el motor la cuenta igual, pero la marca
+    // y propone el hiato, que es lo habitual ante tónica.
     const sinalefa = new Array(words.length - 1).fill(false);
+    const sinTonic = new Array(words.length - 1).fill(false);
     let sinCount = 0;
     for (let k = 0; k < words.length - 1; k++) {
+      // «y» consonántica entre vocales: rompe la sinalefa con la palabra previa
+      // (la de delante liga hacia la «y», no al revés).
+      if (esYConsonante(words[k + 1].text) &&
+          k + 2 < words.length && startsVowel(words[k + 2].text)) continue;
       if (endsVowel(words[k].text) && startsVowel(words[k + 1].text)) {
         sinalefa[k] = true; sinCount++;
+        if (startsTonic(words[k + 1].text)) sinTonic[k] = true;
       }
     }
 
@@ -293,7 +323,7 @@
     const hasHiato = words.some(w => wordHasHiato(w.sylls));
     const hasDiphthong = words.some(w => wordHasDiphthong(w.sylls));
 
-    return { raw, words, sinalefa, metric, natural, sinCount, adj, hasHiato, hasDiphthong, keys: rhymeKeys(last.text) };
+    return { raw, words, sinalefa, sinTonic, metric, natural, sinCount, adj, hasHiato, hasDiphthong, keys: rhymeKeys(last.text) };
   }
 
   /* ============================================================
@@ -334,6 +364,24 @@
   // pantalla; el informe exportado conserva el texto pelado.
   const destacar = s => s.replace(/\*([^*]+)\*/g, "<b>$1</b>");
 
+  // ¿tiene el verso una sinalefa (aún sin cortar) que cae sobre vocal tónica?
+  // Ante vocal tónica lo habitual es el hiato, sobre todo si la sinalefa daría
+  // un cómputo distinto al del resto, así que conviene avisar y proponer el corte.
+  function tieneSinalefaTonica(a) {
+    for (let i = 0; i < a.sinalefa.length; i++)
+      if (a.sinalefa[i] && a.sinTonic[i] && !manualBreaks.has(lineKey(a) + "|" + i)) return true;
+    return false;
+  }
+  // ¿la sinalefa aún sin cortar liga con una palabra que empieza por h-? En los
+  // clásicos esa h solía ser aspirada (hermosa, hacer < facere) y pedía hiato.
+  function tieneSinalefaHAspirada(a) {
+    for (let i = 0; i < a.sinalefa.length; i++) {
+      if (!a.sinalefa[i] || manualBreaks.has(lineKey(a) + "|" + i)) continue;
+      if ((a.words[i + 1].text[0] || "").toLowerCase() === "h") return true;
+    }
+    return false;
+  }
+
   // Nota de licencia de un verso que no cuadra con el metro dominante.
   // `ui` es lo que se pinta; `txt` es la variante para el informe en texto, que
   // evita hablar de clics porque en un archivo no significan nada.
@@ -348,8 +396,13 @@
     let ui, txt;
     if (diff === 1 && a.hasHiato) ui = txt = "funde un hiato (*sinéresis*) para " + domMeter;
     else if (diff === -1 && a.sinCount > broken) {
-      ui = "corta una sinalefa (clic en *‿*) para " + domMeter;
-      txt = "corta una sinalefa (*dialefa*) para " + domMeter;
+      // Si la sinalefa que sobra cae en vocal tónica, o liga con h- (aspirada en
+      // los clásicos), se dice: en esos casos el hiato es lo esperable.
+      const motivo = tieneSinalefaTonica(a) ? " (ante vocal *tónica*, donde el hiato es lo normal)"
+                   : tieneSinalefaHAspirada(a) ? " (¿*h aspirada*? en los clásicos pedía hiato)"
+                   : "";
+      ui = "corta una sinalefa (clic en *‿*) para " + domMeter + motivo;
+      txt = "corta una sinalefa (*dialefa*) para " + domMeter + motivo;
     }
     else if (diff === -1 && a.hasDiphthong) ui = txt = "abre un diptongo (*diéresis*) para " + domMeter;
     else ui = txt = "se aparta del metro (" + domMeter + ")";
@@ -359,10 +412,20 @@
 
   // Nota de un verso en un poema de alejandrinos: comprueba el 7 + 7. Calla
   // cuando ambos hemistiquios miden 7 (verso correcto); si no, dice cuánto mide
-  // cada mitad para que el poeta sepa dónde ajustar la cesura.
-  function notaHemistiquio(m1, m2) {
+  // cada mitad y, si se puede, propone cortar una sinalefa del hemistiquio corto
+  // (p. ej. «de‿oro» ante la ó tónica) para llegar a 7.
+  function notaHemistiquio(m1, m2, a, b1, b2) {
     if (m1 === 7 && m2 === 7) return null;
-    const t = "△ hemistiquios *" + m1 + "* + *" + m2 + "* — el alejandrino pide 7 + 7";
+    const k = a.hemi.k;
+    const hayCorte = (lo, hi) => {
+      for (let i = lo; i < hi; i++)
+        if (a.sinalefa[i] && !manualBreaks.has(lineKey(a) + "|" + i)) return true;
+      return false;
+    };
+    let sug = "";
+    if (m1 === 6 && hayCorte(0, k)) sug = " — el 1.er hemistiquio llega a 7 cortando una sinalefa";
+    else if (m2 === 6 && hayCorte(k + 1, a.sinalefa.length)) sug = " — el 2.º hemistiquio llega a 7 cortando una sinalefa";
+    const t = "△ hemistiquios *" + m1 + "* + *" + m2 + "* — el alejandrino pide 7 + 7" + sug;
     return { ok: false, ui: t, txt: t };
   }
 
@@ -390,14 +453,23 @@
         const gap = a.raw.substring(a.words[i].end, a.words[i + 1].start);
         if (caesuraK != null && i === caesuraK) {
           // La cesura impone hiato: rompe cualquier sinalefa en la pausa. Se
-          // pinta ‖ (conservando la puntuación del original) y no admite clic.
-          html += esc(gap.replace(/\s+$/, "")) +
-            ' <span class="caesura" title="Cesura del alejandrino — la sinalefa no la cruza (hiato)">‖</span> ';
+          // pinta ‖ conservando la puntuación, pero la de APERTURA (¿ ¡ « ( “ ‘)
+          // pertenece al 2.º hemistiquio y debe ir TRAS la ‖, no quedarse en el
+          // primero: «triste... ‖ ¿qué tendrá», no «triste... ¿ ‖ qué tendrá».
+          const apRe = /[¿¡«("“‘]+\s*$/;
+          const apert = (gap.match(apRe) || [""])[0].trimEnd();
+          const previo = gap.slice(0, gap.length - (gap.match(apRe) || [""])[0].length).replace(/\s+$/, "");
+          html += esc(previo) +
+            ' <span class="caesura" title="Cesura del alejandrino — la sinalefa no la cruza (hiato)">‖</span> ' +
+            esc(apert);
         } else if (a.sinalefa[i]) {
           const broken = manualBreaks.has(lineKey(a) + "|" + i);
+          const tonica = a.sinTonic[i] && !broken;   // sinalefa «violenta» ante tónica
           html += esc(gap.replace(/\s/, "")) +
-            '<button class="tie' + (broken ? ' broken' : '') + '" data-id="' + li + '_' + i + '" type="button" ' +
-            'title="' + (broken ? 'Sinalefa cortada (dialefa) — clic para unir' : 'Sinalefa — clic para cortarla (dialefa, +1 sílaba)') + '">' +
+            '<button class="tie' + (broken ? ' broken' : (tonica ? ' tonic' : '')) + '" data-id="' + li + '_' + i + '" type="button" ' +
+            'title="' + (broken ? 'Sinalefa cortada (dialefa) — clic para unir'
+                        : tonica ? 'Sinalefa ante vocal tónica: el hiato suele preferirse — clic para cortarla (dialefa, +1 sílaba)'
+                        : 'Sinalefa — clic para cortarla (dialefa, +1 sílaba)') + '">' +
             (broken ? '|' : '‿') + '</button>';
         } else {
           html += esc(gap);
@@ -428,12 +500,35 @@
 
     // medida efectiva del verso: en alejandrinos, la suma de los dos
     // hemistiquios (que ya cuenta la cesura); en el resto, la medida de bloque.
-    const lineMetric = a => (alejandrino && a.hemi) ? a.hemi.m1 + a.hemi.m2 : a.metric;
+    // SIEMPRE incluye las dialefas que el lector ha cortado a mano, para que la
+    // cabecera (metro dominante y %) y los avisos se recalculen igual que el
+    // margen de cada verso cuando se corta una sinalefa.
+    const lineMetric = a => ((alejandrino && a.hemi) ? a.hemi.m1 + a.hemi.m2 : a.metric) + brokenCount(a);
 
-    // metro dominante (moda) sobre el conteo natural; en alejandrinos, 14 fijo.
-    const domMeter = active.length ? (alejandrino ? 14 : mode(active.map(a => a.metric))) : null;
+    // metro dominante (moda) sobre la medida efectiva; en alejandrinos, 14 fijo.
+    const domMeter = active.length ? (alejandrino ? 14 : modeCanon(active.map(lineMetric))) : null;
     const best = domMeter != null ? active.filter(a => lineMetric(a) === domMeter).length : 0;
     const regular = active.length ? best / active.length >= 0.5 : false;
+
+    // ---- forma: se detecta sobre una vista AJUSTADA por licencias (si el poema
+    // es regular) e incluyendo las dialefas que el lector haya cortado a mano. ----
+    const adjView = analyzed.map(a => {
+      if (!a) return null;
+      const base = lineMetric(a);                       // cruda + dialefas manuales
+      if (alejandrino && a.hemi) return Object.assign({}, a, { metric: base });
+      // Con dialefas a mano respetamos el cómputo del lector; si no, el poema
+      // regular corrige cada verso ±1 con una licencia cuando hay candidato.
+      const fit = (regular && brokenCount(a) === 0) ? fitToMeter(a, domMeter) : { metric: base };
+      return Object.assign({}, a, { metric: fit.metric });
+    });
+    const forma = active.length ? detectForm(adjView.filter(Boolean), groupStanzas(adjView)) : "—";
+    // Formas HETEROMÉTRICAS por definición (mezclan dos medidas con un patrón
+    // fijo): no tienen un «metro dominante» único contra el que medir desvíos,
+    // así que no se marca como «fuera de metro» el verso corto/largo estructural.
+    const heteroMetros =
+      /pie quebrado|manrique/i.test(forma) ? [8, 4] :
+      /lira|silva|madrigal|estancia/i.test(forma) ? [7, 11] : null;
+    const heteroForm = !!heteroMetros;
 
     // esquema de rima: elegir consonante vs asonante por nº de coincidencias
     function lettering(kind) {
@@ -471,7 +566,14 @@
     setChip("s-lines", vacio ? "0" : String(active.length), vacio);
     document.getElementById("s-lines-sub").textContent = active.length ? "analizados" : " ";
 
-    if (domMeter != null) {
+    if (domMeter != null && heteroForm) {
+      // Metro mixto: se nombran las dos medidas propias de la forma, sin
+      // porcentaje, porque alternarlas ES la forma (lira, silva, copla de pie
+      // quebrado…); no hay un metro único contra el que medir desvíos.
+      const [mA, mB] = heteroMetros;
+      setChip("s-meter", cap(verseName(mA)) + " y " + verseName(mB), false);
+      document.getElementById("s-meter-sub").textContent = "metro mixto · propio de la forma";
+    } else if (domMeter != null) {
       setChip("s-meter", cap(verseName(domMeter)), false);
       const pct = Math.round((best / active.length) * 100);
       const clase = domMeter <= 8 ? "arte menor" : "arte mayor";
@@ -488,14 +590,7 @@
     syllBtn.disabled = vacio;
     rimasBtn.disabled = vacio;
 
-    // ---- forma: se detecta sobre una vista AJUSTADA por licencias (si el poema es regular) ----
-    const adjView = analyzed.map(a => {
-      if (!a) return null;
-      if (alejandrino && a.hemi) return Object.assign({}, a, { metric: a.hemi.m1 + a.hemi.m2 });
-      const fit = regular ? fitToMeter(a, domMeter) : { metric: a.metric, license: null };
-      return Object.assign({}, a, { metric: fit.metric });
-    });
-    const forma = active.length ? detectForm(adjView.filter(Boolean), groupStanzas(adjView)) : "—";
+    // ---- forma (ya detectada arriba) ----
     const formaSlug = formaToSlug(forma);
     const sForm = document.getElementById("s-form");
     if (formaSlug) { sForm.innerHTML = '<a class="tm-forma-link" href="/tipos/' + formaSlug + '/">' + esc(forma) + '</a>'; sForm.classList.remove("is-empty"); }
@@ -531,12 +626,22 @@
         dispM = m1 + m2;
         caesuraK = a.hemi.k;
         caesuraFits = !!a.sinalefa[a.hemi.k];   // la cesura rescató una sinalefa
-        nota = notaHemistiquio(m1, m2);
+        nota = notaHemistiquio(m1, m2, a, b1, broken - b1);
       } else {
         dispM = a.metric + broken;              // dialefas del usuario suman +1 cada una
-        nota = notaVerso(a, dispM, domMeter, broken);
+        // En formas heterométricas no hay un metro único: si el verso ya es una
+        // de las medidas de la forma (7 u 11 en la lira), no se marca; si se
+        // queda cerca, se compara contra la medida de la forma MÁS PRÓXIMA (un
+        // verso de 10 en una lira apunta a 11, no al 7 dominante), no al global.
+        let metaForma = domMeter;
+        if (heteroForm) {
+          metaForma = heteroMetros.indexOf(dispM) !== -1 ? null :
+            heteroMetros.reduce((b, x) => Math.abs(x - dispM) < Math.abs(b - dispM) ? x : b);
+        }
+        nota = notaVerso(a, dispM, metaForma, broken);
       }
-      const off = domMeter != null && dispM !== domMeter;
+      const off = domMeter != null && dispM !== domMeter &&
+                  !(heteroForm && heteroMetros.indexOf(dispM) !== -1);
       const fitted = !off && (alejandrino ? caesuraFits : broken > 0);
       const ll = lineLetters[idx];
       const letra = ll && ll.letter !== "–" ? (ll.mayor ? ll.letter : ll.letter.toLowerCase()) : "·";
@@ -610,6 +715,26 @@
      DETECTOR DE FORMAS — empareja contra el catálogo de El Poemario
      ============================================================ */
   function mode(arr) { const f = {}; let b = -1, r = arr[0]; for (const x of arr) { f[x] = (f[x] || 0) + 1; if (f[x] > b) { b = f[x]; r = x; } } return r; }
+  // Como mode(), pero el empate se rompe hacia el metro canónico: ante tantos
+  // versos de 10 como de 11 se prefiere el endecasílabo (y el octosílabo), que
+  // son los pilares del castellano —un cómputo corto suele venir de una sinalefa
+  // de más, no de un decasílabo real—. Solo para la CABECERA (metro dominante);
+  // la detección de formas sigue usando mode() para no alterar su umbral.
+  const METER_RANK = { 11: 6, 8: 5, 7: 4, 14: 3, 12: 2, 10: 1 };
+  function modeCanon(arr) {
+    const f = {};
+    for (const x of arr) f[x] = (f[x] || 0) + 1;
+    let best = null, bestCount = -1;
+    for (const x of arr) {
+      const c = f[x];
+      if (c > bestCount) { best = x; bestCount = c; continue; }
+      if (c === bestCount && x !== best) {
+        const rx = METER_RANK[x] || 0, rb = METER_RANK[best] || 0;
+        if (rx > rb || (rx === rb && x > best)) best = x;
+      }
+    }
+    return best;
+  }
   function eqArr(a, b) { return a.length === b.length && a.every((x, i) => x === b[i]); }
   function schemeOf(lines, kind) { const o = {}; let n = 0, s = ""; for (const a of lines) { const k = a.keys[kind]; if (!(k in o)) o[k] = n++; s += String.fromCharCode(97 + (o[k] % 26)); } return s; }
   const asonLabel = a => a.keys.ason.split("").join("-");
@@ -660,7 +785,14 @@
       if (frac(11) >= 0.75) return "Quinteto";
       if (frac(8) >= 0.75) return "Quintilla";
     }
-    if (n === 6) return mayor ? "Sexteto" : "Sextilla";
+    if (n === 6) {
+      // Copla de pie quebrado (manriqueña): 8-8-4 · 8-8-4, con los dos pies
+      // quebrados (3.º y 6.º) rimando entre sí. Se reconoce antes que la
+      // sextilla genérica para no llamar «fuera de metro» a los quebrados.
+      const quebrada = m[2] <= 5 && m[5] <= 5 && [0, 1, 3, 4].every(i => m[i] >= 7 && m[i] <= 8);
+      if (quebrada && cons[2] === cons[5]) return "Copla de pie quebrado";
+      return mayor ? "Sexteto" : "Sextilla";
+    }
     if (n === 8 && frac(11) >= 0.75 && cons === "abababcc") return "Octava real";
     if (n === 10 && frac(8) >= 0.75 && cons === "abbaaccddc") return "Décima";
     return null;
@@ -674,6 +806,14 @@
     if (pares.length < 2) return null;
     if (new Set(pares.map(a => a.keys.ason)).size !== 1) return null;
     if (impares.length > 1 && new Set(impares.map(a => a.keys.cons)).size === 1) return null;
+    // El romance es ISOMÉTRICO. Se rechaza solo si hay un verso par
+    // SISTEMÁTICAMENTE más corto (≥3 sílabas menos que el dominante) en una
+    // fracción apreciable: eso es heterometría estrófica —la rima LIII de
+    // Bécquer es 11-11-11-7— y no un romance. El ruido de conteo de ±1 sílaba
+    // de un romance real no lo activa, así que no mutila los romances del corpus.
+    const medidaPar = mode(pares.map(a => a.metric));
+    const cortosSist = pares.filter(a => medidaPar - a.metric >= 3).length / pares.length;
+    if (cortosSist >= 0.25) return null;
     const lab = asonLabel(pares[0]);
     if (active.length === 4 && frac(8) >= 0.7) return "Copla (asonante " + lab + ")";
     if (frac(8) >= 0.7) return "Romance (asonante " + lab + ")";
