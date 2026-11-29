@@ -277,6 +277,9 @@ const tiposConFicha = [...new Set(poemasPublicados.map((p) => p.data.tipo))].sor
   }
   .taller-metrico .tie:hover { color: var(--oro); background: var(--hover-tint); }
   .taller-metrico .tie.broken { color: var(--granate); opacity: .9; font-weight: 600; }
+  /* sinalefa «violenta» ante vocal tónica: se marca con un subrayado punteado
+     porque ahí el hiato suele preferirse; sigue siendo un clic para cortarla. */
+  .taller-metrico .tie.tonic { text-decoration: underline dotted var(--granate); text-underline-offset: 3px; }
 
   /* signo de cesura del alejandrino (‖): hiato obligado, no es interactivo */
   .taller-metrico .caesura {

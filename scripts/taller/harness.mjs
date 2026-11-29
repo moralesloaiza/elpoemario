@@ -26,6 +26,7 @@ function elemento(id) {
     getAttribute: () => '',
     setAttribute() {},
     addEventListener() {},
+    querySelector: () => null,
     querySelectorAll: () => [],
   };
 }
