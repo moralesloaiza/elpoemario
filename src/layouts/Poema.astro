@@ -14,6 +14,7 @@ import TarjetaCita from '../components/TarjetaCita.astro';
 import { getImage } from 'astro:assets';
 
 import { buildPoemaJsonLd } from '../utils/jsonld';
+import { tituloPoema, descripcionPoema } from '../utils/seo';
 import { parseMarkdownField } from '../utils/markdown';
 import {
   TIPOS_DISPLAY,
@@ -133,7 +134,10 @@ const rotuloNota = esCuradorAutor ? 'Nota del autor' : `Nota de ${curador}`;
 const bodyClass = tipo === 'prosa-poetica' ? 'prose' : 'prose prose--verso';
 
 // Description for <Base>.
-const descripcion = resumen ?? `Poema de ${autor.data.nombre}, en El Poemario.`;
+const descripcion = descripcionPoema(resumen, autor.id, autor.data.nombre);
+
+// <title> con el patrón de búsqueda «[Título], de [Autor]» (ver utils/seo).
+const tituloPagina = tituloPoema(titulo, autor.id, autor.data.nombre);
 
 // URL canónica absoluta para compartir (misma forma con barra final que usa
 // Base para el canonical y el sitemap).
@@ -178,7 +182,7 @@ const siguiente = siguienteEntry
   : null;
 ---
 
-<Base titulo={`${titulo} · El Poemario`} descripcion={descripcion} heroInmersivo={!!ilustracion} imagen={ilustracion} imagenAlt={`Ilustración de «${titulo}»`} ogTipo="article">
+<Base titulo={tituloPagina} descripcion={descripcion} heroInmersivo={!!ilustracion} imagen={ilustracion} imagenAlt={`Ilustración de «${titulo}»`} ogTipo="article">
   <JsonLd slot="head" data={jsonLd} />
 
   {ilustracion && (

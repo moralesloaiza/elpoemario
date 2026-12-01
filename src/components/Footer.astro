@@ -36,6 +36,13 @@ const grupos = [
       { href: '/buscar/', texto: 'Buscar' },
     ],
   },
+  {
+    // Enlace al portal hermano (también ayuda a que Google relacione ambos sitios).
+    rotulo: 'Portal hermano',
+    enlaces: [
+      { href: 'https://elfabulario.com/', texto: 'El Fabulario', titulo: 'El Fabulario: fábulas clásicas en español' },
+    ],
+  },
 ];
 ---
 
@@ -53,7 +60,7 @@ const grupos = [
             <p class="footer-rotulo" id={`footer-grupo-${i}`}>{grupo.rotulo}</p>
             <ul class="footer-lista" aria-labelledby={`footer-grupo-${i}`}>
               {grupo.enlaces.map((enlace) => (
-                <li><a href={enlace.href}>{enlace.texto}</a></li>
+                <li><a href={enlace.href} title={'titulo' in enlace ? enlace.titulo : undefined}>{enlace.texto}</a></li>
               ))}
             </ul>
           </div>
