@@ -13,7 +13,7 @@ import Compartir from '../components/Compartir.astro';
 import TarjetaCita from '../components/TarjetaCita.astro';
 import { getImage } from 'astro:assets';
 
-import { buildPoemaJsonLd } from '../utils/jsonld';
+import { buildPoemaJsonLd, buildBreadcrumbJsonLd } from '../utils/jsonld';
 import { tituloPoema, descripcionPoema } from '../utils/seo';
 import { parseMarkdownField } from '../utils/markdown';
 import {
@@ -78,6 +78,15 @@ if (traductorRef && !traductor) {
 // JSON-LD for the Poem entity.
 const site = Astro.site!;
 const jsonLd = buildPoemaJsonLd(props as Props, autor, traductor, site);
+// Migas de pan: Inicio › Poemas › [Título] (como en las fichas de autor).
+const breadcrumbLd = buildBreadcrumbJsonLd(
+  [
+    { name: 'Inicio', path: '/' },
+    { name: 'Poemas', path: '/poemas/' },
+    { name: titulo, path: `/poemas/${id}/` },
+  ],
+  site,
+);
 
 // ── Ficha de 4 columnas (handoff): Forma · Movimiento · Siglo · País ────────
 // Cada celda enlaza a su faceta cuando existe (preserva la navegación que antes
@@ -184,6 +193,7 @@ const siguiente = siguienteEntry
 
 <Base titulo={tituloPagina} descripcion={descripcion} heroInmersivo={!!ilustracion} imagen={ilustracion} imagenAlt={`Ilustración de «${titulo}»`} ogTipo="article">
   <JsonLd slot="head" data={jsonLd} />
+  <JsonLd slot="head" data={breadcrumbLd} />
 
   {ilustracion && (
     <HeroInmersivo slot="hero" imagen={ilustracion} foco={foco} align="center">
