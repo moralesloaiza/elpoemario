@@ -1,0 +1,6 @@
+# robots.txt for elpoemario.com
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://elpoemario.com/sitemap-index.xml

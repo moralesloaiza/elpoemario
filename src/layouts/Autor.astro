@@ -11,6 +11,7 @@ import PoemaCard from '../components/PoemaCard.astro';
 import { FOCO_RETRATO } from '../consts';
 import { buildAutorJsonLd, buildBreadcrumbJsonLd } from '../utils/jsonld';
 import { paisASlug } from '../utils/taxonomia';
+import { tituloAutor, descripcionAutor } from '../utils/seo';
 
 // Receives the author's frontmatter spread plus its id (slug). Same
 // pattern as Poema.astro.
@@ -93,10 +94,11 @@ const headingPoemas =
       ? '1 poema en El Poemario'
       : `${poemasDelAutor.length} poemas en El Poemario`;
 
-const descripcionMeta = `Poemas de ${nombre}, en El Poemario.`;
+const descripcionMeta = descripcionAutor(nombre, props.descripcion, poemasDelAutor.length);
+const tituloPagina = tituloAutor(id, nombre, poemasDelAutor.length);
 ---
 
-<Base titulo={`${nombre} · El Poemario`} descripcion={descripcionMeta} heroInmersivo={conHero}>
+<Base titulo={tituloPagina} descripcion={descripcionMeta} heroInmersivo={conHero}>
   <JsonLd slot="head" data={personLd} />
   <JsonLd slot="head" data={breadcrumbLd} />
 
