@@ -71,7 +71,7 @@ de amor y “ven” la voz de su mirada.
 que fuera nave de viajarle el sueño
 con lira marinera,
 de la sonrisa al ceño,
-del hondo gozo al llano ribereño.
+del hondo gozo al llanto ribereño.
 
    Patrón margariteño,
 cuidara yo del rumbo y del garete
@@ -92,7 +92,7 @@ como en lento disparo:
 luna y girando, giraluz del faro.
 
    Camino sin reparo
-del mar, jerusalén con barcarola,
+del mar, Jerusalén con barcarola,
 vivir al desamparo;
 y al morir, enarbola
 dos cruces el calvario de la ola.
@@ -158,7 +158,7 @@ dos y dos, pasitrote y pasollano.
    Amor de ciudadano
 con ciudadana, como Dios lo quiere,
 de Código y cristiano,
-con El que la prospere
+con Él que la prospere
 y Ella que cante que el amor no muere.
 
 ### V
