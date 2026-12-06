@@ -10,7 +10,7 @@ descripcion: Cómo proponer y publicar poemas en El Poemario.
 
 **Por correo.** No necesitas ninguna cuenta. Envíanos el poema a [contacto@elpoemario.com](mailto:contacto@elpoemario.com) con su título, su autor y, si es un clásico, la edición de la que procede. Lo revisamos y, si encaja en la antología, nos encargamos de publicarlo.
 
-**Desde el panel editorial.** Si prefieres publicar tú mismo, sigue los pasos de esta página.
+**Desde el panel editorial.** Si prefieres publicar por tu cuenta, sigue los pasos de esta página.
 
 ## Antes de empezar
 
