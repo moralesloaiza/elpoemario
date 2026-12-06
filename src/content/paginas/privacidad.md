@@ -10,7 +10,7 @@ descripcion: Cómo trata El Poemario los datos personales de quienes nos leen, n
 
 ## Quién es el responsable
 
-Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Montreal (Quebec, Canadá). También es la persona responsable de la protección de los datos personales. Para cualquier asunto de privacidad, escríbenos a [contacto@elpoemario.com](mailto:contacto@elpoemario.com).
+Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Montreal (Quebec, Canadá), es el responsable del tratamiento y también el responsable de la protección de la información personal (*responsable de la protection des renseignements personnels*, según la ley de Quebec). Para cualquier asunto de privacidad, escríbele a [contacto@elpoemario.com](mailto:contacto@elpoemario.com).
 
 ## Qué datos tratamos
 
