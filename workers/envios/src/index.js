@@ -54,15 +54,22 @@ const trocear76 = (s) => s.match(/.{1,76}/g)?.join('\r\n') ?? '';
 
 async function verificarTurnstile(token, ip, secreto) {
   const datos = new FormData();
-  datos.append('secret', secreto);
+  datos.append('secret', (secreto || '').trim());
   datos.append('response', token);
   if (ip) datos.append('remoteip', ip);
   const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
     method: 'POST',
     body: datos,
   });
-  if (!r.ok) return false;
+  if (!r.ok) {
+    console.error('Turnstile: siteverify respondió', r.status);
+    return false;
+  }
   const res = await r.json();
+  if (res.success !== true) {
+    // Solo códigos de error y nombre de host: nunca el token ni la clave.
+    console.error('Turnstile rechazado:', JSON.stringify(res['error-codes']), 'host:', res.hostname);
+  }
   return res.success === true;
 }
 
