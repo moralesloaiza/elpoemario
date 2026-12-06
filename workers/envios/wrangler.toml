@@ -1,0 +1,29 @@
+# Worker que recibe el formulario /colaborar/enviar/ y lo reenvía por correo
+# al buzón del equipo. Vive aparte del sitio porque Cloudflare Pages Functions
+# no admite el binding send_email; un Worker en la misma zona sí.
+name = "elpoemario-envios"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Sin subdominio *.workers.dev: solo responde en la ruta de abajo.
+workers_dev = false
+
+# Misma origen que el sitio (sin CORS). La ruta de Worker tiene prioridad
+# sobre Pages en esta ruta concreta; el resto del dominio lo sigue sirviendo Pages.
+routes = [
+  { pattern = "elpoemario.com/api/envios", zone_name = "elpoemario.com" }
+]
+
+# Envío por Email Routing (gratis, solo a direcciones de destino verificadas).
+# El destinatario real se fija con el secreto DESTINO (no se publica aquí).
+[[send_email]]
+name = "CORREO"
+
+[vars]
+SITE_URL = "https://elpoemario.com"
+# Remitente: cualquier dirección del dominio con Email Routing activo.
+REMITENTE = "formulario@elpoemario.com"
+
+# Secretos (wrangler secret put …):
+#   TURNSTILE_SECRET  clave secreta del widget Turnstile
+#   DESTINO           dirección de destino verificada en Email Routing

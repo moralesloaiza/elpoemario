@@ -1,0 +1,71 @@
+---
+rotulo: ""
+titulo: Política de privacidad
+subtitulo: Qué datos tratamos y por qué
+descripcion: Cómo trata El Poemario los datos personales de quienes nos leen, nos escriben o nos envían textos.
+---
+*El Poemario* es una antología de poesía sin publicidad ni cuentas de usuario. Tratamos muy pocos datos personales, y solo para lo que se explica aquí.
+
+*Última actualización: 6 de diciembre de 2026.*
+
+## Quién es el responsable
+
+Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Montreal (Quebec, Canadá). También es la persona responsable de la protección de los datos personales. Para cualquier asunto de privacidad, escríbenos a [contacto@elpoemario.com](mailto:contacto@elpoemario.com).
+
+## Qué datos tratamos
+
+**Si nos envías un texto con el formulario.** Tu nombre, tu correo, el texto y los datos que lo acompañan (título, autor, procedencia, firma y la nota opcional). El formulario no los guarda en ninguna base de datos: nos llegan como un correo a nuestro buzón.
+
+**Si nos escribes por correo.** Tu dirección y lo que nos cuentes en el mensaje. Lo mismo vale para las cartas que preparas desde [Contacto](/correspondencia/), que se envían desde tu propio programa de correo.
+
+**Si colaboras desde el panel editorial.** Tu usuario de GitHub y la firma con la que publicas. Si firmas con seudónimo, guardamos tu nombre real de forma privada, solo para fines de atribución y derechos.
+
+**Al visitar el sitio.** Nuestro proveedor de alojamiento, Cloudflare, procesa datos técnicos como la dirección IP para servir las páginas y protegerlas de ataques. Para contar visitas usamos Cloudflare Web Analytics, que no usa *cookies* ni te sigue entre sitios. En el formulario usamos Cloudflare Turnstile, que examina señales técnicas del navegador para distinguir personas de robots.
+
+## Para qué los usamos
+
+- Leer y valorar el texto que nos envías y, si encaja en la antología, publicarlo.
+- Responderte, tanto si lo publicamos como si no.
+- Mantener el sitio seguro y saber, de forma agregada, cuántas visitas recibe.
+
+Nunca vendemos ni cedemos tus datos, ni los usamos para enviarte publicidad.
+
+## Con qué base legal
+
+Tratamos los datos del formulario y de tu correo con tu consentimiento, que nos das al marcar la casilla o al escribirnos. Puedes retirarlo cuando quieras, sin que eso afecte a lo que ya hayamos hecho. Los datos técnicos de seguridad y estadística se tratan por nuestro interés legítimo en mantener el sitio en funcionamiento.
+
+## Qué se publica
+
+Si publicamos tu texto, solo aparecen el texto y la firma que elijas. Tu correo nunca se publica.
+
+## Cuánto tiempo los conservamos
+
+- Si no publicamos tu texto, borramos tu envío a los doce meses.
+- Si lo publicamos, conservamos tus datos de contacto mientras el texto siga en la antología, para poder avisarte de cualquier cambio.
+- Los datos técnicos los conserva Cloudflare durante el tiempo que fija su propia política.
+
+## Quién más interviene
+
+- **Cloudflare, Inc.** aloja el sitio, envía el formulario a nuestro buzón y presta los servicios de estadística y Turnstile.
+- **GitHub, Inc.** aloja los textos de la antología y el panel editorial.
+- **Spotify**: algunos poemas incluyen un reproductor de nuestro pódcast. Al cargarse, Spotify puede instalar sus propias *cookies*; consulta su política de privacidad.
+
+Estas empresas pueden tratar los datos fuera de tu país, incluido Estados Unidos. Cloudflare y GitHub se acogen al Marco de Privacidad de Datos UE-EE. UU. y aplican cláusulas contractuales tipo.
+
+## Almacenamiento en tu navegador
+
+El sitio guarda en tu navegador, sin enviarlas a ningún servidor, algunas preferencias: el tema claro u oscuro, el estado de la guía del Taller y, si usas el panel editorial, tu sesión. Puedes borrarlas desde la configuración de tu navegador.
+
+## Tus derechos
+
+Puedes pedirnos acceso a tus datos, su rectificación o su supresión, oponerte a su tratamiento, limitarlo, pedir su portabilidad o retirar tu consentimiento. Escríbenos a [contacto@elpoemario.com](mailto:contacto@elpoemario.com) y te responderemos en un plazo máximo de treinta días.
+
+Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la autoridad de protección de datos de tu país: en la Unión Europea, la de tu país de residencia (en España, la Agencia Española de Protección de Datos); en Quebec, la *Commission d'accès à l'information*; en el resto de Canadá, el *Commissariat à la protection de la vie privée*.
+
+## Menores de edad
+
+Si tienes menos de dieciséis años, pide a tu madre, a tu padre o a tu tutor que nos escriban por ti.
+
+## Cambios en esta política
+
+Si cambiamos esta política, actualizaremos la fecha de arriba. Si el cambio afecta a cómo usamos los datos que ya nos diste, te avisaremos por correo.

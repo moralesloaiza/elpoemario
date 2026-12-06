@@ -3,17 +3,16 @@ import Base from '../layouts/Base.astro';
 import { getPagina } from '../utils/paginas';
 import { render } from 'astro:content';
 
-// Page heading + body come from src/content/paginas/colaborar.md (editable
-// in Decap). External links in the body open in a new tab via the global
-// rehype-external-links plugin. The browser tab <title> stays hardcoded by
-// design (the h1 already contains "El Poemario").
-const pagina = await getPagina('colaborar');
+// Política de privacidad. Encabezado y cuerpo vienen de
+// src/content/paginas/privacidad.md (editable en Decap). Misma maqueta que
+// /colaborar/.
+const pagina = await getPagina('privacidad');
 const { rotulo, titulo, subtitulo, descripcion } = pagina.data;
 const { Content } = await render(pagina);
 ---
 
-<Base titulo="Colaborar · El Poemario" descripcion={descripcion}>
-  <div class="colaborar">
+<Base titulo={`${titulo} · El Poemario`} descripcion={descripcion}>
+  <div class="privacidad">
     <header class="title">
       {rotulo && <p class="rotulo">{rotulo}</p>}
       <h1>{titulo}</h1>
@@ -26,9 +25,6 @@ const { Content } = await render(pagina);
       <Content />
     </section>
 
-    <div class="acciones">
-      <a class="boton-galon" href="mailto:contacto@elpoemario.com">Escribirnos</a>
-    </div>
   </div>
 </Base>
 
@@ -79,10 +75,12 @@ const { Content } = await render(pagina);
     margin-top: var(--space-lg);
     margin-bottom: var(--space-xs);
   }
+  .prose :global(ul),
   .prose :global(ol) {
     margin-bottom: var(--space-md);
     padding-left: 1.5em;
   }
+  .prose :global(ul li),
   .prose :global(ol li) {
     font-family: var(--font-prose);
     font-size: var(--fs-prosa);
@@ -96,32 +94,4 @@ const { Content } = await render(pagina);
     background: var(--bg-elevated);
     border-radius: 3px;
   }
-  .acciones {
-    margin-top: var(--space-xl);
-    text-align: center;
-  }
-  /* CTA primario en tinta solida (handoff): fondo --btn-bg, texto --btn-ink.
-     Hover invierte a contorno; el borde se mantiene para no alterar la caja. */
-  .boton-galon {
-    display: inline-block;
-    font-family: var(--font-meta);
-    font-size: var(--fs-2xs);
-    font-weight: var(--fw-semibold);
-    letter-spacing: var(--ls-wider);
-    text-transform: uppercase;
-    color: var(--btn-ink);
-    background: var(--btn-bg);
-    text-decoration: none;
-    border: 1px solid var(--btn-bg);
-    padding: 0.85em 1.75em;
-    transition: background var(--dur-fast) var(--ease-standard),
-      color var(--dur-fast) var(--ease-standard);
-  }
-  .boton-galon:hover,
-  .boton-galon:focus-visible {
-    background: transparent;
-    color: var(--btn-bg);
-    border-bottom: 1px solid var(--btn-bg);
-  }
-
 </style>

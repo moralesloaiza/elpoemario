@@ -21,3 +21,11 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/elpoemario.oficial/';
 // sitios que renderizan un retrato a toda sangre —la ficha del autor y la
 // portada, cuando el destacado es un autor— y deben coincidir.
 export const FOCO_RETRATO = 15;
+// Clave PÚBLICA (site key) del widget Turnstile del formulario /colaborar/enviar/.
+// La clave secreta va solo en el Worker workers/envios (wrangler secret).
+// El valor de abajo es la clave de PRUEBA de Cloudflare (siempre «pasa» en el
+// navegador, pero el Worker la rechaza): sustituirla por la real antes de publicar.
+export const TURNSTILE_SITE_KEY = '1x00000000000000000000AA';
+
+// Endpoint del Worker que recibe el formulario (misma origen que el sitio).
+export const ENVIOS_ENDPOINT = '/api/envios';
