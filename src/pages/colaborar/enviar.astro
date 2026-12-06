@@ -1,0 +1,397 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE_TITLE, TURNSTILE_SITE_KEY, ENVIOS_ENDPOINT } from '../../consts';
+import { getPagina } from '../../utils/paginas';
+import { render } from 'astro:content';
+
+// Formulario para enviar un poema sin cuenta de GitHub. Lo recibe el Worker
+// workers/envios (ruta /api/envios), que verifica Turnstile y lo reenvía por
+// correo al buzón del equipo. Los textos de cabecera e intro vienen de
+// src/content/paginas/enviar.md (editable en Decap); el formulario es fijo.
+const pagina = await getPagina('enviar');
+const { Content } = await render(pagina);
+---
+
+<Base
+  titulo={`${pagina.data.titulo} · ${SITE_TITLE}`}
+  descripcion={pagina.data.descripcion}
+>
+  <main class="page enviar-poema">
+    <header class="title">
+      {pagina.data.rotulo && <p class="rotulo">{pagina.data.rotulo}</p>}
+      <h1>{pagina.data.titulo}</h1>
+      {pagina.data.subtitulo && <p class="subtitulo">{pagina.data.subtitulo}</p>}
+    </header>
+
+    <div class="divisor" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <section class="prose">
+      <Content />
+    </section>
+
+    <form id="envio-form" class="envio-form" action={ENVIOS_ENDPOINT} method="post" novalidate>
+      <div class="campo">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" name="nombre" required maxlength="120" autocomplete="name" />
+      </div>
+
+      <div class="campo">
+        <label for="correo">Tu correo</label>
+        <input type="email" id="correo" name="correo" required maxlength="254" autocomplete="email" aria-describedby="correo-ayuda" />
+        <small id="correo-ayuda" class="ayuda">Solo para responderte. Nunca lo publicamos.</small>
+      </div>
+
+      <fieldset class="campo">
+        <legend>¿Qué nos envías?</legend>
+        <label class="radio">
+          <input type="radio" name="clase" value="propio" checked />
+          <span>Un poema mío</span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="clase" value="ajeno" />
+          <span>Un poema de otro autor (clásico o de dominio público)</span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="clase" value="otro" />
+          <span>Otro texto (aforismo, dedicatoria…)</span>
+        </label>
+      </fieldset>
+
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="titulo" required maxlength="200" />
+      </div>
+
+      <div class="campo solo-ajeno" hidden>
+        <label for="autor">Autor</label>
+        <input type="text" id="autor" name="autor" maxlength="160" />
+      </div>
+
+      <div class="campo solo-ajeno" hidden>
+        <label for="procedencia">Procedencia <span class="opcional">(opcional)</span></label>
+        <input type="text" id="procedencia" name="procedencia" maxlength="400" aria-describedby="procedencia-ayuda" />
+        <small id="procedencia-ayuda" class="ayuda">Libro, edición o año de donde tomas el texto.</small>
+      </div>
+
+      <div class="campo solo-propio">
+        <label for="firma">Firma para publicar <span class="opcional">(opcional)</span></label>
+        <input type="text" id="firma" name="firma" maxlength="120" aria-describedby="firma-ayuda" />
+        <small id="firma-ayuda" class="ayuda">Tu nombre o un seudónimo. Si lo dejas vacío, usamos tu nombre.</small>
+      </div>
+
+      <div class="campo">
+        <label for="texto">Texto</label>
+        <textarea id="texto" name="texto" rows="14" required maxlength="20000"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="nota">Algo que debamos saber <span class="opcional">(opcional)</span></label>
+        <textarea id="nota" name="nota" rows="4" maxlength="2000" class="corto"></textarea>
+      </div>
+
+      <!-- Trampa antispam: oculta a personas y lectores de pantalla. -->
+      <div class="trampa" aria-hidden="true">
+        <label for="web">No rellenes este campo</label>
+        <input type="text" id="web" name="web" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div class="campo consent">
+        <label class="checkbox">
+          <input type="checkbox" name="derechos" value="si" required />
+          <span>
+            Declaro que el texto es mío o de dominio público, y autorizo a
+            <em>El Poemario</em> a publicarlo con la firma indicada. Enviarlo no
+            garantiza su publicación.
+          </span>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" name="privacidad" value="si" required />
+          <span>
+            He leído la <a href="/privacidad/">política de privacidad</a> y acepto
+            que <em>El Poemario</em> trate mis datos para valorar y, en su caso,
+            publicar el texto.
+          </span>
+        </label>
+      </div>
+
+      <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-language="es" data-theme="auto"></div>
+
+      <div class="actions">
+        <button type="submit" class="enviar">Enviar</button>
+        <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <noscript>
+      <p class="noscript-aviso">
+        Este formulario necesita JavaScript. Si lo tienes desactivado, envíanos
+        el texto a <a href="mailto:contacto@elpoemario.com">contacto@elpoemario.com</a>.
+      </p>
+    </noscript>
+  </main>
+
+  <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script is:inline>
+    (function () {
+      const form = document.getElementById('envio-form');
+      if (!form) return;
+      const estado = document.getElementById('estado');
+      const boton = form.querySelector('button[type="submit"]');
+      const autor = document.getElementById('autor');
+
+      function aplicarClase() {
+        const clase = form.querySelector('input[name="clase"]:checked').value;
+        form.querySelectorAll('.solo-ajeno').forEach((el) => (el.hidden = clase !== 'ajeno'));
+        form.querySelectorAll('.solo-propio').forEach((el) => (el.hidden = clase !== 'propio'));
+        autor.required = clase === 'ajeno';
+      }
+      form.querySelectorAll('input[name="clase"]').forEach((r) => r.addEventListener('change', aplicarClase));
+      aplicarClase();
+
+      function avisar(msg, tipo) {
+        estado.textContent = msg;
+        estado.dataset.tipo = tipo || '';
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        const datos = new FormData(form);
+        if (!datos.get('cf-turnstile-response')) {
+          avisar('Espera a que termine la verificación antirrobots y vuelve a pulsar «Enviar».', 'error');
+          return;
+        }
+        boton.disabled = true;
+        avisar('Enviando…');
+        try {
+          const r = await fetch(form.action, { method: 'POST', body: datos });
+          const res = await r.json().catch(() => ({}));
+          if (r.ok && res.ok) {
+            form.reset();
+            aplicarClase();
+            avisar('Recibido. Gracias: lo leeremos con calma y te escribiremos.', 'ok');
+          } else {
+            avisar(res.error || 'No pudimos enviar tu texto. Inténtalo de nuevo más tarde.', 'error');
+          }
+        } catch (err) {
+          avisar('Sin conexión. Revisa tu red e inténtalo de nuevo.', 'error');
+        } finally {
+          boton.disabled = false;
+          if (window.turnstile) window.turnstile.reset();
+        }
+      });
+    })();
+  </script>
+</Base>
+
+<style>
+  .title {
+    text-align: center;
+    margin-bottom: var(--space-md);
+  }
+  .title h1 {
+    margin: 0;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: var(--fs-3xl);
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text);
+    text-wrap: balance;
+  }
+  .prose {
+    max-width: var(--measure);
+    margin-inline: auto;
+    margin-bottom: var(--space-2xl);
+  }
+  .prose :global(p) {
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    line-height: var(--line-height-body);
+    margin-bottom: var(--space-md);
+    color: var(--text);
+  }
+  .prose :global(a) {
+    color: var(--link);
+  }
+
+  .envio-form {
+    max-width: var(--measure);
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+  }
+  .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35em;
+  }
+  .campo[hidden] {
+    display: none;
+  }
+  .campo > label,
+  .campo > legend {
+    font-family: var(--font-display);
+    font-size: var(--fs-sm);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .campo .opcional {
+    text-transform: none;
+    letter-spacing: normal;
+    font-family: var(--font-body);
+    font-size: 0.95em;
+    color: var(--text-soft);
+    font-style: italic;
+  }
+  .campo .ayuda {
+    font-family: var(--font-body);
+    font-size: 0.95em;
+    font-style: italic;
+    color: var(--text-soft);
+    line-height: var(--line-height-body);
+    margin-top: 0.2em;
+  }
+  .campo input[type='text'],
+  .campo input[type='email'],
+  .campo textarea {
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    padding: 0.75em 0.9em;
+    min-height: 48px;
+    background: var(--bg-elevated);
+    color: var(--text);
+    border: 1.5px solid var(--rule);
+    border-radius: 2px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25);
+    outline-offset: 2px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .campo input:hover,
+  .campo textarea:hover {
+    border-color: var(--oro);
+  }
+  .campo input[type='text']:focus,
+  .campo input[type='email']:focus,
+  .campo textarea:focus {
+    border-color: var(--oro);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15), 0 0 0 3px var(--line);
+    outline: none;
+  }
+  .campo textarea {
+    resize: vertical;
+    min-height: 14em;
+    line-height: var(--line-height-body);
+  }
+  .campo textarea.corto {
+    min-height: 5em;
+  }
+  fieldset.campo {
+    border: 1px solid var(--rule);
+    padding: var(--space-md);
+    border-radius: 2px;
+  }
+  fieldset.campo legend {
+    padding: 0 0.5em;
+  }
+  .campo > .radio,
+  .campo > .checkbox {
+    display: flex;
+    text-transform: none;
+    letter-spacing: normal;
+    gap: 0.7em;
+    align-items: flex-start;
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: var(--line-height-body);
+    cursor: pointer;
+    padding: 0.4em 0;
+    min-height: 44px;
+    color: var(--text);
+  }
+  .radio input,
+  .checkbox input {
+    margin-top: 0.35em;
+    flex-shrink: 0;
+    width: 1.1em;
+    height: 1.1em;
+    cursor: pointer;
+    accent-color: var(--oro);
+  }
+  .checkbox a {
+    color: var(--link);
+  }
+  .consent {
+    padding: var(--space-md);
+    border: 1px dashed var(--rule);
+    border-radius: 2px;
+  }
+  .trampa {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .cf-turnstile {
+    display: flex;
+    justify-content: center;
+  }
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    align-items: center;
+  }
+  .enviar {
+    font-family: var(--font-display);
+    font-size: var(--fs-md);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.85em 2em;
+    min-height: 44px;
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+    border: 1px solid var(--btn-bg);
+    border-radius: 0;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .enviar:hover,
+  .enviar:focus {
+    background: transparent;
+    color: var(--btn-bg);
+  }
+  .enviar:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+  .estado {
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    text-align: center;
+    min-height: 1.5em;
+    margin: 0;
+    color: var(--text-soft);
+  }
+  .estado[data-tipo='ok'] {
+    color: var(--text);
+  }
+  .estado[data-tipo='error'] {
+    color: var(--error);
+  }
+  .noscript-aviso {
+    max-width: var(--measure);
+    margin-inline: auto;
+    margin-top: var(--space-lg);
+    padding: var(--space-md);
+    border: 1px solid var(--error);
+    font-size: var(--fs-md);
+    color: var(--text);
+  }
+</style>

@@ -1,0 +1,169 @@
+// Worker del formulario «Envíanos un poema» (elpoemario.com/api/envios).
+// 1. Acepta solo POST desde elpoemario.com.
+// 2. Valida campos, trampa antispam (honeypot) y el token de Turnstile.
+// 3. Envía un correo de texto plano al equipo con Reply-To del remitente.
+// No guarda nada: los datos solo existen en el correo que llega al buzón.
+import { EmailMessage } from 'cloudflare:email';
+
+const LIMITES = {
+  nombre: 120,
+  correo: 254,
+  titulo: 200,
+  autor: 160,
+  procedencia: 400,
+  firma: 120,
+  texto: 20000,
+  nota: 2000,
+};
+
+const CLASES = {
+  propio: 'Poema propio',
+  ajeno: 'Poema de otro autor',
+  otro: 'Otro texto',
+};
+
+const json = (cuerpo, status = 200) =>
+  new Response(JSON.stringify(cuerpo), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+    },
+  });
+
+const limpiar = (v) =>
+  typeof v === 'string' ? v.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim() : '';
+
+// Las cabeceras no admiten saltos de línea (evita inyección de cabeceras).
+const enLinea = (v) => v.replace(/\s+/g, ' ').trim();
+
+const CORREO_RE = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]{2,}$/;
+
+function b64utf8(texto) {
+  const bytes = new TextEncoder().encode(texto);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) {
+    bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  }
+  return btoa(bin);
+}
+
+const palabraCodificada = (texto) => `=?UTF-8?B?${b64utf8(texto)}?=`;
+
+const trocear76 = (s) => s.match(/.{1,76}/g)?.join('\r\n') ?? '';
+
+async function verificarTurnstile(token, ip, secreto) {
+  const datos = new FormData();
+  datos.append('secret', secreto);
+  datos.append('response', token);
+  if (ip) datos.append('remoteip', ip);
+  const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+    method: 'POST',
+    body: datos,
+  });
+  if (!r.ok) return false;
+  const res = await r.json();
+  return res.success === true;
+}
+
+export default {
+  async fetch(request, env) {
+    if (request.method !== 'POST') {
+      return json({ ok: false, error: 'Método no permitido.' }, 405);
+    }
+
+    const origen = request.headers.get('Origin');
+    if (origen !== env.SITE_URL) {
+      return json({ ok: false, error: 'Origen no permitido.' }, 403);
+    }
+
+    let entrada;
+    try {
+      entrada = await request.formData();
+    } catch {
+      return json({ ok: false, error: 'Solicitud no válida.' }, 400);
+    }
+
+    // Honeypot: los humanos no ven este campo. Si viene relleno, fingimos éxito.
+    if (limpiar(entrada.get('web'))) return json({ ok: true });
+
+    const d = {};
+    for (const campo of Object.keys(LIMITES)) d[campo] = limpiar(entrada.get(campo));
+    // Campos de una sola línea: sin saltos (van también en cabeceras del correo).
+    for (const campo of ['nombre', 'correo', 'titulo', 'autor', 'firma']) d[campo] = enLinea(d[campo]);
+    const clase = limpiar(entrada.get('clase'));
+
+    const errores = [];
+    if (!d.nombre) errores.push('Falta tu nombre.');
+    if (!CORREO_RE.test(d.correo)) errores.push('El correo no es válido.');
+    if (!CLASES[clase]) errores.push('Indica qué tipo de texto envías.');
+    if (!d.titulo) errores.push('Falta el título.');
+    if (clase === 'ajeno' && !d.autor) errores.push('Falta el autor del poema.');
+    if (!d.texto) errores.push('Falta el texto.');
+    for (const [campo, max] of Object.entries(LIMITES)) {
+      if (d[campo].length > max) errores.push(`El campo «${campo}» supera ${max} caracteres.`);
+    }
+    if (entrada.get('derechos') !== 'si') errores.push('Falta confirmar los derechos del texto.');
+    if (entrada.get('privacidad') !== 'si') errores.push('Falta aceptar la política de privacidad.');
+    if (errores.length) return json({ ok: false, error: errores.join(' ') }, 422);
+
+    const token = limpiar(entrada.get('cf-turnstile-response'));
+    const ip = request.headers.get('CF-Connecting-IP');
+    if (!token || !(await verificarTurnstile(token, ip, env.TURNSTILE_SECRET))) {
+      return json({ ok: false, error: 'No pudimos verificar que no eres un robot. Recarga la página e inténtalo de nuevo.' }, 403);
+    }
+
+    const lineas = [
+      `Tipo: ${CLASES[clase]}`,
+      `Título: ${d.titulo}`,
+    ];
+    if (clase === 'ajeno') {
+      lineas.push(`Autor: ${d.autor}`);
+      if (d.procedencia) lineas.push(`Procedencia: ${d.procedencia}`);
+    } else if (d.firma) {
+      lineas.push(`Firma para publicar: ${d.firma}`);
+    }
+    lineas.push(
+      '',
+      `Enviado por: ${d.nombre} <${d.correo}>`,
+      `Fecha: ${new Date().toISOString()}`,
+      '',
+      '— Texto —',
+      '',
+      d.texto,
+    );
+    if (d.nota) lineas.push('', '— Nota del remitente —', '', d.nota);
+    lineas.push(
+      '',
+      '—',
+      'El remitente declaró tener derecho a enviar el texto, autorizó su publicación',
+      'y aceptó la política de privacidad (https://elpoemario.com/privacidad/).',
+      'Si no se publica, borrar este correo a los doce meses.',
+    );
+
+    const asunto = `[El Poemario · Envío] ${enLinea(d.titulo)}`;
+    const dominio = env.REMITENTE.split('@')[1];
+    const mime = [
+      `From: ${palabraCodificada('Formulario de El Poemario')} <${env.REMITENTE}>`,
+      `To: <${env.DESTINO}>`,
+      `Reply-To: ${palabraCodificada(enLinea(d.nombre))} <${enLinea(d.correo)}>`,
+      `Subject: ${palabraCodificada(asunto)}`,
+      `Date: ${new Date().toUTCString()}`,
+      `Message-ID: <${crypto.randomUUID()}@${dominio}>`,
+      'MIME-Version: 1.0',
+      'Content-Type: text/plain; charset=UTF-8',
+      'Content-Transfer-Encoding: base64',
+      '',
+      trocear76(b64utf8(lineas.join('\n').replace(/\n/g, '\r\n'))),
+    ].join('\r\n');
+
+    try {
+      await env.CORREO.send(new EmailMessage(env.REMITENTE, env.DESTINO, mime));
+    } catch (e) {
+      console.error('Fallo al enviar el correo:', e && e.message);
+      return json({ ok: false, error: 'No pudimos enviar tu texto. Inténtalo más tarde o escríbenos a contacto@elpoemario.com.' }, 502);
+    }
+
+    return json({ ok: true });
+  },
+};

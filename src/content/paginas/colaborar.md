@@ -6,9 +6,11 @@ descripcion: Cómo proponer y publicar poemas en El Poemario.
 ---
 *El Poemario* recibe colaboraciones de quienes quieren sumar versos —clásicos o contemporáneos— a esta antología.
 
-## Dos vías para colaborar
+## Tres vías para colaborar
 
-**Por correo.** No necesitas ninguna cuenta. Envíanos el poema a [contacto@elpoemario.com](mailto:contacto@elpoemario.com) con su título, su autor y, si es un clásico, la edición de la que procede. Lo revisamos y, si encaja en la antología, nos encargamos de publicarlo.
+**Con el formulario.** No necesitas ninguna cuenta. Rellena el [formulario de envío](/colaborar/enviar/) con el texto, su título y, si es un clásico, su autor y la edición de la que procede. Lo revisamos y, si encaja en la antología, nos encargamos de publicarlo.
+
+**Por correo.** Si lo prefieres, envíanos lo mismo a [contacto@elpoemario.com](mailto:contacto@elpoemario.com).
 
 **Desde el panel editorial.** Si prefieres publicar por tu cuenta, sigue los pasos de esta página.
 

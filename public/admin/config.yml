@@ -586,6 +586,24 @@ collections:
           - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
           - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
           - { name: "body", label: "Contenido", widget: "markdown", required: false, hint: "Los enlaces externos abren en pestaña nueva automáticamente." }
+      - name: "enviar"
+        label: "Colaborar · Formulario de envío"
+        file: "src/content/paginas/enviar.md"
+        fields:
+          - { name: "rotulo", label: "Antetítulo", widget: "string", required: false }
+          - { name: "titulo", label: "Título (encabezado visible)", widget: "string", required: false }
+          - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
+          - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
+          - { name: "body", label: "Introducción", widget: "markdown", required: false, hint: "Texto sobre el formulario. Los campos del formulario están fijados en la plantilla." }
+      - name: "privacidad"
+        label: "Política de privacidad"
+        file: "src/content/paginas/privacidad.md"
+        fields:
+          - { name: "rotulo", label: "Antetítulo", widget: "string", required: false }
+          - { name: "titulo", label: "Título (encabezado visible)", widget: "string", required: false }
+          - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
+          - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
+          - { name: "body", label: "Contenido", widget: "markdown", required: false, hint: "Al cambiarla, actualiza la fecha de «Última actualización»." }
       - name: "taller"
         label: "El Taller"
         file: "src/content/paginas/taller.md"

@@ -7,6 +7,8 @@
 # (frame-ancestors, base-uri, object-src, form-action, img/connect/frame-src...).
 # Dominios externos permitidos: static.cloudflareinsights.com (beacon) en
 # script-src y cloudflareinsights.com (envio de metricas) en connect-src.
+# challenges.cloudflare.com en script-src y frame-src: widget Turnstile del
+# formulario /colaborar/enviar/.
 # script-src incluye 'wasm-unsafe-eval' porque Pagefind (buscador de texto
 # completo) compila un modulo WebAssembly en el cliente. Es la directiva
 # estrecha que habilita solo WebAssembly.instantiate, NO el eval() de JS, asi
@@ -24,7 +26,7 @@
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()
   X-Frame-Options: SAMEORIGIN
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; frame-src 'self' https://open.spotify.com; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://challenges.cloudflare.com; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; frame-src 'self' https://open.spotify.com https://challenges.cloudflare.com; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests
 
 # Panel Decap CMS (/admin). CSP (tambien en enforce) compatible con los
 # recursos que Decap carga desde unpkg, la API de GitHub y el proxy OAuth
