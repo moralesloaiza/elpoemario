@@ -54,7 +54,8 @@ const pagina = await getPagina('buscar');
 		</section>
 
 		<p class="vacio" hidden data-vacio>
-			No se encontró nada para esta búsqueda. Revise la grafía o pruebe otros términos.
+			No encontramos nada. Revisa la grafía o prueba con otras palabras.
+			¿Buscas un poema que no está? <a href="/correspondencia/?asunto=Petici%C3%B3n%20de%20poema">Pídenoslo</a>.
 		</p>
 	</div>
 </Base>
@@ -348,6 +349,10 @@ const pagina = await getPagina('buscar');
 	.resultados {
 		max-width: var(--measure);
 		margin: var(--space-2xl) auto 0;
+	}
+	.vacio a {
+		color: var(--oro);
+		font-style: normal;
 	}
 	.resultados h2 {
 		font-family: var(--font-display);

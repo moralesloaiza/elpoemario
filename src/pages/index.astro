@@ -198,6 +198,21 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
     </section>
   )}
 
+  {/* Invitación a participar. Reutiliza la fila del pódcast (misma regla
+      superior y botones fantasma); en móvil los botones van a todo el ancho. */}
+  <section class="seccion-participa" aria-labelledby="participa-titulo">
+    <div class="podcast-fila">
+      <h2 id="participa-titulo" class="podcast-texto">
+        <span class="podcast-eyebrow">Participa</span>
+        <span class="podcast-desc">Envíanos un poema o escríbenos sobre uno.</span>
+      </h2>
+      <div class="podcast-botones">
+        <a class="podcast-boton" href="/colaborar/enviar/">Enviar un poema</a>
+        <a class="podcast-boton" href="/correspondencia/">Escríbenos</a>
+      </div>
+    </div>
+  </section>
+
   {home.data.taller_titulo && (
     <section class="seccion-taller" aria-labelledby="taller-titulo">
       <div class="taller-card">
@@ -458,7 +473,8 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
   }
 
   /* ── Pódcast «En voz alta»: fila con botón fantasma (handoff) ───────── */
-  .seccion-podcast {
+  .seccion-podcast,
+  .seccion-participa {
     margin-top: var(--space-2xl);
   }
   .podcast-fila {
@@ -546,6 +562,13 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
     .podcast-fila {
       flex-direction: column;
       align-items: flex-start;
+    }
+    .podcast-botones {
+      width: 100%;
+      flex-direction: column;
+    }
+    .podcast-boton {
+      text-align: center;
     }
   }
 </style>

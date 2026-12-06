@@ -283,6 +283,10 @@ const siguiente = siguienteEntry
     />
 
     <footer class="poema-cierre">
+      <p class="poema-invitacion">
+        <span>¿Te dijo algo este poema? <a href={`/correspondencia/?poema=${encodeURIComponent(urlCompartir)}`}>Escríbenos</a>.</span>
+        <span>¿Echas de menos otro? <a href="/colaborar/enviar/">Envíanoslo</a>.</span>
+      </p>
       {creditoCurador && <p class="poema-credito">{creditoCurador}</p>}
       <p class="poema-fecha">
         Publicado el <FormattedDate date={fecha} />
@@ -669,6 +673,20 @@ const siguiente = siguienteEntry
     text-align: center;
     color: var(--text-soft);
     font-size: var(--fs-sm);
+  }
+  /* Invitación a participar (escribir sobre el poema o enviar otro). Una sola
+     línea en escritorio; en móvil, cada frase en su renglón. */
+  .poema-invitacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25em 1.25em;
+    margin: 0 0 var(--space-lg);
+    font-size: var(--fs-md);
+    color: var(--text);
+  }
+  .poema-invitacion a {
+    color: var(--oro);
   }
   .poema-credito {
     margin: 0 0 var(--space-2xs);
