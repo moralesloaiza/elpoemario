@@ -8,7 +8,7 @@ descripcion: Cómo proponer y publicar poemas en El Poemario.
 
 ## Antes de empezar
 
-Para colaborar necesitas una cuenta de [GitHub](https://github.com/). Una vez que tengamos contacto, te añado como colaborador del repositorio y creo tu ficha de autor con la firma que prefieras: tu nombre real o un seudónimo. Si firmas con seudónimo, conservo tu nombre real de forma privada en la ficha, únicamente para fines de atribución y derechos.
+Para colaborar necesitas una cuenta de [GitHub](https://github.com/). Una vez que estemos en contacto, te añadimos como colaborador del repositorio y creamos tu ficha de autor con la firma que prefieras: tu nombre real o un seudónimo. Si firmas con seudónimo, conservamos tu nombre real de forma privada en la ficha, únicamente para fines de atribución y derechos.
 
 ## Acceso al panel editorial
 
@@ -21,8 +21,8 @@ En el panel verás tres secciones: **Poemas**, **Entradas** y **Autores**. Para 
 El recorrido de un poema tiene cuatro estados:
 
 1. **Borrador** — lo estás escribiendo, solo tú lo ves.
-2. **En revisión** — está listo para que yo lo revise.
-3. **Aprobado** — lo he revisado y aprobado.
+2. **En revisión** — está listo para que el equipo editorial lo revise.
+3. **Aprobado** — lo hemos revisado y aprobado.
 4. **Publicado** — al pulsar *Publicar*, el poema se integra a la rama principal y aparece en el sitio en pocos minutos.
 
 ## Convenciones
@@ -49,4 +49,4 @@ Solo puedes editar los poemas que llevan tu firma como curador. Para que el sist
 
 ## ¿Dudas?
 
-Escríbeme a [alejandro@elpoemario.com](mailto:alejandro@elpoemario.com). Estoy del otro lado para ayudar con el formato, la elección del texto, la ilustración o lo que necesites.
+Escríbenos a [alejandro@elpoemario.com](mailto:alejandro@elpoemario.com). Estamos del otro lado para ayudarte con el formato, la elección del texto, la ilustración o lo que necesites.
