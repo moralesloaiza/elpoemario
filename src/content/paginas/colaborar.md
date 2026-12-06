@@ -6,9 +6,15 @@ descripcion: Cómo proponer y publicar poemas en El Poemario.
 ---
 *El Poemario* recibe colaboraciones de quienes quieren sumar versos —clásicos o contemporáneos— a esta antología.
 
+## Dos vías para colaborar
+
+**Por correo.** No necesitas ninguna cuenta. Envíanos el poema a [contacto@elpoemario.com](mailto:contacto@elpoemario.com) con su título, su autor y, si es un clásico, la edición de la que procede. Lo revisamos y, si encaja en la antología, nos encargamos de publicarlo.
+
+**Desde el panel editorial.** Si prefieres publicar tú mismo, sigue los pasos de esta página.
+
 ## Antes de empezar
 
-Para colaborar necesitas una cuenta de [GitHub](https://github.com/). Una vez que estemos en contacto, te añadimos como colaborador del repositorio y creamos tu ficha de autor con la firma que prefieras: tu nombre real o un seudónimo. Si firmas con seudónimo, conservamos tu nombre real de forma privada en la ficha, únicamente para fines de atribución y derechos.
+Para usar el panel editorial necesitas una cuenta de [GitHub](https://github.com/). Una vez que estemos en contacto, te añadimos como colaborador del repositorio y creamos tu ficha de autor con la firma que prefieras: tu nombre real o un seudónimo. Si firmas con seudónimo, conservamos tu nombre real de forma privada en la ficha, únicamente para fines de atribución y derechos.
 
 ## Acceso al panel editorial
 
@@ -49,4 +55,4 @@ Solo puedes editar los poemas que llevan tu firma como curador. Para que el sist
 
 ## ¿Dudas?
 
-Escríbenos a [alejandro@elpoemario.com](mailto:alejandro@elpoemario.com). Estamos del otro lado para ayudarte con el formato, la elección del texto, la ilustración o lo que necesites.
+Escríbenos a [contacto@elpoemario.com](mailto:contacto@elpoemario.com). Estamos del otro lado para ayudarte con el formato, la elección del texto, la ilustración o lo que necesites.
