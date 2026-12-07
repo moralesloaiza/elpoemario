@@ -1,47 +1,72 @@
 // Single source of truth for content taxonomy.
-// Must stay in sync with public/admin/config.yml select widgets.
 //
-// To add a new slug:
-//   1. Add it to the corresponding array.
-//   2. Add its display label to the *_DISPLAY map below.
-//   3. Sync public/admin/config.yml (Decap select widget).
+// Formas (tipos), movimientos, temas y motivos viven en
+// src/data/vocabulario/*.json, editables desde el panel (sección
+// «Vocabulario»), que también alimenta los selectores de los poemas. Cada valor
+// tiene slug (lo que se guarda en el poema y forma la URL), nombre visible y
+// una definición breve. El orden del archivo es el orden en el panel.
+//
+// Para añadir un valor basta con crearlo en Vocabulario. Quitar o renombrar el
+// slug de uno que ya usa algún poema rompe la compilación (a propósito): hay que
+// corregir antes esos poemas y, si cambia una URL publicada, añadir la
+// redirección en public/_redirects.
+//
+// Nacionalidades y lenguas siguen aquí, junto con su selector en
+// public/admin/config.yml.
+
+import tiposJson from '../data/vocabulario/tipos.json';
+import movimientosJson from '../data/vocabulario/movimientos.json';
+import temasJson from '../data/vocabulario/temas.json';
+import motivosJson from '../data/vocabulario/motivos.json';
+
+export interface ValorVocabulario {
+  slug: string;
+  nombre: string;
+  definicion?: string;
+}
+
+const SLUG_VALIDO = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+// Valida un archivo de vocabulario y devuelve sus slugs como tupla no vacía
+// (la forma que pide z.enum). Falla la compilación con un mensaje claro si hay
+// slugs repetidos, mal formados o valores sin nombre.
+function cargar(eje: string, json: { valores: ValorVocabulario[] }): [string, ...string[]] {
+  const valores = json?.valores ?? [];
+  if (valores.length === 0) {
+    throw new Error(`Vocabulario «${eje}»: la lista está vacía.`);
+  }
+  const vistos = new Set<string>();
+  for (const v of valores) {
+    if (!v.slug || !SLUG_VALIDO.test(v.slug)) {
+      throw new Error(
+        `Vocabulario «${eje}»: slug no válido «${v.slug ?? ''}». Usa minúsculas sin tildes ni eñes, con guion como separador.`,
+      );
+    }
+    if (vistos.has(v.slug)) {
+      throw new Error(`Vocabulario «${eje}»: el slug «${v.slug}» está repetido.`);
+    }
+    if (!v.nombre || !v.nombre.trim()) {
+      throw new Error(`Vocabulario «${eje}»: el valor «${v.slug}» no tiene nombre visible.`);
+    }
+    vistos.add(v.slug);
+  }
+  return valores.map((v) => v.slug) as [string, ...string[]];
+}
+
+function nombres(json: { valores: ValorVocabulario[] }): Record<string, string> {
+  return Object.fromEntries(json.valores.map((v) => [v.slug, v.nombre]));
+}
+
+function definiciones(json: { valores: ValorVocabulario[] }): Record<string, string> {
+  return Object.fromEntries(json.valores.map((v) => [v.slug, v.definicion ?? '']));
+}
 
 // ── Slug arrays ─────────────────────────────────────────────────────────────
 
-export const TIPOS = [
-  'soneto', 'silva', 'madrigal', 'romance', 'romance-heroico', 'romancillo',
-  'endecha', 'decima', 'redondilla', 'cuarteta', 'cuarteto', 'cuarteto-lira',
-  'serventesio', 'quintilla', 'sextilla', 'terceto', 'pareado', 'quinteto',
-  'sexteto', 'octava-real',
-  'lira', 'oda', 'elegia', 'egloga', 'himno', 'balada', 'glosa',
-  'copla', 'seguidilla', 'letrilla', 'villancico', 'serranilla', 'haiku', 'tanka',
-  'polimetrico', 'verso-libre', 'prosa-poetica',
-] as const;
-
-export const MOVIMIENTOS = [
-  'medieval', 'renacimiento', 'barroco', 'neoclasicismo', 'romanticismo',
-  'realismo', 'modernismo', 'posmodernismo', 'generacion-98', 'vanguardia',
-  'generacion-27', 'posguerra', 'contemporaneo', 'popular-tradicional',
-] as const;
-
-export const TEMAS = [
-  'amor', 'desamor', 'muerte', 'tiempo', 'naturaleza', 'mar', 'noche', 'dios',
-  'soledad', 'memoria', 'infancia', 'patria', 'exilio', 'libertad', 'justicia',
-  'belleza', 'fe', 'duda', 'melancolia', 'alegria', 'esperanza', 'dolor',
-  'trabajo', 'amistad', 'sueno', 'vejez', 'juventud', 'ciudad', 'viaje', 'guerra',
-  'paz', 'arte', 'poesia-misma', 'silencio', 'identidad', 'deseo', 'ausencia',
-  'humor', 'humor-negro', 'virtud', 'familia',
-] as const;
-
-export const MOTIVOS = [
-  'amada', 'amado', 'yo-lirico', 'dios-figura', 'la-muerte-personificada',
-  'luna', 'sol', 'mar-figura', 'rio', 'montana', 'jardin', 'rosa', 'ruisenor',
-  'reloj', 'espejo', 'ventana', 'puerta', 'camino', 'barco', 'estrella',
-  'ceniza', 'lagrima', 'sangre', 'fuego', 'sombra', 'espada', 'libro', 'lira',
-  'sepulcro', 'ruinas', 'ojo', 'noche', 'caballo', 'ciudad', 'palma', 'condor',
-  'muneca', 'cruz',
-  'corazon', 'mano', 'cielo', 'boca', 'flor', 'viento', 'beso', 'ave', 'alas', 'nube',
-] as const;
+export const TIPOS = cargar('Formas', tiposJson);
+export const MOVIMIENTOS = cargar('Movimientos', movimientosJson);
+export const TEMAS = cargar('Temas', temasJson);
+export const MOTIVOS = cargar('Motivos', motivosJson);
 
 // Author country. Stored verbatim in `autores.nacionalidad` (proper noun, with
 // accents). The /nacionalidades/<slug>/ URL slug is derived in templates (PR 3).
@@ -56,166 +81,26 @@ export const LENGUAS = ['catalán', 'árabe'] as const;
 
 // ── Derived types ───────────────────────────────────────────────────────────
 
-export type Tipo = typeof TIPOS[number];
-export type Movimiento = typeof MOVIMIENTOS[number];
-export type Tema = typeof TEMAS[number];
-export type Motivo = typeof MOTIVOS[number];
+export type Tipo = string;
+export type Movimiento = string;
+export type Tema = string;
+export type Motivo = string;
 export type Nacionalidad = typeof NACIONALIDADES[number];
 export type Lengua = typeof LENGUAS[number];
 
 // ── Slug → display name maps ────────────────────────────────────────────────
 
-export const TIPOS_DISPLAY: Record<Tipo, string> = {
-  'soneto': 'Soneto',
-  'silva': 'Silva',
-  'madrigal': 'Madrigal',
-  'romance': 'Romance',
-  'romance-heroico': 'Romance heroico',
-  'romancillo': 'Romancillo',
-  'endecha': 'Endecha',
-  'decima': 'Décima',
-  'redondilla': 'Redondilla',
-  'cuarteta': 'Cuarteta',
-  'cuarteto': 'Cuarteto',
-  'cuarteto-lira': 'Cuarteto-lira',
-  'serventesio': 'Serventesio',
-  'quintilla': 'Quintilla',
-  'sextilla': 'Sextilla',
-  'terceto': 'Terceto',
-  'pareado': 'Pareado',
-  'quinteto': 'Quinteto',
-  'sexteto': 'Sexteto',
-  'octava-real': 'Octava real',
-  'lira': 'Lira',
-  'oda': 'Oda',
-  'elegia': 'Elegía',
-  'egloga': 'Égloga',
-  'himno': 'Himno',
-  'balada': 'Balada',
-  'glosa': 'Glosa',
-  'copla': 'Copla',
-  'seguidilla': 'Seguidilla',
-  'letrilla': 'Letrilla',
-  'villancico': 'Villancico',
-  'serranilla': 'Serranilla',
-  'haiku': 'Haiku',
-  'tanka': 'Tanka',
-  'polimetrico': 'Polimétrico',
-  'verso-libre': 'Verso libre',
-  'prosa-poetica': 'Prosa poética',
-};
+export const TIPOS_DISPLAY: Record<Tipo, string> = nombres(tiposJson);
+export const MOVIMIENTOS_DISPLAY: Record<Movimiento, string> = nombres(movimientosJson);
+export const TEMAS_DISPLAY: Record<Tema, string> = nombres(temasJson);
+export const MOTIVOS_DISPLAY: Record<Motivo, string> = nombres(motivosJson);
 
-export const MOVIMIENTOS_DISPLAY: Record<Movimiento, string> = {
-  'medieval': 'Medieval',
-  'renacimiento': 'Renacimiento',
-  'barroco': 'Barroco',
-  'neoclasicismo': 'Neoclasicismo',
-  'romanticismo': 'Romanticismo',
-  'realismo': 'Realismo',
-  'modernismo': 'Modernismo',
-  'posmodernismo': 'Posmodernismo',
-  'generacion-98': 'Generación del 98',
-  'vanguardia': 'Vanguardia',
-  'generacion-27': 'Generación del 27',
-  'posguerra': 'Posguerra',
-  'contemporaneo': 'Contemporáneo',
-  'popular-tradicional': 'Popular y tradicional',
-};
-
-export const TEMAS_DISPLAY: Record<Tema, string> = {
-  'amor': 'Amor',
-  'desamor': 'Desamor',
-  'muerte': 'Muerte',
-  'tiempo': 'Tiempo',
-  'naturaleza': 'Naturaleza',
-  'mar': 'Mar',
-  'noche': 'Noche',
-  'dios': 'Dios',
-  'soledad': 'Soledad',
-  'memoria': 'Memoria',
-  'infancia': 'Infancia',
-  'patria': 'Patria',
-  'exilio': 'Exilio',
-  'libertad': 'Libertad',
-  'justicia': 'Justicia',
-  'belleza': 'Belleza',
-  'fe': 'Fe',
-  'duda': 'Duda',
-  'melancolia': 'Melancolía',
-  'alegria': 'Alegría',
-  'esperanza': 'Esperanza',
-  'dolor': 'Dolor',
-  'trabajo': 'Trabajo',
-  'amistad': 'Amistad',
-  'sueno': 'Sueño',
-  'vejez': 'Vejez',
-  'juventud': 'Juventud',
-  'ciudad': 'Ciudad',
-  'viaje': 'Viaje',
-  'guerra': 'Guerra',
-  'paz': 'Paz',
-  'arte': 'Arte',
-  'poesia-misma': 'Poesía misma',
-  'silencio': 'Silencio',
-  'identidad': 'Identidad',
-  'deseo': 'Deseo',
-  'ausencia': 'Ausencia',
-  'humor': 'Humor',
-  'humor-negro': 'Humor negro',
-  'virtud': 'Virtud',
-  'familia': 'Familia',
-};
-
-export const MOTIVOS_DISPLAY: Record<Motivo, string> = {
-  'amada': 'La amada',
-  'amado': 'El amado',
-  'yo-lirico': 'Yo lírico',
-  'dios-figura': 'Dios',
-  'la-muerte-personificada': 'La muerte personificada',
-  'luna': 'Luna',
-  'sol': 'Sol',
-  'mar-figura': 'Mar',
-  'rio': 'Río',
-  'montana': 'Montaña',
-  'jardin': 'Jardín',
-  'rosa': 'Rosa',
-  'ruisenor': 'Ruiseñor',
-  'reloj': 'Reloj',
-  'espejo': 'Espejo',
-  'ventana': 'Ventana',
-  'puerta': 'Puerta',
-  'camino': 'Camino',
-  'barco': 'Barco',
-  'estrella': 'Estrella',
-  'ceniza': 'Ceniza',
-  'lagrima': 'Lágrima',
-  'sangre': 'Sangre',
-  'fuego': 'Fuego',
-  'sombra': 'Sombra',
-  'espada': 'Espada',
-  'libro': 'Libro',
-  'lira': 'Lira',
-  'sepulcro': 'Sepulcro',
-  'ruinas': 'Ruinas',
-  'ojo': 'Ojo',
-  'noche': 'Noche',
-  'caballo': 'Caballo',
-  'ciudad': 'Ciudad',
-  'palma': 'Palma',
-  'condor': 'Cóndor',
-  'muneca': 'Muñeca',
-  'cruz': 'Cruz',
-  'corazon': 'Corazón',
-  'mano': 'Mano',
-  'cielo': 'Cielo',
-  'boca': 'Boca',
-  'flor': 'Flor',
-  'viento': 'Viento',
-  'beso': 'Beso',
-  'ave': 'Ave',
-  'alas': 'Alas',
-  'nube': 'Nube',
-};
+// Definiciones breves (pueden estar vacías). El sitio aún no las muestra; se
+// leen y se editan en el panel.
+export const TIPOS_DEFINICION: Record<Tipo, string> = definiciones(tiposJson);
+export const MOVIMIENTOS_DEFINICION: Record<Movimiento, string> = definiciones(movimientosJson);
+export const TEMAS_DEFINICION: Record<Tema, string> = definiciones(temasJson);
+export const MOTIVOS_DEFINICION: Record<Motivo, string> = definiciones(motivosJson);
 
 // País → gentilicio plural. Section heading on /nacionalidades/ (PR 3).
 export const NACIONALIDADES_DISPLAY: Record<Nacionalidad, string> = {

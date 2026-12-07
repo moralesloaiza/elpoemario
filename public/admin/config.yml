@@ -85,172 +85,49 @@ collections:
       # --- Catalogación ---
       - label: "Forma métrica o estrófica"
         name: tipo
-        widget: select
-        hint: "La forma estrófica dominante. Polimétrico si combina formas sin que domine ninguna."
-        options:
-          - { label: "Soneto", value: soneto }
-          - { label: "Silva", value: silva }
-          - { label: "Madrigal", value: madrigal }
-          - { label: "Romance", value: romance }
-          - { label: "Romance heroico", value: romance-heroico }
-          - { label: "Romancillo", value: romancillo }
-          - { label: "Endecha", value: endecha }
-          - { label: "Décima", value: decima }
-          - { label: "Redondilla", value: redondilla }
-          - { label: "Cuarteta", value: cuarteta }
-          - { label: "Cuarteto", value: cuarteto }
-          - { label: "Cuarteto-lira", value: cuarteto-lira }
-          - { label: "Serventesio", value: serventesio }
-          - { label: "Quintilla", value: quintilla }
-          - { label: "Sextilla", value: sextilla }
-          - { label: "Terceto", value: terceto }
-          - { label: "Pareado", value: pareado }
-          - { label: "Quinteto", value: quinteto }
-          - { label: "Sexteto", value: sexteto }
-          - { label: "Octava real", value: octava-real }
-          - { label: "Lira", value: lira }
-          - { label: "Oda", value: oda }
-          - { label: "Elegía", value: elegia }
-          - { label: "Égloga", value: egloga }
-          - { label: "Himno", value: himno }
-          - { label: "Balada", value: balada }
-          - { label: "Glosa", value: glosa }
-          - { label: "Copla", value: copla }
-          - { label: "Seguidilla", value: seguidilla }
-          - { label: "Letrilla", value: letrilla }
-          - { label: "Villancico", value: villancico }
-          - { label: "Serranilla", value: serranilla }
-          - { label: "Haiku", value: haiku }
-          - { label: "Tanka", value: tanka }
-          - { label: "Polimétrico", value: polimetrico }
-          - { label: "Verso libre", value: verso-libre }
-          - { label: "Prosa poética", value: prosa-poetica }
+        widget: relation
+        collection: vocabulario
+        file: tipos
+        value_field: "valores.*.slug"
+        search_fields: ["valores.*.nombre", "valores.*.definicion"]
+        display_fields: ["valores.*.nombre"]
+        options_length: 200
+        hint: "La forma estrófica dominante. Polimétrico si combina formas sin que domine ninguna. Si falta una, añádela en Vocabulario › Formas."
       - label: "Movimiento"
         name: movimiento
-        widget: select
+        widget: relation
+        collection: vocabulario
+        file: movimientos
+        value_field: "valores.*.slug"
+        search_fields: ["valores.*.nombre", "valores.*.definicion"]
+        display_fields: ["valores.*.nombre"]
+        options_length: 200
         required: false
-        hint: "El Siglo de Oro se cataloga como Renacimiento o Barroco."
-        options:
-          - { label: "Medieval", value: medieval }
-          - { label: "Renacimiento", value: renacimiento }
-          - { label: "Barroco", value: barroco }
-          - { label: "Neoclasicismo", value: neoclasicismo }
-          - { label: "Romanticismo", value: romanticismo }
-          - { label: "Realismo", value: realismo }
-          - { label: "Modernismo", value: modernismo }
-          - { label: "Posmodernismo", value: posmodernismo }
-          - { label: "Generación del 98", value: generacion-98 }
-          - { label: "Vanguardia", value: vanguardia }
-          - { label: "Generación del 27", value: generacion-27 }
-          - { label: "Posguerra", value: posguerra }
-          - { label: "Contemporáneo", value: contemporaneo }
-          - { label: "Popular y tradicional", value: popular-tradicional }
+        hint: "El Siglo de Oro se cataloga como Renacimiento o Barroco. Si falta uno, añádelo en Vocabulario › Movimientos."
       - label: "Temas"
         name: temas
-        widget: select
+        widget: relation
+        collection: vocabulario
+        file: temas
+        value_field: "valores.*.slug"
+        search_fields: ["valores.*.nombre", "valores.*.definicion"]
+        display_fields: ["valores.*.nombre"]
+        options_length: 200
         multiple: true
         min: 1
-        hint: "Conceptos abstractos. Lo habitual son 2 o 3."
-        options:
-          - { label: "Amor", value: amor }
-          - { label: "Desamor", value: desamor }
-          - { label: "Muerte", value: muerte }
-          - { label: "Tiempo", value: tiempo }
-          - { label: "Naturaleza", value: naturaleza }
-          - { label: "Mar", value: mar }
-          - { label: "Noche", value: noche }
-          - { label: "Dios", value: dios }
-          - { label: "Soledad", value: soledad }
-          - { label: "Memoria", value: memoria }
-          - { label: "Infancia", value: infancia }
-          - { label: "Patria", value: patria }
-          - { label: "Exilio", value: exilio }
-          - { label: "Libertad", value: libertad }
-          - { label: "Justicia", value: justicia }
-          - { label: "Belleza", value: belleza }
-          - { label: "Fe", value: fe }
-          - { label: "Duda", value: duda }
-          - { label: "Melancolía", value: melancolia }
-          - { label: "Alegría", value: alegria }
-          - { label: "Esperanza", value: esperanza }
-          - { label: "Dolor", value: dolor }
-          - { label: "Trabajo", value: trabajo }
-          - { label: "Amistad", value: amistad }
-          - { label: "Sueño", value: sueno }
-          - { label: "Vejez", value: vejez }
-          - { label: "Juventud", value: juventud }
-          - { label: "Ciudad", value: ciudad }
-          - { label: "Viaje", value: viaje }
-          - { label: "Guerra", value: guerra }
-          - { label: "Paz", value: paz }
-          - { label: "Arte", value: arte }
-          - { label: "Poesía misma", value: poesia-misma }
-          - { label: "Silencio", value: silencio }
-          - { label: "Identidad", value: identidad }
-          - { label: "Deseo", value: deseo }
-          - { label: "Ausencia", value: ausencia }
-          - { label: "Humor", value: humor }
-          - { label: "Humor negro", value: humor-negro }
-          - { label: "Virtud", value: virtud }
-          - { label: "Familia", value: familia }
+        hint: "Conceptos abstractos. Lo habitual son 2 o 3. Si falta uno, añádelo en Vocabulario › Temas."
       - label: "Motivos"
         name: motivos
-        widget: select
+        widget: relation
+        collection: vocabulario
+        file: motivos
+        value_field: "valores.*.slug"
+        search_fields: ["valores.*.nombre", "valores.*.definicion"]
+        display_fields: ["valores.*.nombre"]
+        options_length: 200
         multiple: true
         required: false
-        default: []
-        hint: "Figuras o elementos concretos presentes en el poema (la amada, la luna, el reloj)."
-        options:
-          - { label: "La amada", value: amada }
-          - { label: "El amado", value: amado }
-          - { label: "Yo lírico", value: yo-lirico }
-          - { label: "Dios", value: dios-figura }
-          - { label: "La muerte personificada", value: la-muerte-personificada }
-          - { label: "Luna", value: luna }
-          - { label: "Sol", value: sol }
-          - { label: "Mar", value: mar-figura }
-          - { label: "Río", value: rio }
-          - { label: "Montaña", value: montana }
-          - { label: "Jardín", value: jardin }
-          - { label: "Rosa", value: rosa }
-          - { label: "Ruiseñor", value: ruisenor }
-          - { label: "Reloj", value: reloj }
-          - { label: "Espejo", value: espejo }
-          - { label: "Ventana", value: ventana }
-          - { label: "Puerta", value: puerta }
-          - { label: "Camino", value: camino }
-          - { label: "Barco", value: barco }
-          - { label: "Estrella", value: estrella }
-          - { label: "Ceniza", value: ceniza }
-          - { label: "Lágrima", value: lagrima }
-          - { label: "Sangre", value: sangre }
-          - { label: "Fuego", value: fuego }
-          - { label: "Sombra", value: sombra }
-          - { label: "Espada", value: espada }
-          - { label: "Libro", value: libro }
-          - { label: "Lira", value: lira }
-          - { label: "Sepulcro", value: sepulcro }
-          - { label: "Ruinas", value: ruinas }
-          - { label: "Ojo", value: ojo }
-          - { label: "Noche", value: noche }
-          - { label: "Caballo", value: caballo }
-          - { label: "Ciudad", value: ciudad }
-          - { label: "Palma", value: palma }
-          - { label: "Cóndor", value: condor }
-          - { label: "Muñeca", value: muneca }
-          - { label: "Cruz", value: cruz }
-          - { label: "Corazón", value: corazon }
-          - { label: "Mano", value: mano }
-          - { label: "Cielo", value: cielo }
-          - { label: "Boca", value: boca }
-          - { label: "Flor", value: flor }
-          - { label: "Viento", value: viento }
-          - { label: "Beso", value: beso }
-          - { label: "Ave", value: ave }
-          - { label: "Alas", value: alas }
-          - { label: "Nube", value: nube }
-
-      # --- Ilustración y pódcast ---
+        hint: "Figuras o elementos concretos presentes en el poema (la amada, la luna, el reloj). Si falta uno, añádelo en Vocabulario › Motivos."
       - { label: "Ilustración", name: ilustracion, widget: image, required: false, hint: "PNG apaisado 3:2 (1536 × 1024), sin texto ni marco. Nombre del archivo: poema-<slug>.png." }
       - { label: "Foco de la ilustración (%)", name: foco, widget: number, value_type: int, min: 0, max: 100, step: 1, required: false, hint: "Qué franja horizontal de la ilustración se ve en la cabecera. 0 = borde superior, 50 = centro, 100 = borde inferior. Vacío = 8. Súbelo si la cabecera deja demasiado aire arriba; bájalo si corta lo importante." }
       - { label: "Episodio del pódcast (Spotify)", name: spotify_url, widget: string, required: false, pattern: ['^https://open\.spotify\.com/', 'Debe empezar con https://open.spotify.com/'] }
@@ -279,46 +156,14 @@ collections:
     fields:
       - label: "Forma (determina en qué página aparece)"
         name: forma
-        widget: select
-        hint: "El archivo se guarda con este nombre y la ficha aparece en /tipos/<forma>/. Debe coincidir con una forma existente."
-        options:
-          - { label: "Soneto", value: soneto }
-          - { label: "Silva", value: silva }
-          - { label: "Madrigal", value: madrigal }
-          - { label: "Romance", value: romance }
-          - { label: "Romance heroico", value: romance-heroico }
-          - { label: "Romancillo", value: romancillo }
-          - { label: "Endecha", value: endecha }
-          - { label: "Décima", value: decima }
-          - { label: "Redondilla", value: redondilla }
-          - { label: "Cuarteta", value: cuarteta }
-          - { label: "Cuarteto", value: cuarteto }
-          - { label: "Cuarteto-lira", value: cuarteto-lira }
-          - { label: "Serventesio", value: serventesio }
-          - { label: "Quintilla", value: quintilla }
-          - { label: "Sextilla", value: sextilla }
-          - { label: "Terceto", value: terceto }
-          - { label: "Pareado", value: pareado }
-          - { label: "Quinteto", value: quinteto }
-          - { label: "Sexteto", value: sexteto }
-          - { label: "Octava real", value: octava-real }
-          - { label: "Lira", value: lira }
-          - { label: "Oda", value: oda }
-          - { label: "Elegía", value: elegia }
-          - { label: "Égloga", value: egloga }
-          - { label: "Himno", value: himno }
-          - { label: "Balada", value: balada }
-          - { label: "Glosa", value: glosa }
-          - { label: "Copla", value: copla }
-          - { label: "Seguidilla", value: seguidilla }
-          - { label: "Letrilla", value: letrilla }
-          - { label: "Villancico", value: villancico }
-          - { label: "Serranilla", value: serranilla }
-          - { label: "Haiku", value: haiku }
-          - { label: "Tanka", value: tanka }
-          - { label: "Polimétrico", value: polimetrico }
-          - { label: "Verso libre", value: verso-libre }
-          - { label: "Prosa poética", value: prosa-poetica }
+        widget: relation
+        collection: vocabulario
+        file: tipos
+        value_field: "valores.*.slug"
+        search_fields: ["valores.*.nombre"]
+        display_fields: ["valores.*.nombre"]
+        options_length: 200
+        hint: "El archivo se guarda con este nombre y la ficha aparece en /tipos/<forma>/."
       - { label: "Descripción", name: descripcion, widget: text, hint: "Prosa breve que explica en qué consiste la forma. Admite *cursiva* para títulos de obra (p. ej. *Cantos de vida y esperanza*)." }
       - { label: "Autor del ejemplo", name: ejemplo_autor, widget: string, hint: "Regla editorial: el verso debe ser de un autor en dominio público. Reproduce el texto tal cual." }
       - { label: "Obra del ejemplo", name: ejemplo_obra, widget: string, required: false, hint: "Opcional. Título de la obra o del poema del que procede el ejemplo." }
@@ -454,6 +299,69 @@ collections:
 
       # --- Cuerpo ---
       - { name: "body", label: "Cuerpo", widget: "markdown", hint: "Para correspondencia: usa '## Carta' y '## Respuesta' como encabezados de las dos secciones." }
+
+  - name: "vocabulario"
+    label: "Vocabulario"
+    description: "Valores para catalogar los poemas: formas, movimientos, temas y motivos. Lo que añadas aquí aparece en los selectores del poema. El slug es lo que se guarda en cada poema y forma la URL (/temas/<slug>/): minúsculas, sin tildes ni eñes, con guion. No cambies ni borres el slug de un valor que ya usan poemas: la compilación fallará hasta corregirlos."
+    editor:
+      preview: false
+    files:
+      - name: "tipos"
+        label: "Formas"
+        file: "src/data/vocabulario/tipos.json"
+        fields:
+          - name: "valores"
+            label: "Formas"
+            label_singular: "Forma"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.nombre}} — {{fields.definicion}}"
+            fields:
+              - { name: "nombre", label: "Nombre visible", widget: "string", hint: "Como se muestra en el sitio, p. ej. «Romance heroico»." }
+              - { name: "slug", label: "Slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Minúsculas sin tildes ni eñes, con guion como separador (p. ej. romance-heroico).'], hint: "Se guarda en los poemas y forma la URL. No lo cambies si ya hay poemas que lo usan." }
+              - { name: "definicion", label: "Definición", widget: "text", required: false, hint: "Una línea que explique el valor. Ayuda a elegir bien al catalogar." }
+      - name: "movimientos"
+        label: "Movimientos"
+        file: "src/data/vocabulario/movimientos.json"
+        fields:
+          - name: "valores"
+            label: "Movimientos"
+            label_singular: "Movimiento"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.nombre}} — {{fields.definicion}}"
+            fields:
+              - { name: "nombre", label: "Nombre visible", widget: "string", hint: "Como se muestra en el sitio, p. ej. «Romance heroico»." }
+              - { name: "slug", label: "Slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Minúsculas sin tildes ni eñes, con guion como separador (p. ej. romance-heroico).'], hint: "Se guarda en los poemas y forma la URL. No lo cambies si ya hay poemas que lo usan." }
+              - { name: "definicion", label: "Definición", widget: "text", required: false, hint: "Una línea que explique el valor. Ayuda a elegir bien al catalogar." }
+      - name: "temas"
+        label: "Temas"
+        file: "src/data/vocabulario/temas.json"
+        fields:
+          - name: "valores"
+            label: "Temas"
+            label_singular: "Tema"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.nombre}} — {{fields.definicion}}"
+            fields:
+              - { name: "nombre", label: "Nombre visible", widget: "string", hint: "Como se muestra en el sitio, p. ej. «Romance heroico»." }
+              - { name: "slug", label: "Slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Minúsculas sin tildes ni eñes, con guion como separador (p. ej. romance-heroico).'], hint: "Se guarda en los poemas y forma la URL. No lo cambies si ya hay poemas que lo usan." }
+              - { name: "definicion", label: "Definición", widget: "text", required: false, hint: "Una línea que explique el valor. Ayuda a elegir bien al catalogar." }
+      - name: "motivos"
+        label: "Motivos"
+        file: "src/data/vocabulario/motivos.json"
+        fields:
+          - name: "valores"
+            label: "Motivos"
+            label_singular: "Motivo"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.nombre}} — {{fields.definicion}}"
+            fields:
+              - { name: "nombre", label: "Nombre visible", widget: "string", hint: "Como se muestra en el sitio, p. ej. «Romance heroico»." }
+              - { name: "slug", label: "Slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Minúsculas sin tildes ni eñes, con guion como separador (p. ej. romance-heroico).'], hint: "Se guarda en los poemas y forma la URL. No lo cambies si ya hay poemas que lo usan." }
+              - { name: "definicion", label: "Definición", widget: "text", required: false, hint: "Una línea que explique el valor. Ayuda a elegir bien al catalogar." }
 
   - name: "destacado"
     label: "Destacado de la home"

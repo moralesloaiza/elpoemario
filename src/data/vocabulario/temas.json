@@ -1,0 +1,209 @@
+{
+  "valores": [
+    {
+      "slug": "amor",
+      "nombre": "Amor",
+      "definicion": "El sentimiento amoroso y su celebración."
+    },
+    {
+      "slug": "desamor",
+      "nombre": "Desamor",
+      "definicion": "El amor perdido, no correspondido o roto."
+    },
+    {
+      "slug": "muerte",
+      "nombre": "Muerte",
+      "definicion": "La muerte, propia o ajena, y la conciencia de morir."
+    },
+    {
+      "slug": "tiempo",
+      "nombre": "Tiempo",
+      "definicion": "El paso del tiempo y lo efímero."
+    },
+    {
+      "slug": "naturaleza",
+      "nombre": "Naturaleza",
+      "definicion": "El paisaje y el mundo natural."
+    },
+    {
+      "slug": "mar",
+      "nombre": "Mar",
+      "definicion": "El mar como asunto del poema."
+    },
+    {
+      "slug": "noche",
+      "nombre": "Noche",
+      "definicion": "La noche como ámbito o estado de ánimo."
+    },
+    {
+      "slug": "dios",
+      "nombre": "Dios",
+      "definicion": "Lo divino y la relación con Dios."
+    },
+    {
+      "slug": "soledad",
+      "nombre": "Soledad",
+      "definicion": "El aislamiento y la vida en soledad."
+    },
+    {
+      "slug": "memoria",
+      "nombre": "Memoria",
+      "definicion": "El recuerdo y el pasado que vuelve."
+    },
+    {
+      "slug": "infancia",
+      "nombre": "Infancia",
+      "definicion": "La niñez y su mundo."
+    },
+    {
+      "slug": "patria",
+      "nombre": "Patria",
+      "definicion": "La tierra natal y la nación."
+    },
+    {
+      "slug": "exilio",
+      "nombre": "Exilio",
+      "definicion": "El destierro y la lejanía forzada."
+    },
+    {
+      "slug": "libertad",
+      "nombre": "Libertad",
+      "definicion": "La libertad, individual o colectiva."
+    },
+    {
+      "slug": "justicia",
+      "nombre": "Justicia",
+      "definicion": "La justicia, la injusticia y la denuncia social."
+    },
+    {
+      "slug": "belleza",
+      "nombre": "Belleza",
+      "definicion": "La belleza y su contemplación."
+    },
+    {
+      "slug": "fe",
+      "nombre": "Fe",
+      "definicion": "La creencia religiosa y la confianza."
+    },
+    {
+      "slug": "duda",
+      "nombre": "Duda",
+      "definicion": "La incertidumbre y la crisis de fe o de sentido."
+    },
+    {
+      "slug": "melancolia",
+      "nombre": "Melancolía",
+      "definicion": "Tristeza serena y nostálgica."
+    },
+    {
+      "slug": "alegria",
+      "nombre": "Alegría",
+      "definicion": "El gozo y la celebración de la vida."
+    },
+    {
+      "slug": "esperanza",
+      "nombre": "Esperanza",
+      "definicion": "La espera confiada de algo mejor."
+    },
+    {
+      "slug": "dolor",
+      "nombre": "Dolor",
+      "definicion": "El sufrimiento físico o moral."
+    },
+    {
+      "slug": "trabajo",
+      "nombre": "Trabajo",
+      "definicion": "El trabajo y los oficios."
+    },
+    {
+      "slug": "amistad",
+      "nombre": "Amistad",
+      "definicion": "El vínculo entre amigos."
+    },
+    {
+      "slug": "sueno",
+      "nombre": "Sueño",
+      "definicion": "El sueño, lo onírico y lo soñado."
+    },
+    {
+      "slug": "vejez",
+      "nombre": "Vejez",
+      "definicion": "La edad avanzada y el declive."
+    },
+    {
+      "slug": "juventud",
+      "nombre": "Juventud",
+      "definicion": "La juventud y su ímpetu."
+    },
+    {
+      "slug": "ciudad",
+      "nombre": "Ciudad",
+      "definicion": "La vida urbana."
+    },
+    {
+      "slug": "viaje",
+      "nombre": "Viaje",
+      "definicion": "El viaje y la partida."
+    },
+    {
+      "slug": "guerra",
+      "nombre": "Guerra",
+      "definicion": "La guerra y sus estragos."
+    },
+    {
+      "slug": "paz",
+      "nombre": "Paz",
+      "definicion": "La paz y la concordia."
+    },
+    {
+      "slug": "arte",
+      "nombre": "Arte",
+      "definicion": "Las artes y el oficio del artista."
+    },
+    {
+      "slug": "poesia-misma",
+      "nombre": "Poesía misma",
+      "definicion": "La poesía que habla de sí misma."
+    },
+    {
+      "slug": "silencio",
+      "nombre": "Silencio",
+      "definicion": "El silencio y lo indecible."
+    },
+    {
+      "slug": "identidad",
+      "nombre": "Identidad",
+      "definicion": "Quién es uno: el yo, el origen, la pertenencia."
+    },
+    {
+      "slug": "deseo",
+      "nombre": "Deseo",
+      "definicion": "El anhelo, sobre todo el erótico."
+    },
+    {
+      "slug": "ausencia",
+      "nombre": "Ausencia",
+      "definicion": "La falta de alguien o de algo."
+    },
+    {
+      "slug": "humor",
+      "nombre": "Humor",
+      "definicion": "El tono festivo, irónico o burlesco."
+    },
+    {
+      "slug": "humor-negro",
+      "nombre": "Humor negro",
+      "definicion": "La burla de lo trágico o lo macabro."
+    },
+    {
+      "slug": "virtud",
+      "nombre": "Virtud",
+      "definicion": "La conducta moral y el buen ejemplo."
+    },
+    {
+      "slug": "familia",
+      "nombre": "Familia",
+      "definicion": "Los lazos familiares: padres, hijos, hermanos."
+    }
+  ]
+}
