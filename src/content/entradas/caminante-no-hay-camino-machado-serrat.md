@@ -1,7 +1,6 @@
 ---
 resumen: Por qué los versos que Serrat hizo célebres no coinciden exactamente
   con el poema de Machado.
-autor: alejandro-de-morales-y-loaiza
 titulo: "«Caminante, no hay camino»: el poema de Machado y la canción de Serrat"
 fecha: 2026-07-17
 fecha_actualizada: 2026-07-19

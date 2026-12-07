@@ -45,6 +45,43 @@ const optionalFoco = () =>
     z.coerce.number().min(0).max(100).optional(),
   );
 
+// Firma del curador: tres campos que deben concordar.
+//   - Don Alejandro firma con seudónimo y su nombre real es fijo.
+//   - Quien no firma con seudónimo (una fuente como «El tesoro de la
+//     juventud», o un curador con su nombre real) no lleva nombre real:
+//     así nunca se expone en los datos estructurados un nombre ajeno al texto.
+// El panel no puede rellenar estos campos solo, así que la compilación
+// rechaza combinaciones incoherentes.
+const CURADOR_PRINCIPAL = 'Don Alejandro';
+const NOMBRE_REAL_PRINCIPAL = 'Alejandro Morales Loaiza';
+
+type Firma = { curador: string; es_seudonimo: boolean; nombre_real?: string };
+
+function revisarFirma(data: Firma, ctx: z.RefinementCtx) {
+  if (data.curador === CURADOR_PRINCIPAL) {
+    if (!data.es_seudonimo) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['es_seudonimo'],
+        message: `«${CURADOR_PRINCIPAL}» es un seudónimo: es_seudonimo debe ser true.`,
+      });
+    }
+    if (data.nombre_real !== NOMBRE_REAL_PRINCIPAL) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['nombre_real'],
+        message: `Con curador «${CURADOR_PRINCIPAL}», nombre_real debe ser exactamente «${NOMBRE_REAL_PRINCIPAL}».`,
+      });
+    }
+  } else if (!data.es_seudonimo && data.nombre_real) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ['nombre_real'],
+      message: `La firma «${data.curador}» no es un seudónimo: deja nombre_real vacío.`,
+    });
+  }
+}
+
 const poemas = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/poemas' }),
   schema: ({ image }) =>
@@ -79,7 +116,7 @@ const poemas = defineCollection({
       es_seudonimo: z.boolean().default(true),
       nombre_real: optionalString(),
       nota_curador: optionalString(),
-    }),
+    }).superRefine(revisarFirma),
 });
 
 const autores = defineCollection({
@@ -150,7 +187,8 @@ const entradas = defineCollection({
             "Las entradas con tipo='correspondencia' requieren `remitente`. Usa 'Un lector' para cartas anónimas.",
           path: ['remitente'],
         },
-      ),
+      )
+      .superRefine(revisarFirma),
 });
 
 const destacado = defineCollection({

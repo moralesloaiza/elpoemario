@@ -10,7 +10,6 @@ ilustracion: ../../assets/uploads/entrada-la-poesia-didascalica.png
 borrador: false
 curador: El tesoro de la juventud
 es_seudonimo: true
-nombre_real: Alejandro Morales Loaiza
 tipo: bitacora
 ---
 ## El libro de la poesía
