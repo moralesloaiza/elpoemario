@@ -4,6 +4,14 @@ backend:
   branch: main
   base_url: https://auth.elpoemario.com
   auth_endpoint: auth
+  # Mensajes de commit (y títulos de PR) en castellano.
+  commit_messages:
+    create: "Crear {{collection}} «{{slug}}»"
+    update: "Actualizar {{collection}} «{{slug}}»"
+    delete: "Eliminar {{collection}} «{{slug}}»"
+    uploadMedia: "Subir «{{path}}»"
+    deleteMedia: "Eliminar «{{path}}»"
+    openAuthoring: "{{message}}"
 
 publish_mode: editorial_workflow
 
@@ -46,176 +54,8 @@ collections:
       - { label: "Estado", field: borrador }
       - { label: "Tipo", field: tipo }
     fields:
+      # --- Identidad ---
       - { label: "Título", name: titulo, widget: string }
-      - { label: "Resumen", name: resumen, widget: text, required: false }
-      - { label: "Fecha", name: fecha, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-      - { label: "Fecha actualizada", name: fecha_actualizada, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
-      - { label: "Ilustración", name: ilustracion, widget: image, required: false }
-      - { label: "Foco de la ilustración (%)", name: foco, widget: number, value_type: int, min: 0, max: 100, step: 1, required: false, hint: "Qué franja horizontal de la ilustración se ve en la cabecera. 0 = borde superior, 50 = centro, 100 = borde inferior. Vacío = 8. Súbelo si la cabecera deja demasiado aire arriba; bájalo si corta lo importante." }
-      - { label: "Enlace a Spotify", name: spotify_url, widget: string, required: false, pattern: ['^https://open\.spotify\.com/', 'Debe empezar con https://open.spotify.com/'] }
-      - { label: "Borrador", name: borrador, widget: boolean, default: true }
-      - label: "Tipo (forma métrica o estrófica)"
-        name: tipo
-        widget: select
-        options:
-          - soneto
-          - silva
-          - madrigal
-          - romance
-          - romance-heroico
-          - romancillo
-          - endecha
-          - decima
-          - redondilla
-          - cuarteta
-          - cuarteto
-          - cuarteto-lira
-          - serventesio
-          - quintilla
-          - sextilla
-          - terceto
-          - pareado
-          - quinteto
-          - sexteto
-          - octava-real
-          - lira
-          - oda
-          - elegia
-          - egloga
-          - himno
-          - balada
-          - glosa
-          - copla
-          - seguidilla
-          - letrilla
-          - villancico
-          - serranilla
-          - haiku
-          - tanka
-          - polimetrico
-          - verso-libre
-          - prosa-poetica
-      - label: "Movimiento histórico-estético"
-        name: movimiento
-        widget: select
-        required: false
-        options:
-          - medieval
-          - renacimiento
-          - barroco
-          - neoclasicismo
-          - romanticismo
-          - realismo
-          - modernismo
-          - posmodernismo
-          - generacion-98
-          - vanguardia
-          - generacion-27
-          - posguerra
-          - contemporaneo
-          - popular-tradicional
-      - label: "Temas (conceptos abstractos)"
-        name: temas
-        widget: select
-        multiple: true
-        min: 1
-        options:
-          - amor
-          - desamor
-          - muerte
-          - tiempo
-          - naturaleza
-          - mar
-          - noche
-          - dios
-          - soledad
-          - memoria
-          - infancia
-          - patria
-          - exilio
-          - libertad
-          - justicia
-          - belleza
-          - fe
-          - duda
-          - melancolia
-          - alegria
-          - esperanza
-          - dolor
-          - trabajo
-          - amistad
-          - sueno
-          - vejez
-          - juventud
-          - ciudad
-          - viaje
-          - guerra
-          - paz
-          - arte
-          - poesia-misma
-          - silencio
-          - identidad
-          - deseo
-          - ausencia
-          - humor
-          - humor-negro
-          - virtud
-          - familia
-      - label: "Motivos (figuras concretas)"
-        name: motivos
-        widget: select
-        multiple: true
-        required: false
-        default: []
-        options:
-          - amada
-          - amado
-          - yo-lirico
-          - dios-figura
-          - la-muerte-personificada
-          - luna
-          - sol
-          - mar-figura
-          - rio
-          - montana
-          - jardin
-          - rosa
-          - ruisenor
-          - reloj
-          - espejo
-          - ventana
-          - puerta
-          - camino
-          - barco
-          - estrella
-          - ceniza
-          - lagrima
-          - sangre
-          - fuego
-          - sombra
-          - espada
-          - libro
-          - lira
-          - sepulcro
-          - ruinas
-          - ojo
-          - noche
-          - caballo
-          - ciudad
-          - palma
-          - condor
-          - muneca
-          - cruz
-          - corazon
-          - mano
-          - cielo
-          - boca
-          - flor
-          - viento
-          - beso
-          - ave
-          - alas
-          - nube
       - label: "Autor"
         name: autor
         widget: relation
@@ -223,20 +63,207 @@ collections:
         value_field: "{{slug}}"
         search_fields: [nombre]
         display_fields: [nombre]
-      - label: "Traductor"
+        hint: "Escribe parte del nombre para buscarlo. Si no aparece, crea antes su ficha en Autores. Poema propio: Alejandro de Morales y Loaiza."
+      - label: "Traducción"
         name: traductor
-        widget: relation
+        widget: traductor
         collection: autores
         value_field: "{{slug}}"
         search_fields: [nombre]
         display_fields: [nombre]
         required: false
-        hint: "Solo para poemas traducidos. La ficha del traductor debe existir previamente en la colección Autores."
-      - { label: "Curador", name: curador, widget: string, default: "Don Alejandro" }
-      - { label: "Es seudónimo", name: es_seudonimo, widget: boolean, default: true }
-      - { label: "Nombre real", name: nombre_real, widget: string, required: false }
-      - { label: "Cuerpo del poema", name: body, widget: markdown }
-      - { label: "Nota del curador", name: nota_curador, widget: markdown, required: false, hint: "Admite formato (párrafos, énfasis, listas, citas)." }
+        hint: "Marca la casilla solo si el poema es una traducción. La ficha del traductor debe existir en Autores."
+      - { label: "Fecha de publicación en El Poemario", name: fecha, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Fecha de actualización", name: fecha_actualizada, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Solo al corregir un poema ya publicado." }
+      - { label: "Borrador", name: borrador, widget: boolean, default: true, hint: "Desmárcalo para que el poema se muestre en el sitio." }
+
+      # --- Texto ---
+      - { label: "Versos", name: body, widget: markdown, hint: "Un salto de línea es un verso nuevo; una línea en blanco, una estrofa nueva. Partes numeradas: «## I», «## II»… (con subtítulo: el subtítulo en «##» y las partes en «###»). Epígrafe: «> » con la atribución en su última línea («> —Autor»). Dedicatoria: «(A Fulano)» antes del primer verso." }
+      - { label: "Resumen", name: resumen, widget: text, required: false, hint: "Una o dos frases que dicen de qué trata el poema, sin juicios. Es la descripción que ven Google y quien recibe el enlace (precedida de «Poema de [Autor].»), y el texto de portada si el poema destacado no tiene extracto." }
+
+      # --- Catalogación ---
+      - label: "Forma métrica o estrófica"
+        name: tipo
+        widget: select
+        hint: "La forma estrófica dominante. Polimétrico si combina formas sin que domine ninguna."
+        options:
+          - { label: "Soneto", value: soneto }
+          - { label: "Silva", value: silva }
+          - { label: "Madrigal", value: madrigal }
+          - { label: "Romance", value: romance }
+          - { label: "Romance heroico", value: romance-heroico }
+          - { label: "Romancillo", value: romancillo }
+          - { label: "Endecha", value: endecha }
+          - { label: "Décima", value: decima }
+          - { label: "Redondilla", value: redondilla }
+          - { label: "Cuarteta", value: cuarteta }
+          - { label: "Cuarteto", value: cuarteto }
+          - { label: "Cuarteto-lira", value: cuarteto-lira }
+          - { label: "Serventesio", value: serventesio }
+          - { label: "Quintilla", value: quintilla }
+          - { label: "Sextilla", value: sextilla }
+          - { label: "Terceto", value: terceto }
+          - { label: "Pareado", value: pareado }
+          - { label: "Quinteto", value: quinteto }
+          - { label: "Sexteto", value: sexteto }
+          - { label: "Octava real", value: octava-real }
+          - { label: "Lira", value: lira }
+          - { label: "Oda", value: oda }
+          - { label: "Elegía", value: elegia }
+          - { label: "Égloga", value: egloga }
+          - { label: "Himno", value: himno }
+          - { label: "Balada", value: balada }
+          - { label: "Glosa", value: glosa }
+          - { label: "Copla", value: copla }
+          - { label: "Seguidilla", value: seguidilla }
+          - { label: "Letrilla", value: letrilla }
+          - { label: "Villancico", value: villancico }
+          - { label: "Serranilla", value: serranilla }
+          - { label: "Haiku", value: haiku }
+          - { label: "Tanka", value: tanka }
+          - { label: "Polimétrico", value: polimetrico }
+          - { label: "Verso libre", value: verso-libre }
+          - { label: "Prosa poética", value: prosa-poetica }
+      - label: "Movimiento"
+        name: movimiento
+        widget: select
+        required: false
+        hint: "El Siglo de Oro se cataloga como Renacimiento o Barroco."
+        options:
+          - { label: "Medieval", value: medieval }
+          - { label: "Renacimiento", value: renacimiento }
+          - { label: "Barroco", value: barroco }
+          - { label: "Neoclasicismo", value: neoclasicismo }
+          - { label: "Romanticismo", value: romanticismo }
+          - { label: "Realismo", value: realismo }
+          - { label: "Modernismo", value: modernismo }
+          - { label: "Posmodernismo", value: posmodernismo }
+          - { label: "Generación del 98", value: generacion-98 }
+          - { label: "Vanguardia", value: vanguardia }
+          - { label: "Generación del 27", value: generacion-27 }
+          - { label: "Posguerra", value: posguerra }
+          - { label: "Contemporáneo", value: contemporaneo }
+          - { label: "Popular y tradicional", value: popular-tradicional }
+      - label: "Temas"
+        name: temas
+        widget: select
+        multiple: true
+        min: 1
+        hint: "Conceptos abstractos. Lo habitual son 2 o 3."
+        options:
+          - { label: "Amor", value: amor }
+          - { label: "Desamor", value: desamor }
+          - { label: "Muerte", value: muerte }
+          - { label: "Tiempo", value: tiempo }
+          - { label: "Naturaleza", value: naturaleza }
+          - { label: "Mar", value: mar }
+          - { label: "Noche", value: noche }
+          - { label: "Dios", value: dios }
+          - { label: "Soledad", value: soledad }
+          - { label: "Memoria", value: memoria }
+          - { label: "Infancia", value: infancia }
+          - { label: "Patria", value: patria }
+          - { label: "Exilio", value: exilio }
+          - { label: "Libertad", value: libertad }
+          - { label: "Justicia", value: justicia }
+          - { label: "Belleza", value: belleza }
+          - { label: "Fe", value: fe }
+          - { label: "Duda", value: duda }
+          - { label: "Melancolía", value: melancolia }
+          - { label: "Alegría", value: alegria }
+          - { label: "Esperanza", value: esperanza }
+          - { label: "Dolor", value: dolor }
+          - { label: "Trabajo", value: trabajo }
+          - { label: "Amistad", value: amistad }
+          - { label: "Sueño", value: sueno }
+          - { label: "Vejez", value: vejez }
+          - { label: "Juventud", value: juventud }
+          - { label: "Ciudad", value: ciudad }
+          - { label: "Viaje", value: viaje }
+          - { label: "Guerra", value: guerra }
+          - { label: "Paz", value: paz }
+          - { label: "Arte", value: arte }
+          - { label: "Poesía misma", value: poesia-misma }
+          - { label: "Silencio", value: silencio }
+          - { label: "Identidad", value: identidad }
+          - { label: "Deseo", value: deseo }
+          - { label: "Ausencia", value: ausencia }
+          - { label: "Humor", value: humor }
+          - { label: "Humor negro", value: humor-negro }
+          - { label: "Virtud", value: virtud }
+          - { label: "Familia", value: familia }
+      - label: "Motivos"
+        name: motivos
+        widget: select
+        multiple: true
+        required: false
+        default: []
+        hint: "Figuras o elementos concretos presentes en el poema (la amada, la luna, el reloj)."
+        options:
+          - { label: "La amada", value: amada }
+          - { label: "El amado", value: amado }
+          - { label: "Yo lírico", value: yo-lirico }
+          - { label: "Dios", value: dios-figura }
+          - { label: "La muerte personificada", value: la-muerte-personificada }
+          - { label: "Luna", value: luna }
+          - { label: "Sol", value: sol }
+          - { label: "Mar", value: mar-figura }
+          - { label: "Río", value: rio }
+          - { label: "Montaña", value: montana }
+          - { label: "Jardín", value: jardin }
+          - { label: "Rosa", value: rosa }
+          - { label: "Ruiseñor", value: ruisenor }
+          - { label: "Reloj", value: reloj }
+          - { label: "Espejo", value: espejo }
+          - { label: "Ventana", value: ventana }
+          - { label: "Puerta", value: puerta }
+          - { label: "Camino", value: camino }
+          - { label: "Barco", value: barco }
+          - { label: "Estrella", value: estrella }
+          - { label: "Ceniza", value: ceniza }
+          - { label: "Lágrima", value: lagrima }
+          - { label: "Sangre", value: sangre }
+          - { label: "Fuego", value: fuego }
+          - { label: "Sombra", value: sombra }
+          - { label: "Espada", value: espada }
+          - { label: "Libro", value: libro }
+          - { label: "Lira", value: lira }
+          - { label: "Sepulcro", value: sepulcro }
+          - { label: "Ruinas", value: ruinas }
+          - { label: "Ojo", value: ojo }
+          - { label: "Noche", value: noche }
+          - { label: "Caballo", value: caballo }
+          - { label: "Ciudad", value: ciudad }
+          - { label: "Palma", value: palma }
+          - { label: "Cóndor", value: condor }
+          - { label: "Muñeca", value: muneca }
+          - { label: "Cruz", value: cruz }
+          - { label: "Corazón", value: corazon }
+          - { label: "Mano", value: mano }
+          - { label: "Cielo", value: cielo }
+          - { label: "Boca", value: boca }
+          - { label: "Flor", value: flor }
+          - { label: "Viento", value: viento }
+          - { label: "Beso", value: beso }
+          - { label: "Ave", value: ave }
+          - { label: "Alas", value: alas }
+          - { label: "Nube", value: nube }
+
+      # --- Ilustración y pódcast ---
+      - { label: "Ilustración", name: ilustracion, widget: image, required: false, hint: "PNG apaisado 3:2 (1536 × 1024), sin texto ni marco. Nombre del archivo: poema-<slug>.png." }
+      - { label: "Foco de la ilustración (%)", name: foco, widget: number, value_type: int, min: 0, max: 100, step: 1, required: false, hint: "Qué franja horizontal de la ilustración se ve en la cabecera. 0 = borde superior, 50 = centro, 100 = borde inferior. Vacío = 8. Súbelo si la cabecera deja demasiado aire arriba; bájalo si corta lo importante." }
+      - { label: "Episodio del pódcast (Spotify)", name: spotify_url, widget: string, required: false, pattern: ['^https://open\.spotify\.com/', 'Debe empezar con https://open.spotify.com/'] }
+
+      # --- Nota y firma ---
+      - { label: "Nota del curador", name: nota_curador, widget: markdown, required: false, hint: "Una idea por nota: procedencia, variantes o contexto. Admite cursiva y enlaces." }
+      - label: "Curador (firma pública)"
+        name: curador
+        widget: select
+        default: "Don Alejandro"
+        options: ["Don Alejandro"]
+        hint: "Para añadir otro curador hay que sumarlo a esta lista en la configuración del panel."
+      - { label: "¿La firma es un seudónimo?", name: es_seudonimo, widget: boolean, default: true, hint: "Don Alejandro: sí." }
+      - { label: "Nombre real (privado)", name: nombre_real, widget: string, required: false, default: "Alejandro Morales Loaiza", hint: "Identidad legal de quien firma con seudónimo; no se muestra en la página. Don Alejandro: «Alejandro Morales Loaiza». Vacío si la firma no es un seudónimo." }
 
   - name: formas
     label: "Formas"
@@ -254,43 +281,43 @@ collections:
         widget: select
         hint: "El archivo se guarda con este nombre y la ficha aparece en /tipos/<forma>/. Debe coincidir con una forma existente."
         options:
-          - soneto
-          - silva
-          - madrigal
-          - romance
-          - romance-heroico
-          - romancillo
-          - endecha
-          - decima
-          - redondilla
-          - cuarteta
-          - cuarteto
-          - cuarteto-lira
-          - serventesio
-          - quintilla
-          - sextilla
-          - terceto
-          - pareado
-          - quinteto
-          - sexteto
-          - octava-real
-          - lira
-          - oda
-          - elegia
-          - egloga
-          - himno
-          - balada
-          - glosa
-          - copla
-          - seguidilla
-          - letrilla
-          - villancico
-          - serranilla
-          - haiku
-          - tanka
-          - polimetrico
-          - verso-libre
-          - prosa-poetica
+          - { label: "Soneto", value: soneto }
+          - { label: "Silva", value: silva }
+          - { label: "Madrigal", value: madrigal }
+          - { label: "Romance", value: romance }
+          - { label: "Romance heroico", value: romance-heroico }
+          - { label: "Romancillo", value: romancillo }
+          - { label: "Endecha", value: endecha }
+          - { label: "Décima", value: decima }
+          - { label: "Redondilla", value: redondilla }
+          - { label: "Cuarteta", value: cuarteta }
+          - { label: "Cuarteto", value: cuarteto }
+          - { label: "Cuarteto-lira", value: cuarteto-lira }
+          - { label: "Serventesio", value: serventesio }
+          - { label: "Quintilla", value: quintilla }
+          - { label: "Sextilla", value: sextilla }
+          - { label: "Terceto", value: terceto }
+          - { label: "Pareado", value: pareado }
+          - { label: "Quinteto", value: quinteto }
+          - { label: "Sexteto", value: sexteto }
+          - { label: "Octava real", value: octava-real }
+          - { label: "Lira", value: lira }
+          - { label: "Oda", value: oda }
+          - { label: "Elegía", value: elegia }
+          - { label: "Égloga", value: egloga }
+          - { label: "Himno", value: himno }
+          - { label: "Balada", value: balada }
+          - { label: "Glosa", value: glosa }
+          - { label: "Copla", value: copla }
+          - { label: "Seguidilla", value: seguidilla }
+          - { label: "Letrilla", value: letrilla }
+          - { label: "Villancico", value: villancico }
+          - { label: "Serranilla", value: serranilla }
+          - { label: "Haiku", value: haiku }
+          - { label: "Tanka", value: tanka }
+          - { label: "Polimétrico", value: polimetrico }
+          - { label: "Verso libre", value: verso-libre }
+          - { label: "Prosa poética", value: prosa-poetica }
       - { label: "Descripción", name: descripcion, widget: text, hint: "Prosa breve que explica en qué consiste la forma. Admite *cursiva* para títulos de obra (p. ej. *Cantos de vida y esperanza*)." }
       - { label: "Autor del ejemplo", name: ejemplo_autor, widget: string, hint: "Regla editorial: el verso debe ser de un autor en dominio público. Reproduce el texto tal cual." }
       - { label: "Obra del ejemplo", name: ejemplo_obra, widget: string, required: false, hint: "Opcional. Título de la obra o del poema del que procede el ejemplo." }
@@ -320,9 +347,12 @@ collections:
       - label: "Tipo"
         name: tipo
         widget: select
-        options: [director, clasico, colaborador]
+        # «director» está reservado a la ficha de Alejandro: no se ofrece aquí.
+        options:
+          - { label: "Clásico", value: clasico }
+          - { label: "Colaborador", value: colaborador }
         default: clasico
-      - { label: "Descripción (para buscadores)", name: descripcion, widget: text, required: false, hint: "Resumen breve del autor para SEO (metadatos y JSON-LD). No se muestra en la ficha; la biografía visible va en el Cuerpo." }
+      - { label: "Descripción (para buscadores)", name: descripcion, widget: text, required: false, hint: "Una frase corta para buscadores; no se muestra en la ficha. Modelo: «Poeta nicaragüense del siglo XIX.» o «Poeta modernista venezolano, autor de «El galante milagro».». Nunca «Biografía de…»." }
       - label: "Nacionalidad"
         name: nacionalidad
         widget: select
@@ -350,7 +380,7 @@ collections:
       - { label: "También figura en (hostname)", name: tambien_en, widget: string, required: false, hint: "Ej.: elfabulario.com. El slug debe ser idéntico en ambos portales." }
       - { label: "Usuario de GitHub", name: github_username, widget: string, required: false, hint: "Solo colaboradores. Tu handle de GitHub (sin @). Habilita el control de propiedad en los PR." }
       - { label: "Nombre real (privado)", name: nombre_real, widget: string, required: false, hint: "Solo colaboradores que firman con seudónimo. Identidad legal; no se muestra en la ficha." }
-      - { label: "Cuerpo (biografía extendida)", name: body, widget: markdown }
+      - { label: "Biografía", name: body, widget: markdown, hint: "Dos o tres párrafos sobre su faceta poética. Si también figura en El Fabulario, aquí se habla de su poesía y allá de su prosa." }
 
   - name: "entradas"
     label: "Entradas"
@@ -379,16 +409,23 @@ collections:
       - { name: "titulo", label: "Título", widget: "string" }
       - { name: "fecha", label: "Fecha de publicación", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { name: "fecha_actualizada", label: "Fecha de actualización", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
-      - { name: "resumen", label: "Resumen", widget: "text", required: false }
+      - { name: "resumen", label: "Resumen", widget: "text", required: false, hint: "Una o dos frases. Se muestra en el listado de la bitácora y es la descripción para Google y al compartir el enlace." }
       - { name: "ilustracion", label: "Ilustración", widget: "image", required: false }
       - { name: "foco", label: "Foco de la ilustración (%)", widget: "number", value_type: int, min: 0, max: 100, step: 1, required: false, hint: "Qué franja horizontal de la ilustración se ve en la cabecera. 0 = borde superior, 50 = centro, 100 = borde inferior. Vacío = 8. Súbelo si la cabecera deja demasiado aire arriba; bájalo si corta lo importante." }
       - { name: "spotify_url", label: "Enlace a Spotify", widget: "string", required: false, pattern: ['^https://open\.spotify\.com/', 'Debe empezar con https://open.spotify.com/'] }
-      - { name: "borrador", label: "Borrador", widget: "boolean", default: false }
+      - { name: "borrador", label: "Borrador", widget: "boolean", default: true, hint: "Desmárcalo para que la entrada se muestre en el sitio." }
 
       # --- Firma del curador ---
-      - { name: "curador", label: "Curador (firma pública)", widget: "string", default: "Don Alejandro" }
-      - { name: "es_seudonimo", label: "¿La firma es un seudónimo?", widget: "boolean", default: true }
-      - { name: "nombre_real", label: "Nombre real (privado)", widget: "string", required: false }
+      # Fuente externa (texto ajeno reproducido literal): seudónimo «no» y
+      # nombre real vacío. La compilación rechaza combinaciones incoherentes.
+      - name: "curador"
+        label: "Curador o fuente (firma pública)"
+        widget: "select"
+        default: "Don Alejandro"
+        options: ["Don Alejandro", "El tesoro de la juventud"]
+        hint: "Se muestra como «por …». Para un texto ajeno reproducido literal, elige su fuente. Para añadir un curador o una fuente hay que sumarlos a esta lista en la configuración del panel."
+      - { name: "es_seudonimo", label: "¿La firma es un seudónimo?", widget: "boolean", default: true, hint: "Don Alejandro: sí. Una fuente: no." }
+      - { name: "nombre_real", label: "Nombre real (privado)", widget: "string", required: false, default: "Alejandro Morales Loaiza", hint: "Identidad legal de quien firma con seudónimo; no se muestra. Don Alejandro: «Alejandro Morales Loaiza». Fuente o firma con nombre real: vacío." }
 
       # --- Discriminador de formato ---
       - name: "tipo"

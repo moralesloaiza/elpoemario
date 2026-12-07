@@ -11,7 +11,6 @@ ilustracion: ../../assets/uploads/entrada-por-que-debemos-leer-a-los-poetas.png
 borrador: false
 curador: El tesoro de la juventud
 es_seudonimo: false
-nombre_real: ""
 tipo: bitacora
 ---
 ## El Libro de la poesía*

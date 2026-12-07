@@ -5,12 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
     <title>Editor — El Poemario</title>
+    <style>
+      /* Pestaña «Flujo editorial» oculta: con un solo editor no se usa. El
+         flujo sigue activo por debajo (cada guardado abre un PR) porque main
+         está protegida. Sigue accesible en /admin/#/workflow. */
+      a[href="#/workflow"] {
+        display: none !important;
+      }
+    </style>
   </head>
   <body>
     <script
-      src="https://unpkg.com/decap-cms@3.17.3/dist/decap-cms.js"
-      integrity="sha384-RWRzuHfiZSWCt3nEvG7B0v3cMgM1C2UuJmgBSL92GQh4uXmNSkbcthql/mNBqvjr"
+      src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"
+      integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D"
       crossorigin="anonymous"
     ></script>
+    <script src="/admin/panel.js"></script>
   </body>
 </html>
