@@ -81,7 +81,8 @@ const { Content } = await render(pagina);
 
       <div class="campo">
         <label for="texto">Texto</label>
-        <textarea id="texto" name="texto" rows="14" required maxlength="20000"></textarea>
+        <textarea id="texto" name="texto" rows="14" required maxlength="20000" aria-describedby="texto-ayuda"></textarea>
+        <small id="texto-ayuda" class="ayuda">Escríbelo tal como es: cada salto de línea, un verso; cada línea en blanco, una estrofa. Si es un clásico, dinos en «Procedencia» de qué edición lo tomas.</small>
       </div>
 
       <div class="campo">
@@ -99,17 +100,14 @@ const { Content } = await render(pagina);
         <label class="checkbox">
           <input type="checkbox" name="derechos" value="si" required />
           <span>
-            Declaro que el texto es mío o de dominio público, y autorizo a
-            <em>El Poemario</em> a publicarlo con la firma indicada. Enviarlo no
-            garantiza su publicación.
+            El texto es mío o de dominio público, y autorizo que se publique
+            con la firma indicada.
           </span>
         </label>
         <label class="checkbox">
           <input type="checkbox" name="privacidad" value="si" required />
           <span>
-            He leído la <a href="/privacidad/">política de privacidad</a> y acepto
-            que <em>El Poemario</em> trate mis datos para valorar y, en su caso,
-            publicar el texto.
+            Acepto la <a href="/privacidad/">política de privacidad</a>.
           </span>
         </label>
       </div>
