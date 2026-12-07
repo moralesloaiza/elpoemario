@@ -2,6 +2,8 @@
 titulo: Canto de golondrina
 resumen: "«Canto de golondrina», de Domingo Ramón Hernández: la golondrina vuelve de cruzar los mares y halla que ya no existe el alero donde nació."
 fecha: 2026-12-07
+ilustracion: ../../assets/uploads/poema-canto-de-golondrina.png
+foco: 5
 borrador: true
 tipo: serventesio
 movimiento: romanticismo
@@ -33,7 +35,7 @@ del pobre techo donde nací.
 Mis tiernos padres allí miraron
 por vez primera la luz brillar,
 y allí más tarde me acariciaron,
-fuerza me dieron y me eché a volar.
+fuerza me dieron y eché a volar.
 
 Naturaleza me dio un tesoro,
 que siempre avara gocé feliz,
