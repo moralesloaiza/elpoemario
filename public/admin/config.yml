@@ -39,6 +39,7 @@ collections:
     label: "Poemas"
     label_singular: "Poema"
     folder: "src/content/poemas"
+    preview_path: "poemas/{{slug}}"
     media_folder: "../../assets/uploads"
     public_folder: "../../assets/uploads"
     create: true
@@ -335,6 +336,7 @@ collections:
     label: "Autores"
     label_singular: "Autor"
     folder: "src/content/autores"
+    preview_path: "autores/{{slug}}"
     media_folder: "../../assets/uploads"
     public_folder: "../../assets/uploads"
     create: true
