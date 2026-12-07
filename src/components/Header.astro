@@ -257,13 +257,28 @@ const { variante = 'solido' } = Astro.props;
                 opacity var(--dur-fast) var(--ease-standard);
   }
 
+  /* ---------- Escritorio estrecho: nav compacta ----------
+     La fila completa (wordmark + 6 enlaces con «Colaborar» + lupa +
+     conmutador) necesita ~1145px en modo día (el rótulo «Noche» es más ancho
+     que «Día»). Entre 1041 y 1160px se compacta en vez de quitar enlaces:
+     menos hueco entre ítems y el conmutador solo con el icono (el aria-label
+     ya lo nombra). Medido con Playwright en dic 2026. Si se añade o quita un
+     enlace, recalibrar aquí. */
+  @media (min-width: 1041px) and (max-width: 1160px) {
+    .internal-links {
+      gap: var(--space-md);
+    }
+    .tema-toggle {
+      padding-inline: var(--space-xs);
+    }
+    .tema-toggle-texto {
+      display: none;
+    }
+  }
+
   /* ---------- Móvil/tablet: nav tras la hamburguesa ----------
-     Breakpoint a 1160px: la fila completa (wordmark + 6 enlaces con
-     «Colaborar» + lupa + conmutador) necesita ~1145px en modo día (el rótulo
-     «Noche» es más ancho que «Día»); por debajo, «Acerca de» partía en dos
-     líneas. Medido con Playwright en dic 2026. Si se añade o quita un enlace,
-     recalibrar aquí y en Buscador.astro. */
-  @media (max-width: 1160px) {
+     Breakpoint a 1040px: por debajo, ni la nav compacta cabe. */
+  @media (max-width: 1040px) {
     .nav-toggle {
       display: flex;
     }
@@ -374,7 +389,7 @@ const { variante = 'solido' } = Astro.props;
      puede ser transparente sobre la imagen). Fondo oscuro fijo + regla oro;
      los enlaces ya van en tinta clara. Mayor especificidad que la regla del
      media query base, así que basta con redefinir fondo y borde. */
-  @media (max-width: 1160px) {
+  @media (max-width: 1040px) {
     header.overlay .internal-links {
       background: var(--hero-surface);
       border-bottom-color: var(--hero-rule);
