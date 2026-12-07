@@ -1,0 +1,244 @@
+{
+  "valores": [
+    {
+      "slug": "amada",
+      "nombre": "La amada",
+      "definicion": "La mujer amada como figura del poema."
+    },
+    {
+      "slug": "amado",
+      "nombre": "El amado",
+      "definicion": "El hombre amado como figura del poema."
+    },
+    {
+      "slug": "yo-lirico",
+      "nombre": "Yo lírico",
+      "definicion": "La voz del poeta como protagonista explícita."
+    },
+    {
+      "slug": "dios-figura",
+      "nombre": "Dios",
+      "definicion": "Dios como interlocutor o figura presente."
+    },
+    {
+      "slug": "la-muerte-personificada",
+      "nombre": "La muerte personificada",
+      "definicion": "La muerte con rasgos de persona."
+    },
+    {
+      "slug": "luna",
+      "nombre": "Luna",
+      "definicion": "La luna."
+    },
+    {
+      "slug": "sol",
+      "nombre": "Sol",
+      "definicion": "El sol."
+    },
+    {
+      "slug": "mar-figura",
+      "nombre": "Mar",
+      "definicion": "El mar como interlocutor o símbolo activo."
+    },
+    {
+      "slug": "rio",
+      "nombre": "Río",
+      "definicion": "El río."
+    },
+    {
+      "slug": "montana",
+      "nombre": "Montaña",
+      "definicion": "La montaña o la cumbre."
+    },
+    {
+      "slug": "jardin",
+      "nombre": "Jardín",
+      "definicion": "El jardín."
+    },
+    {
+      "slug": "rosa",
+      "nombre": "Rosa",
+      "definicion": "La rosa."
+    },
+    {
+      "slug": "ruisenor",
+      "nombre": "Ruiseñor",
+      "definicion": "El ruiseñor."
+    },
+    {
+      "slug": "reloj",
+      "nombre": "Reloj",
+      "definicion": "El reloj."
+    },
+    {
+      "slug": "espejo",
+      "nombre": "Espejo",
+      "definicion": "El espejo."
+    },
+    {
+      "slug": "ventana",
+      "nombre": "Ventana",
+      "definicion": "La ventana."
+    },
+    {
+      "slug": "puerta",
+      "nombre": "Puerta",
+      "definicion": "La puerta."
+    },
+    {
+      "slug": "camino",
+      "nombre": "Camino",
+      "definicion": "El camino o la senda."
+    },
+    {
+      "slug": "barco",
+      "nombre": "Barco",
+      "definicion": "El barco o la nave."
+    },
+    {
+      "slug": "estrella",
+      "nombre": "Estrella",
+      "definicion": "Las estrellas y los astros."
+    },
+    {
+      "slug": "ceniza",
+      "nombre": "Ceniza",
+      "definicion": "La ceniza."
+    },
+    {
+      "slug": "lagrima",
+      "nombre": "Lágrima",
+      "definicion": "Las lágrimas."
+    },
+    {
+      "slug": "sangre",
+      "nombre": "Sangre",
+      "definicion": "La sangre."
+    },
+    {
+      "slug": "fuego",
+      "nombre": "Fuego",
+      "definicion": "El fuego o la llama."
+    },
+    {
+      "slug": "sombra",
+      "nombre": "Sombra",
+      "definicion": "La sombra."
+    },
+    {
+      "slug": "espada",
+      "nombre": "Espada",
+      "definicion": "La espada."
+    },
+    {
+      "slug": "libro",
+      "nombre": "Libro",
+      "definicion": "El libro."
+    },
+    {
+      "slug": "lira",
+      "nombre": "Lira",
+      "definicion": "La lira, instrumento del poeta."
+    },
+    {
+      "slug": "sepulcro",
+      "nombre": "Sepulcro",
+      "definicion": "El sepulcro o la tumba."
+    },
+    {
+      "slug": "ruinas",
+      "nombre": "Ruinas",
+      "definicion": "Las ruinas."
+    },
+    {
+      "slug": "ojo",
+      "nombre": "Ojo",
+      "definicion": "Los ojos o la mirada."
+    },
+    {
+      "slug": "noche",
+      "nombre": "Noche",
+      "definicion": "La noche como escenario o figura concreta."
+    },
+    {
+      "slug": "caballo",
+      "nombre": "Caballo",
+      "definicion": "El caballo."
+    },
+    {
+      "slug": "ciudad",
+      "nombre": "Ciudad",
+      "definicion": "Una ciudad concreta o su paisaje."
+    },
+    {
+      "slug": "palma",
+      "nombre": "Palma",
+      "definicion": "La palma o la palmera."
+    },
+    {
+      "slug": "condor",
+      "nombre": "Cóndor",
+      "definicion": "El cóndor."
+    },
+    {
+      "slug": "muneca",
+      "nombre": "Muñeca",
+      "definicion": "La muñeca."
+    },
+    {
+      "slug": "cruz",
+      "nombre": "Cruz",
+      "definicion": "La cruz."
+    },
+    {
+      "slug": "corazon",
+      "nombre": "Corazón",
+      "definicion": "El corazón."
+    },
+    {
+      "slug": "mano",
+      "nombre": "Mano",
+      "definicion": "La mano."
+    },
+    {
+      "slug": "cielo",
+      "nombre": "Cielo",
+      "definicion": "El cielo."
+    },
+    {
+      "slug": "boca",
+      "nombre": "Boca",
+      "definicion": "La boca o los labios."
+    },
+    {
+      "slug": "flor",
+      "nombre": "Flor",
+      "definicion": "Las flores."
+    },
+    {
+      "slug": "viento",
+      "nombre": "Viento",
+      "definicion": "El viento."
+    },
+    {
+      "slug": "beso",
+      "nombre": "Beso",
+      "definicion": "El beso."
+    },
+    {
+      "slug": "ave",
+      "nombre": "Ave",
+      "definicion": "Las aves."
+    },
+    {
+      "slug": "alas",
+      "nombre": "Alas",
+      "definicion": "Las alas."
+    },
+    {
+      "slug": "nube",
+      "nombre": "Nube",
+      "definicion": "Las nubes."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "valores": [
+    {
+      "slug": "soneto",
+      "nombre": "Soneto",
+      "definicion": "Catorce endecasílabos repartidos en dos cuartetos y dos tercetos."
+    },
+    {
+      "slug": "silva",
+      "nombre": "Silva",
+      "definicion": "Combinación libre de endecasílabos y heptasílabos, con rima consonante libre o versos sueltos."
+    },
+    {
+      "slug": "madrigal",
+      "nombre": "Madrigal",
+      "definicion": "Poema breve de endecasílabos y heptasílabos, de tema amoroso o pastoril."
+    },
+    {
+      "slug": "romance",
+      "nombre": "Romance",
+      "definicion": "Serie indefinida de octosílabos con rima asonante en los versos pares."
+    },
+    {
+      "slug": "romance-heroico",
+      "nombre": "Romance heroico",
+      "definicion": "Romance en endecasílabos."
+    },
+    {
+      "slug": "romancillo",
+      "nombre": "Romancillo",
+      "definicion": "Romance de versos de menos de ocho sílabas."
+    },
+    {
+      "slug": "endecha",
+      "nombre": "Endecha",
+      "definicion": "Cuatro versos de seis o siete sílabas con rima asonante, de tono triste."
+    },
+    {
+      "slug": "decima",
+      "nombre": "Décima",
+      "definicion": "Diez octosílabos con rima abbaaccddc (espinela)."
+    },
+    {
+      "slug": "redondilla",
+      "nombre": "Redondilla",
+      "definicion": "Cuatro octosílabos con rima consonante abba."
+    },
+    {
+      "slug": "cuarteta",
+      "nombre": "Cuarteta",
+      "definicion": "Cuatro octosílabos con rima consonante abab."
+    },
+    {
+      "slug": "cuarteto",
+      "nombre": "Cuarteto",
+      "definicion": "Cuatro versos de arte mayor con rima consonante ABBA."
+    },
+    {
+      "slug": "cuarteto-lira",
+      "nombre": "Cuarteto-lira",
+      "definicion": "Cuatro versos que alternan heptasílabos y endecasílabos, con rima aBaB."
+    },
+    {
+      "slug": "serventesio",
+      "nombre": "Serventesio",
+      "definicion": "Cuatro versos de arte mayor con rima consonante ABAB."
+    },
+    {
+      "slug": "quintilla",
+      "nombre": "Quintilla",
+      "definicion": "Cinco octosílabos con dos rimas, sin tres seguidas iguales ni pareado al final."
+    },
+    {
+      "slug": "sextilla",
+      "nombre": "Sextilla",
+      "definicion": "Seis versos de arte menor con rima variable."
+    },
+    {
+      "slug": "terceto",
+      "nombre": "Terceto",
+      "definicion": "Tres versos de arte mayor; encadenados, riman ABA BCB CDC…"
+    },
+    {
+      "slug": "pareado",
+      "nombre": "Pareado",
+      "definicion": "Dos versos que riman entre sí."
+    },
+    {
+      "slug": "quinteto",
+      "nombre": "Quinteto",
+      "definicion": "Cinco versos de arte mayor con las mismas reglas de rima que la quintilla."
+    },
+    {
+      "slug": "sexteto",
+      "nombre": "Sexteto",
+      "definicion": "Seis versos de arte mayor con rima variable."
+    },
+    {
+      "slug": "octava-real",
+      "nombre": "Octava real",
+      "definicion": "Ocho endecasílabos con rima ABABABCC."
+    },
+    {
+      "slug": "lira",
+      "nombre": "Lira",
+      "definicion": "Cinco versos (7-11-7-7-11) con rima aBabB."
+    },
+    {
+      "slug": "oda",
+      "nombre": "Oda",
+      "definicion": "Poema lírico de tono elevado que exalta o medita sobre un asunto."
+    },
+    {
+      "slug": "elegia",
+      "nombre": "Elegía",
+      "definicion": "Poema de lamento por una muerte o una pérdida."
+    },
+    {
+      "slug": "egloga",
+      "nombre": "Égloga",
+      "definicion": "Poema de pastores, a menudo dialogado, en un paisaje idealizado."
+    },
+    {
+      "slug": "himno",
+      "nombre": "Himno",
+      "definicion": "Canto solemne de alabanza o celebración."
+    },
+    {
+      "slug": "balada",
+      "nombre": "Balada",
+      "definicion": "Poema lírico-narrativo de raíz popular, a menudo con estribillo."
+    },
+    {
+      "slug": "glosa",
+      "nombre": "Glosa",
+      "definicion": "Poema que desarrolla unos versos ajenos, que van cerrando sus estrofas."
+    },
+    {
+      "slug": "copla",
+      "nombre": "Copla",
+      "definicion": "Estrofa breve de canción popular, por lo general de cuatro versos."
+    },
+    {
+      "slug": "seguidilla",
+      "nombre": "Seguidilla",
+      "definicion": "Cuatro versos (7-5-7-5) con rima asonante en los pares, a veces con estribillo."
+    },
+    {
+      "slug": "letrilla",
+      "nombre": "Letrilla",
+      "definicion": "Poema de estrofas breves con estribillo, de tono festivo o satírico."
+    },
+    {
+      "slug": "villancico",
+      "nombre": "Villancico",
+      "definicion": "Canción popular con estribillo; hoy, sobre todo, la de Navidad."
+    },
+    {
+      "slug": "serranilla",
+      "nombre": "Serranilla",
+      "definicion": "Poema medieval del encuentro de un caballero con una serrana."
+    },
+    {
+      "slug": "haiku",
+      "nombre": "Haiku",
+      "definicion": "Poema japonés de tres versos (5-7-5 sílabas) que fija un instante."
+    },
+    {
+      "slug": "tanka",
+      "nombre": "Tanka",
+      "definicion": "Poema japonés de cinco versos (5-7-5-7-7 sílabas)."
+    },
+    {
+      "slug": "polimetrico",
+      "nombre": "Polimétrico",
+      "definicion": "Poema que combina varias formas sin que domine ninguna."
+    },
+    {
+      "slug": "verso-libre",
+      "nombre": "Verso libre",
+      "definicion": "Versos sin metro ni rima fijos."
+    },
+    {
+      "slug": "prosa-poetica",
+      "nombre": "Prosa poética",
+      "definicion": "Texto en prosa con ritmo e intensidad de poema."
+    }
+  ]
+}

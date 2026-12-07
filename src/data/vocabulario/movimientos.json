@@ -1,0 +1,74 @@
+{
+  "valores": [
+    {
+      "slug": "medieval",
+      "nombre": "Medieval",
+      "definicion": "Poesía de la Edad Media: juglaría, clerecía y cancioneros."
+    },
+    {
+      "slug": "renacimiento",
+      "nombre": "Renacimiento",
+      "definicion": "Siglo XVI: endecasílabo italiano y petrarquismo."
+    },
+    {
+      "slug": "barroco",
+      "nombre": "Barroco",
+      "definicion": "Siglo XVII: culteranismo y conceptismo."
+    },
+    {
+      "slug": "neoclasicismo",
+      "nombre": "Neoclasicismo",
+      "definicion": "Siglo XVIII: razón, mesura y propósito didáctico."
+    },
+    {
+      "slug": "romanticismo",
+      "nombre": "Romanticismo",
+      "definicion": "Primera mitad del siglo XIX: pasión, subjetividad, libertad y nación."
+    },
+    {
+      "slug": "realismo",
+      "nombre": "Realismo",
+      "definicion": "Segunda mitad del siglo XIX: tono llano y reflexión moral."
+    },
+    {
+      "slug": "modernismo",
+      "nombre": "Modernismo",
+      "definicion": "De 1880 a 1915, aproximadamente: musicalidad, exotismo y renovación métrica."
+    },
+    {
+      "slug": "posmodernismo",
+      "nombre": "Posmodernismo",
+      "definicion": "Hacia 1905-1920: vuelta a lo sencillo e íntimo tras el modernismo."
+    },
+    {
+      "slug": "generacion-98",
+      "nombre": "Generación del 98",
+      "definicion": "Escritores españoles en torno a 1898: España como problema y sobriedad."
+    },
+    {
+      "slug": "vanguardia",
+      "nombre": "Vanguardia",
+      "definicion": "De 1910 a 1940, aproximadamente: ruptura de la forma (ultraísmo, creacionismo, surrealismo)."
+    },
+    {
+      "slug": "generacion-27",
+      "nombre": "Generación del 27",
+      "definicion": "Poetas españoles en torno a 1927, entre la tradición y la vanguardia."
+    },
+    {
+      "slug": "posguerra",
+      "nombre": "Posguerra",
+      "definicion": "Poesía española posterior a 1939: arraigo, desarraigo y poesía social."
+    },
+    {
+      "slug": "contemporaneo",
+      "nombre": "Contemporáneo",
+      "definicion": "Poesía desde mediados del siglo XX hasta hoy."
+    },
+    {
+      "slug": "popular-tradicional",
+      "nombre": "Popular y tradicional",
+      "definicion": "Poesía anónima de transmisión oral: coplas, romances, canciones."
+    }
+  ]
+}

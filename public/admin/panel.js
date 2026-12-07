@@ -220,18 +220,38 @@
     return Math.ceil(Math.min(a.nacimiento + 30, muerte) / 100);
   }
 
-  // Nombre visible de una opción de un select, leído de config.yml.
-  function etiquetas(coleccion, campo) {
-    var mapa = {};
-    var f = coleccion.get('fields').find(function (x) { return x.get('name') === campo; });
-    var opciones = f && f.get('options');
-    if (opciones) {
-      opciones.forEach(function (o) {
-        if (typeof o === 'string') mapa[o] = o;
-        else mapa[o.get('value')] = o.get('label');
+  // Nombres visibles de formas, movimientos, temas y motivos, leídos de la
+  // colección Vocabulario (src/data/vocabulario/*.json).
+  var vocabulario = null;
+
+  function cargarVocabulario(props) {
+    if (!vocabulario) {
+      vocabulario = Promise.all(
+        ['tipos', 'movimientos', 'temas', 'motivos'].map(function (archivo) {
+          return props.getCollection('vocabulario', archivo).then(
+            function (e) {
+              var d = e && e.get('data');
+              d = d && d.toJS ? d.toJS() : d;
+              var mapa = {};
+              ((d && d.valores) || []).forEach(function (v) { mapa[v.slug] = v.nombre; });
+              return mapa;
+            },
+            function () { return {}; }
+          );
+        })
+      ).then(function (r) {
+        return { tipo: r[0], movimiento: r[1], temas: r[2], motivos: r[3] };
       });
     }
-    return mapa;
+    return vocabulario;
+  }
+
+  // Sin vocabulario cargado, el slug con mayúscula inicial.
+  function nombreDe(mapa, slug) {
+    if (!slug) return '';
+    if (mapa && mapa[slug]) return mapa[slug];
+    var t = String(slug).replace(/-/g, ' ');
+    return t.charAt(0).toUpperCase() + t.slice(1);
   }
 
   // Datos del autor elegido en un campo de relación: Decap los guarda en
@@ -289,13 +309,9 @@
   }
 
   // ── Poemas ──────────────────────────────────────────────────────────────
-  function aplicarPoema(doc, props) {
+  function aplicarPoema(doc, props, vocab) {
     var d = props.entry.get('data').toJS();
-    var col = props.collection;
-    var tipos = etiquetas(col, 'tipo');
-    var movimientos = etiquetas(col, 'movimiento');
-    var temas = etiquetas(col, 'temas');
-    var motivos = etiquetas(col, 'motivos');
+    vocab = vocab || {};
     var autor = datosRelacion(props, 'autor', 'autores', d.autor);
     var traductor = datosRelacion(props, 'traductor', 'autores', d.traductor);
 
@@ -307,7 +323,7 @@
     nombreAutor = nombreAutor || d.autor || '';
 
     pintarIlustracion(doc, props, 'ilustracion', focoDe(props, 'poemas'));
-    texto(doc.querySelector('.hero-eyebrow') || doc.querySelector('.poema-kicker'), tipos[d.tipo] || '');
+    texto(doc.querySelector('.hero-eyebrow') || doc.querySelector('.poema-kicker'), nombreDe(vocab.tipo, d.tipo));
     texto(doc.querySelector('.hero-titulo') || doc.querySelector('.poema-titulo'), d.titulo || '');
     texto(enlaceAutor, nombreAutor);
 
@@ -330,8 +346,8 @@
     var celdas = doc.querySelectorAll('.poema-ficha .ficha-valor');
     var siglo = sigloDeAutor(autor);
     var valores = [
-      tipos[d.tipo],
-      movimientos[d.movimiento],
+      nombreDe(vocab.tipo, d.tipo),
+      nombreDe(vocab.movimiento, d.movimiento),
       siglo ? romano(siglo) : autor ? null : undefined,
       autor ? autor.nacionalidad || null : undefined,
     ];
@@ -370,8 +386,8 @@
       nota.remove();
     }
 
-    var chips = (d.temas || []).map(function (t) { return temas[t] || t; })
-      .concat((d.motivos || []).map(function (m) { return motivos[m] || m; }));
+    var chips = (d.temas || []).map(function (t) { return nombreDe(vocab.temas, t); })
+      .concat((d.motivos || []).map(function (m) { return nombreDe(vocab.motivos, m); }));
     var navChips = doc.querySelector('.poema-chips');
     if (chips.length && articulo) {
       if (!navChips) {
@@ -489,6 +505,9 @@
       componentDidMount: function () {
         var self = this;
         var slug = this.props.entry.get('newRecord') ? null : this.props.entry.get('slug');
+        if (coleccion === 'poemas') {
+          cargarVocabulario(this.props).then(function (v) { self.setState({ vocab: v }); });
+        }
         traerPlantilla(coleccion, slug).then(
           function (html) { self.setState({ html: html }); },
           function () { self.setState({ error: 'No se pudo cargar una página del sitio para la vista previa.' }); }
@@ -527,7 +546,7 @@
         var doc = this.marco && this.marco.contentDocument;
         if (!doc || !doc.body || !doc.querySelector('main')) return;
         try {
-          APLICAR[coleccion](doc, this.props);
+          APLICAR[coleccion](doc, this.props, this.state.vocab);
         } catch (e) {
           console.error('Vista previa:', e);
         }
