@@ -186,6 +186,10 @@ const { variante = 'solido' } = Astro.props;
     text-decoration: none;
     padding-block: var(--space-2xs);
     border-bottom: 2px solid transparent;
+    /* Un rótulo nunca parte en dos líneas: si no cabe, desborda (visible) en
+       vez de apilarse, y el fallo se nota en la medición del breakpoint. */
+    white-space: nowrap;
+    flex-shrink: 0;
     transition: color var(--dur-fast) var(--ease-standard),
                 border-color var(--dur-fast) var(--ease-standard);
   }
@@ -254,12 +258,12 @@ const { variante = 'solido' } = Astro.props;
   }
 
   /* ---------- Móvil/tablet: nav tras la hamburguesa ----------
-     Breakpoint a 1040px: la fila completa (wordmark + 6 enlaces + lupa +
-     conmutador) necesita ~1014px para caber; por debajo, «Acerca de» parte en
-     dos líneas. Recalibrado desde 1160px al retirar «Taller» de la nav (el
-     enlace vive ahora en la home y en la llamada del pie de poema). A partir de
-     aquí colapsa a hamburguesa. */
-  @media (max-width: 1040px) {
+     Breakpoint a 1160px: la fila completa (wordmark + 6 enlaces con
+     «Colaborar» + lupa + conmutador) necesita ~1145px en modo día (el rótulo
+     «Noche» es más ancho que «Día»); por debajo, «Acerca de» partía en dos
+     líneas. Medido con Playwright en dic 2026. Si se añade o quita un enlace,
+     recalibrar aquí y en Buscador.astro. */
+  @media (max-width: 1160px) {
     .nav-toggle {
       display: flex;
     }
@@ -370,7 +374,7 @@ const { variante = 'solido' } = Astro.props;
      puede ser transparente sobre la imagen). Fondo oscuro fijo + regla oro;
      los enlaces ya van en tinta clara. Mayor especificidad que la regla del
      media query base, así que basta con redefinir fondo y borde. */
-  @media (max-width: 1040px) {
+  @media (max-width: 1160px) {
     header.overlay .internal-links {
       background: var(--hero-surface);
       border-bottom-color: var(--hero-rule);
