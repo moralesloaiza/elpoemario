@@ -61,9 +61,9 @@ const {
 
   <div class="tc-body">
     <div class="tc-pick">
-      <p class="tc-step">Toca los versos</p>
+      <p class="tc-step">Elige los versos</p>
       <p class="tc-hint">
-        Toca un verso y luego otro para elegir el fragmento. Si cruzas una
+        Pulsa un verso y luego otro para elegir el fragmento. Si cruzas una
         estrofa, el salto se conserva en la tarjeta.
       </p>
       <div class="tc-versos" id="tc-versos"></div>
@@ -379,7 +379,7 @@ const {
       setLS(0);
 
       var block = selectedBlock();
-      if (block.length === 0) block = [{ t: 'v', s: 'Toca un verso…' }];
+      if (block.length === 0) block = [{ t: 'v', s: 'Pulsa un verso…' }];
 
       // El bloque inferior (cita, autor, marca, dominio) se ancla al pie con
       // holgura; aquí reservamos su alto para que los versos no lo invadan.
@@ -494,7 +494,7 @@ const {
             .catch(function () {});
         } else {
           descargar();
-          flash('Tu navegador no comparte imágenes; la descargué');
+          flash('Tu navegador no permite compartir imágenes: la tarjeta se descargó');
         }
       });
     }
