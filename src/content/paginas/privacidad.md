@@ -16,11 +16,13 @@ Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Mont
 
 **Si nos envías un texto con el formulario.** Tu nombre, tu correo, el texto y los datos que lo acompañan (título, autor, procedencia, firma y la nota opcional). El formulario no los guarda en ninguna base de datos: nos llegan como un correo a nuestro buzón.
 
-**Si nos escribes por correo.** Tu dirección y lo que nos cuentes en el mensaje. Lo mismo vale para las cartas que preparas desde [Contacto](/correspondencia/), que se envían desde tu propio programa de correo.
+**Si nos escribes desde [Escríbenos](/correspondencia/).** Tu firma, tu correo, el asunto, el poema al que te refieres, si lo indicas, y tu carta. Igual que el formulario de envío, nos llega como un correo y no se guarda en ninguna base de datos.
+
+**Si nos escribes por correo.** Tu dirección y lo que nos cuentes en el mensaje.
 
 **Si colaboras desde el panel editorial.** Tu usuario de GitHub y la firma con la que publicas. Si firmas con seudónimo, guardamos tu nombre real de forma privada, solo para fines de atribución y derechos.
 
-**Al visitar el sitio.** Nuestro proveedor de alojamiento, Cloudflare, procesa datos técnicos como la dirección IP para servir las páginas y protegerlas de ataques. Para contar visitas usamos Cloudflare Web Analytics, que no usa *cookies* ni te sigue entre sitios. En el formulario usamos Cloudflare Turnstile, que examina señales técnicas del navegador para distinguir personas de robots.
+**Al visitar el sitio.** Nuestro proveedor de alojamiento, Cloudflare, procesa datos técnicos como la dirección IP para servir las páginas y protegerlas de ataques. Para contar visitas usamos Cloudflare Web Analytics, que no usa *cookies* ni te sigue entre sitios. En los formularios usamos Cloudflare Turnstile, que examina señales técnicas del navegador para distinguir personas de robots.
 
 ## Para qué los usamos
 
@@ -32,21 +34,21 @@ Nunca vendemos ni cedemos tus datos, ni los usamos para enviarte publicidad.
 
 ## Con qué base legal
 
-Tratamos los datos del formulario y de tu correo con tu consentimiento, que nos das al marcar la casilla o al escribirnos. Puedes retirarlo cuando quieras, sin que eso afecte a lo que ya hayamos hecho. Los datos técnicos de seguridad y estadística se tratan por nuestro interés legítimo en mantener el sitio en funcionamiento.
+Tratamos los datos de los formularios y de tu correo con tu consentimiento, que nos das al marcar la casilla o al escribirnos. Puedes retirarlo cuando quieras, sin que eso afecte a lo que ya hayamos hecho. Los datos técnicos de seguridad y estadística se tratan por nuestro interés legítimo en mantener el sitio en funcionamiento.
 
 ## Qué se publica
 
-Si publicamos tu texto, solo aparecen el texto y la firma que elijas. Tu correo nunca se publica.
+Si publicamos tu texto, solo aparecen el texto y la firma que elijas. Una carta solo se publica si nos autorizas expresamente, y también con la firma que elijas. Tu correo nunca se publica.
 
 ## Cuánto tiempo los conservamos
 
-- Si no publicamos tu texto, borramos tu envío a los doce meses.
+- Si no publicamos tu texto o tu carta, borramos tu mensaje a los doce meses.
 - Si lo publicamos, conservamos tus datos de contacto mientras el texto siga en la antología, para poder avisarte de cualquier cambio.
 - Los datos técnicos los conserva Cloudflare durante el tiempo que fija su propia política.
 
 ## Quién más interviene
 
-- **Cloudflare, Inc.** aloja el sitio, envía el formulario a nuestro buzón y presta los servicios de estadística y Turnstile.
+- **Cloudflare, Inc.** aloja el sitio, envía los formularios a nuestro buzón y presta los servicios de estadística y Turnstile.
 - **GitHub, Inc.** aloja los textos de la antología y el panel editorial.
 - **Spotify**: algunos poemas incluyen un reproductor de nuestro pódcast. Al cargarse, Spotify puede instalar sus propias *cookies*; consulta su política de privacidad.
 

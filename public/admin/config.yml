@@ -586,6 +586,15 @@ collections:
           - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
           - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
           - { name: "body", label: "Contenido", widget: "markdown", required: false, hint: "Los enlaces externos abren en pestaña nueva automáticamente." }
+      - name: "panel"
+        label: "Colaborar · Guía del panel editorial"
+        file: "src/content/paginas/panel.md"
+        fields:
+          - { name: "rotulo", label: "Antetítulo", widget: "string", required: false }
+          - { name: "titulo", label: "Título (encabezado visible)", widget: "string", required: false }
+          - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
+          - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
+          - { name: "body", label: "Contenido", widget: "markdown", required: false, hint: "Guía para colaboradores con acceso al panel. Los enlaces externos abren en pestaña nueva automáticamente." }
       - name: "enviar"
         label: "Colaborar · Formulario de envío"
         file: "src/content/paginas/enviar.md"

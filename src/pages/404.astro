@@ -26,6 +26,8 @@ const { titulo, descripcion } = pagina.data;
       <span class="sep-diamante" aria-hidden="true"></span>
       <a class="accion" href="/autores/"><span>Ver autores</span><span class="galon galon--der" aria-hidden="true"></span></a>
     </nav>
+
+    <p class="pedir">¿Sabes qué poema buscabas? <a href="/correspondencia/?asunto=Petici%C3%B3n%20de%20poema">Pídenoslo</a> y lo buscamos.</p>
   </div>
 </Base>
 
@@ -60,6 +62,15 @@ const { titulo, descripcion } = pagina.data;
     color: var(--text-soft);
     max-width: var(--measure-narrow);
     margin: 0 auto;
+  }
+  .pedir {
+    margin: var(--space-xl) auto 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    color: var(--text-soft);
+  }
+  .pedir a {
+    color: var(--oro);
   }
   .acciones {
     font-family: var(--font-display);

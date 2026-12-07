@@ -1,6 +1,6 @@
 # elpoemario-envios
 
-Worker de Cloudflare que recibe el formulario de [/colaborar/enviar/](https://elpoemario.com/colaborar/enviar/) y lo reenvía por correo al buzón del equipo. No guarda datos: el envío solo existe en el correo que llega.
+Worker de Cloudflare que recibe los formularios de [/colaborar/enviar/](https://elpoemario.com/colaborar/enviar/) (envío de poemas) y de [/correspondencia/](https://elpoemario.com/correspondencia/) (cartas, con `tipo=carta`) y los reenvía por correo al buzón del equipo. No guarda datos: el envío solo existe en el correo que llega.
 
 Vive aparte del sitio porque Cloudflare Pages Functions no admite el binding `send_email`.
 

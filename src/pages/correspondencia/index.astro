@@ -1,17 +1,20 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { SITE_TITLE } from '../../consts';
+import { SITE_TITLE, TURNSTILE_SITE_KEY, ENVIOS_ENDPOINT } from '../../consts';
 import { getPagina } from '../../utils/paginas';
 import { render } from 'astro:content';
 
 // Intro prose comes from src/content/paginas/correspondencia.md (body),
 // editable in Decap. The form below stays in this template.
+// The letter is sent through the same Worker as /colaborar/enviar/
+// (workers/envios, route /api/envios) with tipo=carta: Turnstile + Email
+// Routing, no mail client needed. ?poema=<url> pre-fills «Poema referido».
 const pagina = await getPagina('correspondencia');
 const { Content } = await render(pagina);
 ---
 
 <Base
-  titulo={`${pagina.data.titulo} · ${SITE_TITLE}`}
+  titulo={`${pagina.data.titulo} · Contacto · ${SITE_TITLE}`}
   descripcion={pagina.data.descripcion}
 >
   <main class="page correspondencia">
@@ -27,12 +30,14 @@ const { Content } = await render(pagina);
       <Content />
     </section>
 
-    <form id="carta-form" class="carta-form" novalidate>
+    <form id="carta-form" class="carta-form" action={ENVIOS_ENDPOINT} method="post" novalidate>
+      <input type="hidden" name="tipo" value="carta" />
+
       <fieldset class="campo">
         <legend>¿Cómo firmas?</legend>
         <label class="radio">
           <input type="radio" name="modo" value="real" checked />
-          <span>Con mi nombre real</span>
+          <span>Con mi nombre</span>
         </label>
         <label class="radio">
           <input type="radio" name="modo" value="seudonimo" />
@@ -58,21 +63,17 @@ const { Content } = await render(pagina);
       </div>
 
       <div class="campo">
-        <label for="poema">Poema referido <span class="opcional">(opcional)</span></label>
+        <label for="correo">Tu correo</label>
         <input
-          type="text"
-          id="poema"
-          name="poema"
-          maxlength="200"
-          placeholder="Título o enlace de elpoemario.com"
-          aria-describedby="poema-ayuda poema-error"
+          type="email"
+          id="correo"
+          name="correo"
+          required
+          maxlength="254"
+          autocomplete="email"
+          aria-describedby="correo-ayuda"
         />
-        <small id="poema-ayuda" class="ayuda">
-          Si la carta discute un poema concreto, escribe su título o pega
-          el enlace (solo se aceptan enlaces de <em>elpoemario.com</em>).
-          Si no, deja el campo vacío.
-        </small>
-        <p id="poema-error" class="error" role="alert" hidden></p>
+        <small id="correo-ayuda" class="ayuda">Solo para responderte. Nunca lo publicamos.</small>
       </div>
 
       <div class="campo">
@@ -88,68 +89,71 @@ const { Content } = await render(pagina);
       </div>
 
       <div class="campo">
+        <label for="poema">Poema referido <span class="opcional">(opcional)</span></label>
+        <input
+          type="text"
+          id="poema"
+          name="poema"
+          maxlength="200"
+          placeholder="Título o enlace de elpoemario.com"
+          aria-describedby="poema-ayuda poema-error"
+        />
+        <small id="poema-ayuda" class="ayuda">
+          Si escribes sobre un poema concreto, pon su título o su enlace de <em>elpoemario.com</em>.
+        </small>
+        <p id="poema-error" class="error" role="alert" hidden></p>
+      </div>
+
+      <div class="campo">
         <label for="mensaje">Mensaje</label>
         <textarea
           id="mensaje"
           name="mensaje"
           rows="10"
           required
+          maxlength="10000"
           placeholder="Escribe aquí tu carta. Toma el tiempo que necesites."
         ></textarea>
       </div>
 
+      <div class="trampa" aria-hidden="true">
+        <label for="web">No rellenes este campo</label>
+        <input type="text" id="web" name="web" tabindex="-1" autocomplete="off" />
+      </div>
+
       <div class="campo consent">
         <label class="checkbox">
-          <input type="checkbox" id="consent" name="consent" required />
+          <input type="checkbox" name="publicar" value="si" />
           <span>
-            Autorizo a <em>El Poemario</em> a publicar selectivamente esta
-            carta junto a la réplica del curador, con la firma indicada.
+            Autorizo a <em>El Poemario</em> a publicar mi carta en la bitácora,
+            con la firma indicada y su respuesta <span class="opcional">(opcional)</span>.
+          </span>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" name="privacidad" value="si" required />
+          <span>
+            He leído y acepto la <a href="/privacidad/">política de privacidad</a>.
           </span>
         </label>
       </div>
 
+      <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-language="es" data-theme="auto"></div>
+
       <div class="actions">
-        <button type="submit" class="enviar">Preparar carta</button>
+        <button type="submit" class="enviar">Enviar la carta</button>
+        <p id="estado" class="estado" role="status" aria-live="polite"></p>
       </div>
     </form>
 
-    <section id="preview" class="preview" hidden aria-live="polite">
-      <div class="divisor" aria-hidden="true"><span></span><span></span><span></span></div>
-      <h2>Tu carta está lista</h2>
-      <p class="preview-intro">
-        Pulsa <em>Abrir cliente de correo</em> para enviarla desde tu app
-        predeterminada. Si no se abre, pulsa <em>Copiar al portapapeles</em>
-        y pega el mensaje en un correo manual a
-        <a href="mailto:contacto@elpoemario.com">contacto@elpoemario.com</a>.
-      </p>
-
-      <dl class="preview-meta">
-        <dt>Destinatario</dt>
-        <dd>contacto@elpoemario.com</dd>
-        <dt>Asunto</dt>
-        <dd id="preview-asunto"></dd>
-      </dl>
-
-      <pre id="preview-cuerpo" class="preview-cuerpo"></pre>
-
-      <div class="preview-actions">
-        <a id="preview-mailto" class="enviar" href="#">Abrir cliente de correo</a>
-        <button type="button" id="preview-copiar" class="enviar secundario">
-          Copiar al portapapeles
-        </button>
-      </div>
-      <p id="preview-feedback" class="preview-feedback" role="status"></p>
-    </section>
-
     <noscript>
       <p class="noscript-aviso">
-        Este formulario necesita JavaScript para preparar el correo. Si lo
-        tienes desactivado, escribe directamente a
-        <a href="mailto:contacto@elpoemario.com">contacto@elpoemario.com</a>.
+        Este formulario necesita JavaScript. Si lo tienes desactivado,
+        escríbenos a <a href="mailto:contacto@elpoemario.com">contacto@elpoemario.com</a>.
       </p>
     </noscript>
   </main>
 
+  <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script is:inline>
     (function () {
       const form = document.getElementById('carta-form');
@@ -159,14 +163,18 @@ const { Content } = await render(pagina);
       const radios = document.querySelectorAll('input[name="modo"]');
       const poemaInput = document.getElementById('poema');
       const poemaError = document.getElementById('poema-error');
-      const preview = document.getElementById('preview');
-      const previewAsunto = document.getElementById('preview-asunto');
-      const previewCuerpo = document.getElementById('preview-cuerpo');
-      const previewMailto = document.getElementById('preview-mailto');
-      const previewCopiar = document.getElementById('preview-copiar');
-      const previewFeedback = document.getElementById('preview-feedback');
+      const estado = document.getElementById('estado');
+      const boton = form.querySelector('button[type="submit"]');
 
       const HOSTS_PERMITIDOS = ['elpoemario.com', 'www.elpoemario.com'];
+
+      // Enlaces que llegan con datos: ?poema=<enlace> (desde un poema) rellena
+      // «Poema referido»; ?asunto=<texto> (búsqueda vacía, 404) rellena el asunto.
+      const params = new URLSearchParams(location.search);
+      const poemaParam = params.get('poema');
+      if (poemaParam) poemaInput.value = poemaParam.slice(0, 200);
+      const asuntoParam = params.get('asunto');
+      if (asuntoParam) document.getElementById('asunto').value = asuntoParam.slice(0, 160);
 
       // Anonymous mode: firma forced to "Un lector" and field locked.
       function aplicarModo() {
@@ -182,7 +190,6 @@ const { Content } = await render(pagina);
       radios.forEach((r) => r.addEventListener('change', aplicarModo));
       aplicarModo();
 
-      // Show/hide error on the "poema referido" field.
       function mostrarErrorPoema(msg) {
         poemaError.textContent = msg;
         poemaError.hidden = false;
@@ -195,45 +202,33 @@ const { Content } = await render(pagina);
       }
       poemaInput.addEventListener('input', limpiarErrorPoema);
 
-      // Validate the "poema" field: if it looks like a URL, must be on
-      // elpoemario.com. Free text (no "://") passes through.
+      // If the "poema" field looks like a URL, it must be on elpoemario.com.
       function validarPoema(valor) {
-        if (!valor) return { ok: true };
-        if (!valor.includes('://')) return { ok: true };
+        if (!valor || !valor.includes('://')) return { ok: true };
         let url;
         try {
           url = new URL(valor);
         } catch (err) {
-          return {
-            ok: false,
-            msg: 'El enlace no es una URL válida. Escribe solo el título, o pega una URL completa de elpoemario.com.',
-          };
+          return { ok: false, msg: 'El enlace no es válido. Escribe solo el título o pega un enlace completo de elpoemario.com.' };
         }
-        if (url.protocol !== 'http:' && url.protocol !== 'https:') {
-          return {
-            ok: false,
-            msg: 'Solo se aceptan enlaces http o https.',
-          };
-        }
-        if (!HOSTS_PERMITIDOS.includes(url.hostname)) {
-          return {
-            ok: false,
-            msg: 'Solo se aceptan enlaces de elpoemario.com. Si el poema está en otro sitio, escribe su título en su lugar.',
-          };
+        if ((url.protocol !== 'http:' && url.protocol !== 'https:') || !HOSTS_PERMITIDOS.includes(url.hostname)) {
+          return { ok: false, msg: 'Solo se aceptan enlaces de elpoemario.com. Si el poema está en otro sitio, escribe su título.' };
         }
         return { ok: true };
       }
 
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
+      function avisar(msg, tipo) {
+        estado.textContent = msg;
+        estado.dataset.tipo = tipo || '';
+      }
 
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
         if (!form.checkValidity()) {
           form.reportValidity();
           return;
         }
-
-        const poema = poemaInput.value.trim();
-        const validacion = validarPoema(poema);
+        const validacion = validarPoema(poemaInput.value.trim());
         if (!validacion.ok) {
           mostrarErrorPoema(validacion.msg);
           poemaInput.focus();
@@ -241,55 +236,28 @@ const { Content } = await render(pagina);
         }
         limpiarErrorPoema();
 
-        const modo = document.querySelector('input[name="modo"]:checked').value;
-        const modoEtiqueta = {
-          real: 'nombre real',
-          seudonimo: 'seudónimo',
-          anonimo: 'anónimo',
-        }[modo];
-
-        const valorFirma = firma.value.trim() || 'Un lector';
-        const asunto = document.getElementById('asunto').value.trim();
-        const mensaje = document.getElementById('mensaje').value.trim();
-
-        let cuerpo = '';
-        cuerpo += 'Firma: ' + valorFirma + ' (' + modoEtiqueta + ')\n';
-        if (poema) cuerpo += 'Poema referido: ' + poema + '\n';
-        cuerpo += '\n' + mensaje + '\n\n';
-        cuerpo += '---\n';
-        cuerpo += 'Autorizo la publicación selectiva de esta carta en El Poemario.';
-
-        const subject = '[El Poemario · Carta] ' + asunto;
-        const mailto =
-          'mailto:contacto@elpoemario.com' +
-          '?subject=' + encodeURIComponent(subject) +
-          '&body=' + encodeURIComponent(cuerpo);
-
-        previewAsunto.textContent = subject;
-        previewCuerpo.textContent = cuerpo;
-        previewMailto.setAttribute('href', mailto);
-        previewFeedback.textContent = '';
-
-        preview.hidden = false;
-        preview.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-
-      previewCopiar.addEventListener('click', async function () {
-        const texto =
-          'Para: contacto@elpoemario.com\n' +
-          'Asunto: ' + previewAsunto.textContent + '\n\n' +
-          previewCuerpo.textContent;
+        const datos = new FormData(form);
+        if (!datos.get('cf-turnstile-response')) {
+          avisar('Espera a que termine la verificación antirrobots y vuelve a pulsar «Enviar la carta».', 'error');
+          return;
+        }
+        boton.disabled = true;
+        avisar('Enviando…');
         try {
-          await navigator.clipboard.writeText(texto);
-          previewFeedback.textContent = 'Mensaje copiado. Pégalo en un correo nuevo.';
+          const r = await fetch(form.action, { method: 'POST', body: datos });
+          const res = await r.json().catch(() => ({}));
+          if (r.ok && res.ok) {
+            form.reset();
+            aplicarModo();
+            avisar('Recibida. Gracias por escribirnos: te responderemos a tu correo.', 'ok');
+          } else {
+            avisar(res.error || 'No pudimos enviar tu carta. Inténtalo de nuevo más tarde.', 'error');
+          }
         } catch (err) {
-          const range = document.createRange();
-          range.selectNodeContents(previewCuerpo);
-          const sel = window.getSelection();
-          sel.removeAllRanges();
-          sel.addRange(range);
-          previewFeedback.textContent =
-            'No pude copiar automáticamente. El mensaje quedó seleccionado: pulsa Ctrl+C (o Cmd+C).';
+          avisar('Sin conexión. Revisa tu red e inténtalo de nuevo.', 'error');
+        } finally {
+          boton.disabled = false;
+          if (window.turnstile) window.turnstile.reset();
         }
       });
     })();
@@ -385,6 +353,7 @@ const { Content } = await render(pagina);
      para que el campo se lea como "editable" sin desaparecer en la página.
      Hover/focus se señalan con borde oro + anillo, sin fondo hardcodeado. */
   .campo input[type='text'],
+  .campo input[type='email'],
   .campo textarea {
     font-family: var(--font-body);
     font-size: 1.05rem;
@@ -399,17 +368,20 @@ const { Content } = await render(pagina);
     transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
   }
   .campo input[type='text']::placeholder,
+  .campo input[type='email']::placeholder,
   .campo textarea::placeholder {
     color: var(--text-muted);
     opacity: 0.7;
     font-style: normal;
   }
   .campo input[type='text']:hover,
+  .campo input[type='email']:hover,
   .campo textarea:hover {
     background: var(--bg-elevated);
     border-color: var(--oro);
   }
   .campo input[type='text']:focus,
+  .campo input[type='email']:focus,
   .campo textarea:focus {
     background: var(--bg-elevated);
     border-color: var(--oro);
@@ -514,72 +486,30 @@ const { Content } = await render(pagina);
     color: var(--bg);
   }
 
-  /* --- Preview --- */
-  .preview {
-    max-width: var(--measure);
-    margin-inline: auto;
-    margin-top: var(--space-2xl);
+  .trampa {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
   }
-  .preview h2 {
-    font-family: var(--font-display);
-    font-size: var(--fs-xl);
-    text-align: center;
-    margin: var(--space-lg) 0 var(--space-md);
-    color: var(--text);
-  }
-  .preview-intro {
-    font-family: var(--font-body);
-    font-size: var(--fs-md);
-    line-height: var(--line-height-body);
-    margin-bottom: var(--space-md);
-    color: var(--text);
-  }
-  .preview-meta {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 0.4em 1em;
-    margin-bottom: var(--space-md);
-    font-size: var(--fs-md);
-  }
-  .preview-meta dt {
-    font-family: var(--font-display);
-    font-size: var(--fs-sm);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--text-soft);
-  }
-  .preview-meta dd {
-    margin: 0;
-    font-family: var(--font-body);
-    color: var(--text);
-  }
-  .preview-cuerpo {
-    background: var(--bg-elevated);
-    border: 1px solid var(--rule);
-    border-radius: 2px;
-    padding: var(--space-md);
-    font-family: var(--font-body);
-    font-size: 1.05rem;
-    line-height: var(--line-height-body);
-    white-space: pre-wrap;
-    word-wrap: break-word;
-    max-height: 24em;
-    overflow-y: auto;
-    color: var(--text);
-  }
-  .preview-actions {
+  .cf-turnstile {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-sm);
     justify-content: center;
-    margin-top: var(--space-md);
   }
-  .preview-feedback {
+  .estado {
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
     text-align: center;
-    font-size: var(--fs-sm);
-    color: var(--text-soft);
     min-height: 1.5em;
-    margin-top: var(--space-sm);
+    margin: 0;
+    color: var(--text-soft);
+  }
+  .estado[data-tipo='ok'] {
+    color: var(--text);
+  }
+  .estado[data-tipo='error'] {
+    color: var(--error);
   }
 
   .noscript-aviso {
@@ -590,15 +520,6 @@ const { Content } = await render(pagina);
     border: 1px solid var(--error);
     font-size: var(--fs-md);
     color: var(--text);
-  }
-
-  @media (max-width: 640px) {
-    .preview-actions {
-      flex-direction: column;
-    }
-    .preview-actions .enviar {
-      width: 100%;
-    }
   }
 
 </style>
