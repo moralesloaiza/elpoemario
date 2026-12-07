@@ -69,16 +69,18 @@ const palabraCodificada = (texto) => `=?UTF-8?B?${b64utf8(texto)}?=`;
 const trocear76 = (s) => s.match(/.{1,76}/g)?.join('\r\n') ?? '';
 
 async function verificarTurnstile(token, ip, secreto) {
-  const datos = new FormData();
-  datos.append('secret', secreto);
-  datos.append('response', token);
-  if (ip) datos.append('remoteip', ip);
+  const cuerpo = { secret: (secreto || '').trim(), response: token };
+  if (ip) cuerpo.remoteip = ip;
   const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
     method: 'POST',
-    body: datos,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(cuerpo),
   });
-  if (!r.ok) return false;
-  const res = await r.json();
+  const res = await r.json().catch(() => ({}));
+  if (res.success !== true) {
+    // Solo estado, códigos de error y host: nunca el token ni la clave.
+    console.error('Turnstile rechazado:', r.status, JSON.stringify(res['error-codes']), 'host:', res.hostname, 'longitud clave:', cuerpo.secret.length);
+  }
   return res.success === true;
 }
 
