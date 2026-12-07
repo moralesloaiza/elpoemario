@@ -1,6 +1,6 @@
 ---
 rotulo: ""
 titulo: Bitácora
-subtitulo: Anuncios, hitos, notas y correspondencia del Poemario.
-descripcion: Anuncios, hitos, notas y correspondencia del Poemario.
+subtitulo: Notas, comentarios literarios y cartas de los lectores.
+descripcion: Notas, comentarios literarios y cartas de los lectores de El Poemario.
 ---

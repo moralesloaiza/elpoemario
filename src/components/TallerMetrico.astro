@@ -34,7 +34,7 @@ const tiposConFicha = [...new Set(poemasPublicados.map((p) => p.data.tipo))].sor
     <div class="tm-guia-cuerpo">
       <p><b>La medida.</b> Al margen de cada verso, el número de sílabas métricas, contadas con sinalefa y con la ley del acento final. Los versos que se apartan del metro dominante se señalan con △ y una sugerencia al pie.</p>
       <p><b>La rima.</b> Una letra al cierre del verso: misma letra, mismo sonido. Mayúscula para el verso de arte mayor, minúscula para el de arte menor. Con ese esquema el Taller aventura la forma del poema —soneto, romance, lira, redondilla y muchas más.</p>
-      <p><b>Lo que decides tú.</b> La sinalefa es licencia del oído del poeta. Haz clic sobre cualquier ligadura ‿ para cortarla —dialefa— y ganar una sílaba; vuelve a pulsarla para unirla. El recuento se rehace al instante.</p>
+      <p><b>Lo que decides tú.</b> La sinalefa es licencia del oído del poeta. Pulsa cualquier ligadura ‿ para cortarla —dialefa— y ganar una sílaba; vuelve a pulsarla para unirla. El recuento se rehace al instante.</p>
       <p><b>Otras licencias que el Taller sugiere.</b> Cuando un verso no cuadra por una sílaba, el aviso △ puede proponer otras dos lecturas del oído: fundir un hiato en una sola sílaba —sinéresis— o abrir un diptongo en dos —diéresis—. El Taller solo las nombra como sugerencia; a diferencia de la sinalefa, no se activan con un clic: las aplica tu voz al leer.</p>
       <p><b>Rimas y más.</b> Bajo la escansión, <b>Buscar rimas</b> ofrece palabras que riman con la última del verso donde tengas el cursor. Y cuando quieras conservar el análisis, <b>Descargar el análisis</b> lo guarda como archivo y <b>Enviar por correo</b> lo comparte con quien elijas.</p>
     </div>
@@ -67,7 +67,7 @@ const tiposConFicha = [...new Set(poemasPublicados.map((p) => p.data.tipo))].sor
   <!-- Franja de leyenda permanente (§5): nunca se pliega ni se oculta. -->
   <div class="tm-legend">
     <div class="tm-item"><span class="tm-sw tm-gold">11</span> sílabas métricas</div>
-    <div class="tm-item"><span class="tm-sw tm-tie">‿</span> sinalefa (clic para cortarla)</div>
+    <div class="tm-item"><span class="tm-sw tm-tie">‿</span> sinalefa (púlsala para cortarla)</div>
     <div class="tm-item" id="tm-leyenda-cesura" hidden><span class="tm-sw tm-tie">‖</span> cesura del alejandrino (dos hemistiquios de 7)</div>
     <div class="tm-item"><span class="tm-sw tm-gold">A</span>/<span class="tm-sw tm-gold">a</span> rima</div>
     <div class="tm-item"><span class="tm-sw tm-warn">△</span> fuera del metro</div>
@@ -87,7 +87,7 @@ const tiposConFicha = [...new Set(poemasPublicados.map((p) => p.data.tipo))].sor
         <div class="tm-rimas-label">Rima asonante <span class="tm-rimas-hint">solo las vocales</span></div>
         <div class="tm-rimas-words" id="rimasAson"></div>
       </div>
-      <p class="tm-rimas-nota">Palabras del diccionario que riman con la última del verso donde tienes el cursor. Las del propio Poemario, con borde dorado, salen primero.</p>
+      <p class="tm-rimas-nota">Palabras del diccionario que riman con la última del verso donde tienes el cursor. Las que aparecen en poemas de El Poemario, con borde dorado, salen primero.</p>
     </div>
   </section>
 
