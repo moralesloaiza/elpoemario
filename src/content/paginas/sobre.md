@@ -15,9 +15,7 @@ descripcion: "El origen de El Poemario: de una dedicatoria escrita a mano y un
 
 El 5 de julio de 2009 se publicó por primera vez en Blogger lo que entonces se llamó **Repertorio poético hispanoamericano**, inspirado en la obra de Luis Edgardo Ramírez. Con poca modestia y mucha ambición, el sitio aspiraba a ser lugar de encuentro para bardos, literatos y otros aficionados a la poesía en español. Aunque tuvo un buen comienzo, pasó por altos y bajos hasta resurgir, en 2026, con sitio propio y bajo el discreto título de **El Poemario**.
 
-En sus inicios, joven y dogmático, advertía a los queridos lectores que la publicación del repertorio no obedecía a la intención de convertirse en una herramienta más para quienes buscaban algún elemento cursi que les permitiera acortar el camino del amor hacia la negociación carnal.
-
-La tragedia de hallarme rescatando un género literario arrodillado ante la industria musical —y de ver con espanto el nacimiento de ritmos con letras denigrantes— me convirtió, quizá, en una suerte de paladín digital de la lengua y su buen uso. Presentaba entonces el repertorio como una inocente selección de piezas que, por su trascendencia emocional, habían marcado un hito importante entre los lectores hispanoamericanos.
+Aquel joven que lo fundó era bastante dogmático: advertía que el repertorio no era un recetario para conquistas apresuradas y se tenía por paladín de la lengua frente a una industria musical que, a su juicio, había arrinconado la poesía. Hoy lo recuerdo con una sonrisa. Lo que sigue en pie es aquella intención: reunir piezas que, por su trascendencia emocional, han acompañado a generaciones de lectores hispanoamericanos.
 
 El paseo del **Repertorio** por distintas plataformas me permitió, además, conocer amantes y cultores líricos que me sacaron de la palabra escrita y me condujeron a la voz. Tras acumular varios pedidos de declamaciones para dedicar a alguien especial, me inicié en el arte con **A Margarita Debayle**, para la pequeña Margot, a petición de su madre, y con la **Rima LXI**, a pedido del doctor Brito Boadas. Década y media después, ese camino me llevaría a las puertas de Spotify.
 
