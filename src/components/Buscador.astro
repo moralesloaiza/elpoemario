@@ -37,6 +37,7 @@
 		<circle cx="11" cy="11" r="7"></circle>
 		<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
 	</svg>
+	<span class="buscador-trigger-texto">Buscar</span>
 </button>
 
 <div class="buscador-overlay" hidden data-buscador-overlay>
@@ -416,6 +417,24 @@
 		width: 1.1rem;
 		height: 1.1rem;
 		display: block;
+	}
+	/* Rótulo «Buscar»: solo en el menú desplegable del móvil, donde la lupa
+	   sola no se entendía. En escritorio basta la lupa (con aria-label). */
+	.buscador-trigger-texto {
+		display: none;
+	}
+	@media (max-width: 1040px) {
+		.buscador-trigger {
+			gap: var(--space-xs);
+		}
+		.buscador-trigger-texto {
+			display: inline;
+			font-family: var(--font-meta);
+			font-size: var(--fs-xs);
+			font-weight: 500;
+			letter-spacing: var(--ls-wider);
+			text-transform: uppercase;
+		}
 	}
 
 	/* ── Overlay ─────────────────────────────────────────────────────── */
