@@ -2,6 +2,8 @@
 titulo: Alas de mariposa
 resumen: "«Alas de mariposa», de Domingo Ramón Hernández: un niño arranca las alas a las mariposas y, al abrir la mano, solo encuentra polvo; su madre le revela en ello la fragilidad de la vida."
 fecha: 2026-12-07
+ilustracion: ../../assets/uploads/poema-alas-de-mariposa.png
+foco: 0
 borrador: true
 tipo: redondilla
 movimiento: romanticismo
