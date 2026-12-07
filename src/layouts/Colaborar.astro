@@ -1,0 +1,136 @@
+---
+import Base from './Base.astro';
+import { getPagina } from '../utils/paginas';
+import { render } from 'astro:content';
+
+// Plantilla común de /colaborar/ y /colaborar/panel/. Título, subtítulo y
+// cuerpo vienen de src/content/paginas/<slug>.md (editable en Decap). Los
+// enlaces externos del cuerpo abren en pestaña nueva (rehype-external-links).
+// `cta` muestra el botón «Enviar un poema» arriba, antes del texto, para que
+// en el móvil sea lo primero que se vea.
+interface Props {
+  slug: string;
+  tituloPestana: string;
+  cta?: boolean;
+}
+const { slug, tituloPestana, cta = false } = Astro.props;
+const pagina = await getPagina(slug);
+const { rotulo, titulo, subtitulo, descripcion } = pagina.data;
+const { Content } = await render(pagina);
+---
+
+<Base titulo={tituloPestana} descripcion={descripcion}>
+  <div class="colaborar">
+    <header class="title">
+      {rotulo && <p class="rotulo">{rotulo}</p>}
+      <h1>{titulo}</h1>
+      {subtitulo && <p class="subtitulo">{subtitulo}</p>}
+    </header>
+
+    <div class="divisor" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    {cta && (
+      <div class="acciones">
+        <a class="boton-galon" href="/colaborar/enviar/">Enviar un poema</a>
+      </div>
+    )}
+
+    <section class="prose">
+      <Content />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .title {
+    text-align: center;
+    margin-bottom: var(--space-md);
+  }
+  .title h1 {
+    margin: 0;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: var(--fs-3xl);
+    text-transform: none;
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+  .prose {
+    max-width: var(--measure-grid);
+    margin-inline: auto;
+  }
+  /* Body is rendered from markdown via <Content/>; target inner elements
+     globally, anchored on the scoped .prose wrapper. */
+  .prose :global(p) {
+    font-family: var(--font-prose);
+    font-size: var(--fs-prosa);
+    line-height: var(--lh-prosa);
+    margin-bottom: var(--space-md);
+  }
+  /* Encabezados de seccion en voz literaria (§26): Cormorant Garamond, no Cinzel.
+     Se conserva el centrado del h2 propio de esta pagina editorial. */
+  .prose :global(h2) {
+    font-family: var(--font-body);
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-semibold);
+    font-style: normal;
+    letter-spacing: 0;
+    text-align: center;
+    margin: var(--space-xl) 0 var(--space-lg);
+    text-wrap: balance;
+  }
+  .prose :global(h3) {
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-semibold);
+    font-style: normal;
+    letter-spacing: 0;
+    margin-top: var(--space-lg);
+    margin-bottom: var(--space-xs);
+  }
+  .prose :global(ol) {
+    margin-bottom: var(--space-md);
+    padding-left: 1.5em;
+  }
+  .prose :global(ol li) {
+    font-family: var(--font-prose);
+    font-size: var(--fs-prosa);
+    line-height: var(--lh-prosa);
+    margin-bottom: var(--space-2xs);
+  }
+  .prose :global(code) {
+    font-family: ui-monospace, monospace;
+    font-size: 0.9em;
+    padding: 0.1em 0.3em;
+    background: var(--bg-elevated);
+    border-radius: 3px;
+  }
+  .acciones {
+    margin-bottom: var(--space-xl);
+    text-align: center;
+  }
+  /* CTA primario en tinta solida (handoff): fondo --btn-bg, texto --btn-ink.
+     Hover invierte a contorno; el borde se mantiene para no alterar la caja. */
+  .boton-galon {
+    display: inline-block;
+    font-family: var(--font-meta);
+    font-size: var(--fs-2xs);
+    font-weight: var(--fw-semibold);
+    letter-spacing: var(--ls-wider);
+    text-transform: uppercase;
+    color: var(--btn-ink);
+    background: var(--btn-bg);
+    text-decoration: none;
+    border: 1px solid var(--btn-bg);
+    padding: 0.85em 1.75em;
+    transition: background var(--dur-fast) var(--ease-standard),
+      color var(--dur-fast) var(--ease-standard);
+  }
+  .boton-galon:hover,
+  .boton-galon:focus-visible {
+    background: transparent;
+    color: var(--btn-bg);
+    border-bottom: 1px solid var(--btn-bg);
+  }
+
+</style>
