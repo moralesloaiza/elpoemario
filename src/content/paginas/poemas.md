@@ -1,6 +1,6 @@
 ---
 rotulo: ""
 titulo: Poemas
-subtitulo: El catálogo completo, desde nuestra selección reciente a la más antigua.
+subtitulo: Todos los poemas, del más reciente al más antiguo.
 descripcion: El catálogo completo de poemas en El Poemario.
 ---

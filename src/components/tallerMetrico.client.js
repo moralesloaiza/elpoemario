@@ -401,7 +401,7 @@
       const motivo = tieneSinalefaTonica(a) ? " (ante vocal *tónica*, donde el hiato es lo normal)"
                    : tieneSinalefaHAspirada(a) ? " (¿*h aspirada*? en los clásicos pedía hiato)"
                    : "";
-      ui = "corta una sinalefa (clic en *‿*) para " + domMeter + motivo;
+      ui = "corta una sinalefa (pulsa *‿*) para " + domMeter + motivo;
       txt = "corta una sinalefa (*dialefa*) para " + domMeter + motivo;
     }
     else if (diff === -1 && a.hasDiphthong) ui = txt = "abre un diptongo (*diéresis*) para " + domMeter;
@@ -467,9 +467,9 @@
           const tonica = a.sinTonic[i] && !broken;   // sinalefa «violenta» ante tónica
           html += esc(gap.replace(/\s/, "")) +
             '<button class="tie' + (broken ? ' broken' : (tonica ? ' tonic' : '')) + '" data-id="' + li + '_' + i + '" type="button" ' +
-            'title="' + (broken ? 'Sinalefa cortada (dialefa) — clic para unir'
-                        : tonica ? 'Sinalefa ante vocal tónica: el hiato suele preferirse — clic para cortarla (dialefa, +1 sílaba)'
-                        : 'Sinalefa — clic para cortarla (dialefa, +1 sílaba)') + '">' +
+            'title="' + (broken ? 'Sinalefa cortada (dialefa): pulsa para unir'
+                        : tonica ? 'Sinalefa ante vocal tónica: el hiato suele preferirse. Pulsa para cortarla (dialefa, +1 sílaba)'
+                        : 'Sinalefa: pulsa para cortarla (dialefa, +1 sílaba)') + '">' +
             (broken ? '|' : '‿') + '</button>';
         } else {
           html += esc(gap);

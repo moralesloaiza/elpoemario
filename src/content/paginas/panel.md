@@ -36,7 +36,7 @@ Escribe el poema tal como en el original. Un salto de línea simple equivale a u
 
 ### Ilustración
 
-Cada poema puede llevar una ilustración con estética Art Déco nocturna. Si la tienes, súbela desde el campo *Ilustración*: proporción 3:2, resolución mínima 1200×800. Si no la tienes, publícalo sin ella y la añadimos después.
+Cada poema puede llevar una ilustración con estética Art Déco nocturna. Si la tienes, súbela desde el campo *Ilustración*: PNG apaisado 3:2, de 1536 × 1024 px, sin texto ni marcos. Si no la tienes, publícalo sin ella y la añadimos después.
 
 ### Audio en Spotify
 

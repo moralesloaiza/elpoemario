@@ -235,7 +235,7 @@ export function buildWebSiteJsonLd(): Record<string, unknown> {
     '@id': `${SITE_ORIGIN}/#website`,
     name: 'El Poemario',
     url: SITE_ORIGIN,
-    description: 'Colección de poesía en español.',
+    description: 'Antología de poesía en español.',
     inLanguage: 'es',
     publisher: PUBLISHER,
     potentialAction: {
