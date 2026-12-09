@@ -11,7 +11,6 @@ temas:
   - tiempo
   - humor
 motivos:
-  - ave
   - libro
   - alas
 autor: antonio-machado
