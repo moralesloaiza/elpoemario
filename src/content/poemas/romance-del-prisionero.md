@@ -2,6 +2,7 @@
 titulo: Romance del prisionero
 resumen: "Romance anónimo: en mayo, cuando todo florece y los enamorados van a amar, un preso solo sabía si era de día por el canto de un ave, que un ballestero le mató."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-romance-del-prisionero.png
 borrador: false
 tipo: romance
 movimiento: medieval

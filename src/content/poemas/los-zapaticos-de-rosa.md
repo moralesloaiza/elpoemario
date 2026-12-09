@@ -2,6 +2,7 @@
 titulo: Los zapaticos de rosa
 resumen: "Poema de José Martí para niños: en la playa, Pilar regala sus zapatos nuevos a una niña enferma y pobre, y su madre le pide que dé también lo demás."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-los-zapaticos-de-rosa.png
 borrador: false
 tipo: redondilla
 movimiento: modernismo

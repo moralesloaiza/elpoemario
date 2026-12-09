@@ -2,6 +2,7 @@
 titulo: Este que ves, engaño colorido
 resumen: "Soneto de Sor Juana Inés de la Cruz ante su propio retrato: la pintura que pretende vencer al tiempo es, bien mirada, cadáver, polvo, sombra y nada."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-este-que-ves-engano-colorido.png
 borrador: false
 tipo: soneto
 movimiento: barroco

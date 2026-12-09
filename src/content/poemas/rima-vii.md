@@ -2,6 +2,7 @@
 titulo: Rima VII
 resumen: "«Del salón en el ángulo oscuro», Rima VII de Bécquer (Rimas, 1871): un arpa olvidada guarda notas dormidas, como el genio que espera una voz que lo despierte."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-rima-vii.png
 borrador: false
 tipo: romance
 movimiento: romanticismo

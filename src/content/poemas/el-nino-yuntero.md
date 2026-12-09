@@ -2,6 +2,7 @@
 titulo: El niño yuntero
 resumen: "Poema de Miguel Hernández sobre el niño campesino que nace uncido al arado y envejece trabajando la tierra; termina pidiendo que los jornaleros rompan esa cadena."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-el-nino-yuntero.png
 borrador: false
 tipo: redondilla
 movimiento: generacion-27

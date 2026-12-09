@@ -2,6 +2,7 @@
 titulo: Romance del conde Arnaldos
 resumen: "Romance anónimo: la mañana de San Juan, el conde Arnaldos ve llegar una galera cuyo marinero calma el mar con su canto, y le pide que se lo enseñe."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-romance-del-conde-arnaldos.png
 borrador: false
 tipo: romance
 movimiento: medieval

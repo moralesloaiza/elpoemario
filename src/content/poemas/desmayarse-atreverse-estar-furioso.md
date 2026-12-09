@@ -2,6 +2,7 @@
 titulo: Desmayarse, atreverse, estar furioso
 resumen: "Soneto de Lope de Vega que enumera los estados contrarios del enamorado y solo en el último verso dice su nombre: esto es amor."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-desmayarse-atreverse-estar-furioso.png
 borrador: false
 tipo: soneto
 movimiento: barroco
