@@ -435,7 +435,7 @@ collections:
         fields:
           - { name: "rotulo", label: "Antetítulo", widget: "string", required: false }
           - { name: "titulo", label: "Título", widget: "string", required: false }
-          - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false }
+          - { name: "subtitulo", label: "Subtítulo", widget: "string", required: false, hint: "Escribe {total} donde deba ir el número de poemas publicados; se calcula solo al publicar." }
           - { name: "descripcion", label: "Meta descripción (SEO)", widget: "text", required: false }
       - name: "autores"
         label: "Listado: Autores"

@@ -8,6 +8,7 @@ import { FOCO_RETRATO, SITE_TITLE, SPOTIFY_SHOW_URL, INSTAGRAM_URL } from '../co
 import { getPagina } from '../utils/paginas';
 import { buildWebSiteJsonLd } from '../utils/jsonld';
 import { poemaDeLaSemana } from '../utils/poemaSemanal';
+import { numeroEnLetrasCap } from '../utils/numeroEnLetras';
 import type { ImageMetadata } from 'astro';
 
 // Home texts from src/content/paginas/home.md (editable in Decap).
@@ -22,6 +23,9 @@ const poemasPublicados = (await getCollection('poemas', ({ data }) => !data.borr
   .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
 // Latest non-draft poems, newest first, capped at 6.
 const ultimos = poemasPublicados.slice(0, 6);
+// Total para la cartela de archivo, en letras («Trescientos veintitrés poemas»),
+// calculado en cada compilación como en El Fabulario.
+const totalPoemas = poemasPublicados.length;
 
 // Author id->name map, so the grid renders authors without per-row awaits.
 const autoresLista = await getCollection('autores');
@@ -192,6 +196,12 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
           />
         ))}
       </ul>
+      <a class="cartela" href="/poemas/">
+        <span class="cartela-eyebrow">Archivo completo</span>
+        <span class="cartela-cifra">{numeroEnLetrasCap(totalPoemas)} {totalPoemas === 1 ? 'poema' : 'poemas'}</span>
+        <span class="cartela-glosa">Del cancionero medieval a los poetas de hoy, a ambos lados del Atlántico.</span>
+        <span class="cartela-enlace">Entrar al índice →</span>
+      </a>
     </section>
   )}
 
@@ -346,6 +356,62 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
     list-style: none;
     margin: 0;
     padding: 0;
+  }
+
+  /* Cartela de archivo: cierra «Últimos poemas» con el total del corpus
+     (gemela de la de El Fabulario). Filete oro arriba; el enlace va abajo. */
+  .cartela {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-top: var(--space-lg);
+    padding: var(--space-lg) 0 0;
+    border-top: 1px solid var(--rule);
+    text-decoration: none;
+    color: inherit;
+  }
+  .cartela-eyebrow {
+    font-family: var(--font-meta);
+    font-size: var(--fs-3xs);
+    font-weight: var(--fw-semibold);
+    letter-spacing: var(--ls-wider);
+    text-transform: uppercase;
+    color: var(--oro-texto);
+  }
+  .cartela-cifra {
+    font-family: var(--font-body);
+    font-size: var(--fs-xl);
+    font-weight: 500;
+    line-height: var(--lh-snug);
+    color: var(--text);
+  }
+  .cartela-glosa {
+    font-family: var(--font-body);
+    font-style: italic;
+    font-size: var(--fs-md);
+    color: var(--text-muted);
+  }
+  .cartela-enlace {
+    font-family: var(--font-meta);
+    font-size: var(--fs-3xs);
+    font-weight: var(--fw-semibold);
+    letter-spacing: var(--ls-wider);
+    text-transform: uppercase;
+    color: var(--oro-texto);
+    margin-top: var(--space-2xs);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .cartela:hover,
+  .cartela:focus-visible {
+    border-bottom: none;
+  }
+  .cartela:hover .cartela-cifra,
+  .cartela:focus-visible .cartela-cifra {
+    color: var(--oro-texto);
+  }
+  .cartela:hover .cartela-enlace,
+  .cartela:focus-visible .cartela-enlace {
+    color: var(--oro);
   }
 
   /* ── Franja «Novedad»: El Taller. Tarjeta con borde oro + botón sólido,
