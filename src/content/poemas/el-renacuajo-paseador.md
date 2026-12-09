@@ -2,6 +2,7 @@
 titulo: El renacuajo paseador
 resumen: "Poema infantil de Rafael Pombo: Rinrín Renacuajo desobedece a su madre y sale de visita con un ratón a casa de doña Ratona, donde los sorprenden los gatos; al huir, se lo traga un pato."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-el-renacuajo-paseador.png
 borrador: false
 tipo: pareado
 movimiento: romanticismo

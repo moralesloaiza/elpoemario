@@ -2,6 +2,7 @@
 titulo: Monólogo de Segismundo (II)
 resumen: "Fragmento de «La vida es sueño» (jornada II): de vuelta en la torre, Segismundo concluye que el rey, el rico y el pobre sueñan lo que son, y que toda la vida es sueño."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-monologo-de-segismundo-2.png
 borrador: false
 tipo: decima
 movimiento: barroco

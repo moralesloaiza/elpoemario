@@ -2,6 +2,7 @@
 titulo: ¿No es cierto, ángel de amor?
 resumen: "Fragmento de «Don Juan Tenorio» (parte I, acto IV): en la quinta junto al Guadalquivir, don Juan pide a doña Inés que olvide su convento y le declara que todo a su alrededor respira amor."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-no-es-cierto-angel-de-amor.png
 borrador: false
 tipo: decima
 movimiento: romanticismo

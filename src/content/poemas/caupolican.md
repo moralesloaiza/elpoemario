@@ -2,6 +2,7 @@
 titulo: Caupolicán
 resumen: "Soneto de Rubén Darío sobre el caudillo mapuche Caupolicán, que carga un tronco a cuestas de día y de noche hasta que la aurora lo consagra toqui."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-caupolican.png
 borrador: false
 tipo: soneto
 movimiento: modernismo

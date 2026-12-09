@@ -2,6 +2,7 @@
 titulo: Los dados eternos
 resumen: "Poema de César Vallejo que reprocha a Dios no haber sido hombre para sentir el dolor humano, y compara la Tierra con un dado gastado que solo puede caer en una sepultura."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-los-dados-eternos.png
 borrador: false
 tipo: polimetrico
 movimiento: vanguardia

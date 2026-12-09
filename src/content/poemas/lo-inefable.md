@@ -2,6 +2,7 @@
 titulo: Lo inefable
 resumen: "Soneto de Delmira Agustini: la voz muere de un pensamiento que no logra florecer, y sueña con que algún día se abra en una flor milagrosa."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-lo-inefable.png
 borrador: false
 tipo: soneto
 movimiento: modernismo

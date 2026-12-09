@@ -2,6 +2,7 @@
 titulo: La niña de Guatemala
 resumen: "Poema IX de «Versos sencillos» de José Martí: el poeta recuerda a la joven que murió de amor cuando él volvió casado, y su entierro entre flores."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-la-nina-de-guatemala.png
 borrador: false
 tipo: redondilla
 movimiento: modernismo

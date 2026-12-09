@@ -2,6 +2,7 @@
 titulo: Las moscas
 resumen: "Poema de Antonio Machado que se dirige a las moscas, compañeras vulgares de toda la vida, porque le evocan la infancia, la escuela, el amor y la muerte."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-las-moscas.png
 borrador: false
 tipo: polimetrico
 movimiento: generacion-98

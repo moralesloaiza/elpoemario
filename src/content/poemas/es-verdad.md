@@ -2,6 +2,7 @@
 titulo: Es verdad
 resumen: "Canción de Federico García Lorca sobre lo difícil que es querer tanto: al amante le duelen el aire, el corazón y hasta el sombrero."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-es-verdad.png
 borrador: false
 tipo: polimetrico
 movimiento: generacion-27

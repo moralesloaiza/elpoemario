@@ -2,6 +2,7 @@
 titulo: Rima XXXVIII
 resumen: "«Los suspiros son aire y van al aire», Rima XXXVIII de Bécquer (Rimas, 1871): suspiros y lágrimas tienen adónde ir, pero nadie sabe adónde va el amor olvidado."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-rima-xxxviii.png
 borrador: false
 tipo: cuarteta
 movimiento: romanticismo

@@ -2,6 +2,7 @@
 titulo: Monólogo de Segismundo (I)
 resumen: "Fragmento de «La vida es sueño» (jornada I): Segismundo, encerrado en una torre desde su nacimiento, pregunta al cielo por qué tiene menos libertad que el ave, la fiera, el pez y el arroyo."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-monologo-de-segismundo-1.png
 borrador: false
 tipo: decima
 movimiento: barroco

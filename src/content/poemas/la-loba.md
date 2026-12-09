@@ -2,6 +2,7 @@
 titulo: La loba
 resumen: "Poema de Alfonsina Storni: una madre soltera se compara con la loba que dejó el rebaño y se gana el sustento sola, frente a las ovejas que se ríen de ella."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-la-loba.png
 borrador: false
 tipo: polimetrico
 movimiento: posmodernismo

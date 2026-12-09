@@ -2,6 +2,7 @@
 titulo: Mis flores negras
 resumen: "Poema de Julio Flórez: el amante ofrece a la mujer que lo desdeñó un manojo de flores negras nacidas de sus dolores, sus celos y sus recuerdos."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-mis-flores-negras.png
 borrador: false
 tipo: serventesio
 movimiento: modernismo

@@ -2,6 +2,7 @@
 titulo: La duquesa Job
 resumen: "Poema de Manuel Gutiérrez Nájera: retrato de una joven modista de la Ciudad de México, coqueta y afrancesada, que el poeta prefiere a todas las damas de la aristocracia."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-la-duquesa-job.png
 borrador: false
 tipo: polimetrico
 movimiento: modernismo

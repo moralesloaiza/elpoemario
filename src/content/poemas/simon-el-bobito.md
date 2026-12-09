@@ -2,6 +2,7 @@
 titulo: Simón el bobito
 resumen: "Poema infantil de Rafael Pombo: las travesuras y desatinos de Simón, un niño que pesca en un balde, asa un pastel de nieve y trae el lomo colgado de la cola de un caballo."
 fecha: 2026-12-09
+ilustracion: ../../assets/uploads/poema-simon-el-bobito.png
 borrador: false
 tipo: serventesio
 movimiento: romanticismo
