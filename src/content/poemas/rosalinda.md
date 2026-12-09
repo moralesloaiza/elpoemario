@@ -3,7 +3,7 @@ titulo: Rosalinda
 resumen: Un llanero recuerda a Rosalinda, la mulata que raptó de un caney, y la
   noche de joropo en que, sin un centavo, la apostó a los dados.
 fecha: 2026-10-01
-fecha_actualizada: 2026-10-01
+fecha_actualizada: 2026-12-09
 ilustracion: ../../assets/uploads/poema-rosalinda.png
 borrador: false
 tipo: decima
@@ -18,6 +18,7 @@ autor: ernesto-luis-rodriguez
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Décimas con el habla del llano venezolano: caney, jagüey, joropo, corríos, corotos. El dado devuelve al narrador sus cosas; el poema no dice si también a Rosalinda."
 ---
 Me voy con la tarde linda
 redordando a la mulata.

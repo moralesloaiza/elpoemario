@@ -2,7 +2,7 @@
 titulo: Setenta balcones y ninguna flor
 resumen: "«Setenta balcones y ninguna flor», de Baldomero Fernández Moreno (1917): la fachada sin una sola flor, signo de una casa que no ama nada."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-09
 ilustracion: ../../assets/uploads/poema-setenta-balcones-y-ninguna-flor.png
 borrador: false
 tipo: serventesio
@@ -20,6 +20,7 @@ autor: baldomero-fernandez-moreno
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "El poema es casi todo preguntas. La única respuesta la da el verso final, que repite el título: una casa sin flores no ama nada."
 ---
 
 Setenta balcones hay en esta casa.

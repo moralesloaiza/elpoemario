@@ -2,6 +2,7 @@
 titulo: Miranda en la Carraca
 resumen: "«Miranda en la Carraca», de Tomás Ignacio Potentini: dos décimas ante el cuadro de Michelena, tan vivo que dan ganas de pedirle al pintor que libere al prisionero."
 fecha: 2026-11-23
+fecha_actualizada: 2026-12-09
 ilustracion: ../../assets/uploads/poema-miranda-en-la-carraca.png
 borrador: false
 tipo: decima
@@ -16,6 +17,7 @@ autor: tomas-ignacio-potentini
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Arturo Michelena pintó en 1896 a Miranda preso en La Carraca, el arsenal de Cádiz donde murió en 1816. Potentini no describe el cuadro: le habla como si el preso siguiera vivo y el pintor tuviera la llave."
 ---
 Hay en este lienzo un drama
 de rasgos tan sorprendentes,

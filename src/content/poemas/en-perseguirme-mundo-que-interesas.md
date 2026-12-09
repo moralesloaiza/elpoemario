@@ -1,18 +1,21 @@
 ---
 titulo: "En perseguirme, Mundo, ¿qué interesas?"
-resumen: "«En perseguirme, Mundo, ¿qué interesas?», de Sor Juana Inés de la Cruz: la defensa de cultivar el entendimiento antes que la hermosura o la riqueza."
+resumen: "«En perseguirme, Mundo, ¿qué interesas?», de sor Juana Inés de la Cruz: la defensa de cultivar el entendimiento antes que la hermosura o la riqueza."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-09
 ilustracion: ../../assets/uploads/poema-en-perseguirme-mundo-que-interesas.png
 borrador: false
 tipo: soneto
-movimiento: renacimiento
+movimiento: barroco
 temas:
   - belleza
+motivos:
+  - yo-lirico
 autor: sor-juana-ines-de-la-cruz
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Los cuartetos y el último terceto giran sobre un quiasmo: poner bellezas en el entendimiento y no el entendimiento en las bellezas. El del cierre es el más redondo: consumir vanidades de la vida antes que la vida en vanidades."
 ---
 
 En perseguirme, Mundo, ¿qué interesas?
