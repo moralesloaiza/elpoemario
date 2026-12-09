@@ -1,7 +1,7 @@
 ---
 activo: true
-rotacion_semanal: false
-cintillo: Ya en Instagram
+rotacion_semanal: true
+cintillo: En portada
 extracto: ""
 tipo: entrada
 poema_referido: ""

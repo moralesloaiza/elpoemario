@@ -15,7 +15,7 @@ temas:
   - libertad
 motivos:
   - mano
-ilustracion: ../../assets/uploads/miranda-en-preso-sota-la-lluna-art-deco.png
+ilustracion: ../../assets/uploads/poema-miranda-en-la-carraca.png
 nota_curador: "Arturo Michelena pintó en 1896 a Miranda preso en La Carraca, el
   arsenal de Cádiz donde murió en 1816. Potentini no describe el cuadro: le
   habla como si el preso siguiera vivo y el pintor tuviera la llave."
