@@ -146,7 +146,7 @@ me dio miedo, me dio espanto,
 y la traje, y se durmió».
 
 «Con sus dos brazos menudos
-estaba como abrasando;
+estaba como abrazando;
 y yo mirando, mirando
 sus piececitos desnudos».
 
