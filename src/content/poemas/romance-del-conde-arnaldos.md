@@ -15,7 +15,9 @@ motivos:
   - ave
   - viento
 autor: anonimo
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "Versión del «Cancionero de romances» (Amberes, c. 1548), que corta en la respuesta del marinero. La tradición sefardí conserva un desenlace más largo; el silencio de esta versión breve es lo que la hizo célebre."
 ---
 ¡Quién hubiera tal ventura

@@ -13,7 +13,9 @@ motivos:
   - ave
   - ruisenor
 autor: anonimo
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "Se transcribe la versión breve, la que deja al preso sin otra noticia del mundo que una avecilla. Versiones más largas, de pliegos sueltos del siglo XVI, prolongan el lamento."
 ---
 Que por mayo era, por mayo,

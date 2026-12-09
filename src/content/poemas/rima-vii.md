@@ -14,7 +14,9 @@ motivos:
   - mano
   - ave
 autor: gustavo-adolfo-becquer
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "Bécquer funde dos milagros: la espera es la de Lázaro, pero la orden, «Levántate y anda», es la que Jesús dirige al paralítico."
 ---
 Del salón en el ángulo oscuro,

@@ -12,7 +12,9 @@ temas:
 motivos:
   - fuego
 autor: francisco-de-quevedo
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "En «El Parnaso español» (1648) se titula «Definiendo el amor»; hoy se le conoce por su primer verso."
 ---
 Es hielo abrasador, es fuego helado,

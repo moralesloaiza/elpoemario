@@ -12,7 +12,9 @@ temas:
 motivos:
   - cielo
 autor: lope-de-vega
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "Soneto CXXVI de las «Rimas» (1602). Trece versos de contrarios sin verbo principal; el decimocuarto les da sujeto."
 ---
 Desmayarse, atreverse, estar furioso,

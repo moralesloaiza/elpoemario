@@ -15,7 +15,9 @@ motivos:
   - viento
   - sombra
 autor: sor-juana-ines-de-la-cruz
-
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 nota_curador: "En «Inundación castálida» (Madrid, 1689) lleva este epígrafe: «Procura desmentir los elogios que a un retrato de la poetisa inscribió la verdad, que llama pasión»."
 ---
 Este, que ves, engaño colorido,
