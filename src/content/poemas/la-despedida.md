@@ -2,6 +2,7 @@
 titulo: Poema de la despedida
 resumen: "«Poema de la despedida», de José Ángel Buesa: adiós definitivo a un amor del que no se sabe si fue mucho o poco, pero en el que se seguirá pensando toda la vida."
 fecha: 2026-11-25
+fecha_actualizada: 2026-12-09
 ilustracion: ../../assets/uploads/poema-la-despedida.png
 borrador: false
 tipo: serventesio
@@ -17,6 +18,7 @@ autor: jose-angel-buesa
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Todo en el poema es duda, si la quiso, si fue mucho o poco, salvo dos certezas: que nunca volverá a amar así y que seguirá pensando en ella toda la vida."
 ---
 Te digo adiós, si acaso te quiero todavía.
 Quizás no he de olvidarte, pero te digo adiós.
