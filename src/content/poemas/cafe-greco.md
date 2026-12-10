@@ -1,8 +1,11 @@
 ---
 titulo: Café Greco
-resumen: "«Café Greco», de María Zambrano: una sucesión de máximas breves que piden abandonarse, sin designio ni espera, hasta ser solo vida llevada por la corriente."
+autor: maria-zambrano
 fecha: 2026-12-10
 borrador: false
+resumen: "«Café Greco», de María Zambrano: una sucesión de máximas breves que
+  piden abandonarse, sin designio ni espera, hasta ser solo vida llevada por la
+  corriente."
 tipo: verso-libre
 movimiento: contemporaneo
 temas:
@@ -13,11 +16,13 @@ motivos:
   - corazon
   - sombra
   - espejo
-autor: maria-zambrano
+ilustracion: ../../assets/uploads/poema-cafe-greco.png
+nota_curador: El Café Greco es el de Roma, donde la autora vivió entre 1953 y
+  1964; el subtítulo nombra a su hermana Araceli. Recogido en *Poemas*, edición
+  de Javier Sánchez Menéndez (La Isla de Siltolá, Sevilla, 2018).
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: El Café Greco es el de Roma, donde la autora vivió entre 1953 y 1964; el subtítulo nombra a su hermana Araceli. Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla de Siltolá, Sevilla, 2018).
 ---
 
 ## (situación de A[raceli] lux perpetua)
