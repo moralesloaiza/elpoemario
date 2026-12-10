@@ -2,6 +2,7 @@
 titulo: Frente al mar
 resumen: "La hablante pide al mar su cólera y su fiereza, cansada de perdonar y de entender una vida vulgar que la empobrece; su vida, que debió ser una arteria incontenible, es apenas una cicatriz."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-frente-al-mar.png
 borrador: false
 tipo: cuarteto
 movimiento: posmodernismo

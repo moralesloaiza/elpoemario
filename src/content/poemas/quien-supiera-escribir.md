@@ -2,6 +2,7 @@
 titulo: ¡Quién supiera escribir!
 resumen: "Una muchacha que no sabe escribir le dicta al cura una carta para su novio Ramón; el cura corrige lo que ella siente, y ella lamenta no poder decirlo con su propia mano."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-quien-supiera-escribir.png
 borrador: false
 tipo: cuarteto-lira
 movimiento: realismo
