@@ -34,7 +34,7 @@ Dios mío, si tú hubieras sido hombre,
 hoy supieras ser Dios;
 pero tú, que estuviste siempre bien,
 no sientes nada de tu creación.
-y el hombre sí te sufre: el Dios es él!
+Y el hombre sí te sufre: el Dios es él!
 
 Hoy que en mis ojos brujos hay candelas,
 como en un condenado,
