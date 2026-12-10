@@ -2,6 +2,7 @@
 titulo: El rezagado
 resumen: "«El rezagado», de José Antonio Ramos Sucre: abandonado por sus compañeros en una aldea hostil, un viajero vela la tormenta y prepara su fuga hacia el mar del sur."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-el-rezagado.png
 borrador: false
 tipo: prosa-poetica
 movimiento: vanguardia

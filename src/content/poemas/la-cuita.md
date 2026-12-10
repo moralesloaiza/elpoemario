@@ -2,6 +2,7 @@
 titulo: La cuita
 resumen: "«La cuita», de José Antonio Ramos Sucre: en una fiesta antigua junto al golfo, un proscrito ve cómo un aventurero seduce a la doncella vestida de blanco y huye con ella."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-la-cuita.png
 borrador: false
 tipo: prosa-poetica
 movimiento: vanguardia

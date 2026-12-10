@@ -2,6 +2,7 @@
 titulo: El justiciero
 resumen: "«El justiciero», de José Antonio Ramos Sucre: un prelado inflexible condena al emparedamiento a una monja enamorada y enferma sin remedio tras la visita del padre de la víctima, un anciano amigo de las aves."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-el-justiciero.png
 borrador: false
 tipo: prosa-poetica
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: Fulmen
 resumen: "«Fulmen», de José Antonio Ramos Sucre: una luz enferma entra en un taller donde los obreros trabajan doblados bajo un patrón implacable, mientras en ellos crece una ira de tormenta."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-fulmen.png
 borrador: false
 tipo: prosa-poetica
 movimiento: vanguardia
