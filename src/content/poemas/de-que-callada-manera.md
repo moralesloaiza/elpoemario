@@ -22,8 +22,9 @@ nota_curador: "Pablo Milanés le puso música y lo convirtió en una de las canc
 
 ¡De qué callada manera
 se me adentra usted sonriendo,
-como si fuera la primavera!
-¡Yo, muriendo!
+como si fuera
+la primavera!
+(Yo, muriendo.)
 
 Y de qué modo sutil
 me derramó en la camisa
@@ -33,7 +34,7 @@ todas las flores de abril.
 risa siempre, nunca llanto,
 como si fuera
 la primavera?
-¡No soy tanto!
+(No soy tanto.)
 
 En cambio, ¡qué espiritual
 que usted me brinde una rosa
@@ -41,5 +42,6 @@ de su rosal principal!
 
 ¡De qué callada manera
 se me adentra usted sonriendo,
-como si fuera la primavera!
-¡Yo, muriendo!
+como si fuera
+la primavera!
+(Yo, muriendo.)
