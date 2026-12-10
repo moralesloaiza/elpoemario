@@ -2,6 +2,7 @@
 titulo: Nada te turbe
 resumen: "Breve oración en verso: todo pasa, Dios no cambia, la paciencia lo alcanza todo y a quien tiene a Dios nada le falta."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-nada-te-turbe.png
 borrador: false
 tipo: letrilla
 movimiento: renacimiento
