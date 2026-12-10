@@ -22,8 +22,7 @@ nombre_real: Alejandro Morales Loaiza
 nota_curador: "De «Los heraldos negros» (1918). «Bizancio» es Lima, la ciudad donde el poeta se sentía extranjero."
 ---
 
-Qué estará haciendo esta hora
-mi andina y dulce Rita
+Qué estará haciendo esta hora mi andina y dulce Rita
 de junco y capulí;
 ahora que me asfixia Bizancio, y que dormita
 la sangre, como flojo cognac, dentro de mí.

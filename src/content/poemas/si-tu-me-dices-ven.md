@@ -22,9 +22,9 @@ nota_curador: "Suele leerse como poema de amor, pero el «tú» que llama es Cri
 ---
 
 Si tú me dices «¡ven!», lo dejo todo…
-No volveré siquiera la mirada
+No volveré siquiera la mirada,
 para mirar a la mujer amada…
-Pero dímelo fuerte, de tal modo
+Pero dímelo fuerte, de tal modo,
 
 que tu voz, como toque de llamada,
 vibre hasta el más íntimo recodo
@@ -36,5 +36,5 @@ Llegaré a tu santuario casi viejo,
 y al fulgor de la luz crepuscular;
 
 mas he de compensarte mi retardo,
-difundiéndome ¡oh Cristo! como un nardo
-de perfume sutil, ante tu altar.
+difundiéndome, ¡oh, Cristo!, como un nardo
+de perfume sutil, ¡ante tu altar!

@@ -39,7 +39,7 @@ en cuyos resplandores
 las profundas cavernas del sentido,
 que estaba oscuro y ciego,
 con extraños primores
-calor y luz dan junto a su querido!
+calor y luz dan junto a su Querido!
 
 ¡Cuán manso y amoroso
 recuerdas en mi seno,

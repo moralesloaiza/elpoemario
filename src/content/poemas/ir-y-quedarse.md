@@ -19,7 +19,7 @@ nombre_real: Alejandro Morales Loaiza
 ---
 
 Ir y quedarse, y con quedar partirse,
-partir sin alma, y ir con alma ajena,
+partir sin alma, e ir con alma ajena,
 oír la dulce voz de una sirena
 y no poder del árbol desasirse;
 
@@ -29,7 +29,7 @@ caer de un cielo, y ser demonio en pena,
 y de serlo jamás arrepentirse;
 
 hablar entre las mudas soledades,
-pedir prestada, sobre fe, paciencia,
+pedir prestada sobre fe paciencia,
 y lo que es temporal llamar eterno;
 
 creer sospechas y negar verdades,
