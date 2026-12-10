@@ -204,6 +204,11 @@
       "slug": "familia",
       "nombre": "Familia",
       "definicion": "Los lazos familiares: padres, hijos, hermanos."
+    },
+    {
+      "slug": "culpa",
+      "nombre": "Culpa",
+      "definicion": "El peso de la falta propia y el remordimiento."
     }
   ]
 }

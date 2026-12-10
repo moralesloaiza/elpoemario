@@ -239,6 +239,11 @@
       "slug": "nube",
       "nombre": "Nube",
       "definicion": "Las nubes."
+    },
+    {
+      "slug": "rayo",
+      "nombre": "El rayo",
+      "definicion": "El rayo o el relámpago como figura del poema."
     }
   ]
 }
