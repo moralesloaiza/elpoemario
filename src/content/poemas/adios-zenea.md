@@ -1,9 +1,10 @@
 ---
 titulo: Adiós
-resumen: "«Adiós», de Juan Clemente Zenea (Cantos de la tarde, 1860): la
+resumen: "«Adiós», de Juan Clemente Zenea («Cantos de la tarde», 1860): la
   despedida de un amor no correspondido, escrita en 1853 por el poeta
-  cubano que años después moriría fusilado en el exilio."
+  cubano que años después moriría fusilado en La Habana."
 fecha: 2026-09-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-adios-zenea.png
 borrador: false
 tipo: cuarteto

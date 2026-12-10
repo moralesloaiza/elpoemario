@@ -2,7 +2,7 @@
 titulo: "A mi hermana Teresa"
 resumen: "Seis años de destierro contados a la hermana desde la orilla del Hudson, con la duda final de si ella todavía se acuerda de él."
 fecha: 2011-10-28
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-a-mi-hermana-teresa.png
 borrador: false
 tipo: polimetrico
@@ -23,7 +23,7 @@ es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 ---
 
-**I**
+## I
 
 Seis veces ya las ráfagas del otoño
 Arrastraron en valle y en colina
@@ -42,7 +42,7 @@ Y en triste lagrimar son ya pasados;
 Seis años de dolor, de luto y duelo,
 Hora tras hora por mi mal contados.
 
-**II**
+## II
 
 Mas ni la ráfaga helada
 Que al Hudson levanta espuma,
@@ -116,7 +116,7 @@ Nubes de nácar y plata,
 Ni que a mis pies se desata
 Mi límpido Yumurí.
 
-**III**
+## III
 
 Y mi pena más aguda
 Cuando estoy pensando así,

@@ -3,6 +3,7 @@ nombre: Luis Ramón Landaeta
 tipo: clasico
 descripcion: Poeta venezolano del siglo XX.
 nacionalidad: Venezuela
+siglo: 20
 lugar_nacimiento: Caracas, Distrito Federal, Venezuela
 imagen: ../../assets/uploads/autor-luis-ramon-landaeta.png
 ---

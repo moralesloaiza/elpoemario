@@ -2,7 +2,7 @@
 titulo: Nocturno a Rosario
 resumen: Un poema de triste y final despedida a quien fuera el amor imposible del autor.
 fecha: 2025-03-09
-fecha_actualizada: 2026-05-29
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-nocturno-a-rosario.png
 borrador: false
 tipo: verso-libre
@@ -18,7 +18,7 @@ autor: manuel-acuna
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: Originalmente intitulado Nocturno, dedicado a Rosario de la Peña y
+nota_curador: Originalmente intitulado «Nocturno», dedicado a Rosario de la Peña y
   Llerena. Este nocturno sirvió asimismo como la carta de suicidio de su autor.
 ---
 ## I

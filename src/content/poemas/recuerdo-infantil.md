@@ -1,8 +1,8 @@
 ---
 titulo: Recuerdo infantil
-resumen: "«Recuerdo infantil», de Antonio Machado (Soledades, 1907): la tarde de invierno, el maestro que truena y el coro que canta la tabla de multiplicar."
+resumen: "«Recuerdo infantil», de Antonio Machado («Soledades», 1907): la tarde de invierno, el maestro que truena y el coro que canta la tabla de multiplicar."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-recuerdo-infantil.png
 borrador: false
 tipo: cuarteta

@@ -2,7 +2,7 @@
 titulo: La suave patria
 resumen: "«La suave patria», de Ramón López Velarde: el país cifrado en el maíz, el tren de juguete y el trueno de las tardes de provincia."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-suave-patria.png
 borrador: false
 tipo: pareado
@@ -100,7 +100,6 @@ suave Patria, alacena y pajarera.
 Al triste y al feliz dices que sí,
 que en tu lengua de amor prueban de ti
 la picadura del ajonjolí.
-
 
 ¡Y tu cielo nupcial, que cuando truena
 de deleites frenéticos nos llena!

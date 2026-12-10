@@ -3,7 +3,7 @@ titulo: Los hijos infinitos
 resumen: "«Los hijos infinitos», de Andrés Eloy Blanco: tener un hijo es tener a
   todos los niños del mundo, y con ellos toda la alegría y todo el miedo."
 fecha: 2011-10-30
-fecha_actualizada: 2026-07-16
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-los-hijos-infinitos.png
 spotify_url: https://open.spotify.com/episode/1tENtcv4DOQoyHBBmdcHSC?si=oaCYWCEkTdqrR-7XsqPm6w
 borrador: false
@@ -20,7 +20,7 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: "*Los hijos infinitos* fue uno de los primeros poemas que declamé
-  con sentimiento, aún antes de hacerme locutor profesional, y desde entonces no
+  con sentimiento, aun antes de hacerme locutor profesional, y desde entonces no
   ha dejado de habitar mi corazón. Publiqué la primera declamación en 2011; no
   sería sino doce años después cuando logré volver a declamarlo y superar, por
   fin, la calidad de aquella grabación inicial."

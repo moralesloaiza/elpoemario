@@ -3,7 +3,7 @@ titulo: Azul
 resumen: "Soneto del azul: la cumbre, el cielo, el mar y los ensueños, todos
   azules, hasta el azul de unos ojos que ya no volverán a mirarlo."
 fecha: 2011-11-01
-fecha_actualizada: 2026-07-15
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-azul.png
 foco: 0
 spotify_url: https://open.spotify.com/episode/58AMn0qISsJvsn3UqT1Pcn?si=uu6e1TrHSLCphBhS0pdedA
@@ -23,7 +23,7 @@ autor: cruz-maria-salmeron-acosta
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: Dedicatoria especial a la Señora Magalys de Brito, por petición
+nota_curador: Dedicatoria especial a la señora Magalys de Brito, por petición
   especial del doctor José Alejandro Brito Boadas, en 2011.
 ---
 Azul de aquella cumbre tan lejana

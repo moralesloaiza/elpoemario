@@ -1,8 +1,9 @@
 ---
 titulo: Los camellos
-resumen: "«Los camellos», de Guillermo Valencia (Ritos, 1914): dos camellos
+resumen: "«Los camellos», de Guillermo Valencia («Ritos», 1914): dos camellos
   que cruzan el desierto cargando toda la fatiga y la melancolía del mundo."
 fecha: 2026-09-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-los-camellos.png
 borrador: false
 tipo: serventesio

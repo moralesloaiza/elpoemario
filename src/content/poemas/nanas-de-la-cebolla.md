@@ -3,7 +3,7 @@ titulo: Nanas de la cebolla
 resumen: "«Nanas de la cebolla», de Miguel Hernández (1939): seguidillas
   escritas en la cárcel para un hijo que se alimenta de hambre y de risa."
 fecha: 2026-08-19
-fecha_actualizada: 2026-08-19
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-nanas-de-la-cebolla.png
 borrador: false
 tipo: seguidilla
@@ -38,7 +38,7 @@ nota_curador: >-
   escribiros a vosotros y desesperarme».*
 
 
-  **Carta de Miguel Hernández desde la cárcel de Torrijos a su esposa Josefina Manresa** *(Madrid, 12 de septiembre 1939).*\
+  **Carta de Miguel Hernández desde la cárcel de Torrijos a su esposa Josefina Manresa** *(Madrid, 12 de septiembre de 1939).*\
 
   \
 

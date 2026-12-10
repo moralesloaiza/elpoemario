@@ -1,9 +1,9 @@
 ---
-titulo: Hombre Pequeñito
-resumen: "«Hombre pequeñito», de Alfonsina Storni (Irremediablemente, 1919): el
+titulo: Hombre pequeñito
+resumen: "«Hombre pequeñito», de Alfonsina Storni («Irremediablemente», 1919): el
   canario pide que le abran la jaula y avisa que solo amó media hora."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-hombre-pequenito.png
 borrador: false
 tipo: polimetrico

@@ -2,7 +2,7 @@
 titulo: Llanto por Ignacio Sánchez Mejías
 resumen: "«Llanto por Ignacio Sánchez Mejías», de Federico García Lorca (1935): las cinco de la tarde repetidas hasta que la hora se vuelve la herida."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-llanto-por-ignacio-sanchez-mejias.png
 borrador: false
 tipo: polimetrico
@@ -28,6 +28,8 @@ es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: "Las cuatro partes van del reloj a la ausencia: primero la hora exacta, luego la sangre que no quiere mirarse, después el cuerpo, y al final solo el que se acuerda."
 ---
+
+## 1. La cogida y la muerte
 
 A las cinco de la tarde
 Eran las cinco en punto de la tarde.
@@ -84,7 +86,7 @@ A las cinco de la tarde.
 ¡Eran las cinco en todos los relojes!
 ¡Eran las cinco en sombra de la tarde!
 
-2. La sangre derramada
+## 2. La sangre derramada
 
 ¡Que no quiero verla!
 
@@ -192,7 +194,7 @@ no hay cristal que la cubra de plata.
 No.
 ¡¡Yo no quiero verla!!
 
-3. Cuerpo presente
+## 3. Cuerpo presente
 
 La piedra es una frente donde los sueños gimen
 sin tener agua curva ni cipreses helados.
@@ -255,7 +257,7 @@ para que se acostumbre con la muerte que lleva.
 Vete, Ignacio: No sientas el caliente bramido.
 Duerme, vuela, reposa: ¡También se muere el mar!
 
-4. Alma ausente
+## 4. Alma ausente
 
 No te conoce el toro ni la higuera,
 ni caballos ni hormigas de tu casa.

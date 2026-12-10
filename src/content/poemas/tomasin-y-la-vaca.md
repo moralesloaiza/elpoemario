@@ -2,7 +2,7 @@
 titulo: Tomasín y la vaca
 resumen: "Tomasín le cede el paso a Paca al cruzar el vallado y ella ni las gracias le da, por la sencilla razón de que es una vaca."
 fecha: 2024-10-30
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-tomasin-y-la-vaca.png
 borrador: false
 tipo: romancillo
@@ -15,7 +15,7 @@ autor: anonimo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Tomado de El mundo de los niños: poemas y cuentos (Salvat
+nota_curador: "Tomado de *El mundo de los niños: poemas y cuentos* (Salvat
   Editores), donde figura sin autor."
 ---
 Pasito a pasito

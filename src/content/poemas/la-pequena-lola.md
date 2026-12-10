@@ -2,7 +2,7 @@
 titulo: La pequeña Lola
 resumen: "Lola barre bailando: vals, polca, pavana y rigodón; de tanta danza el polvo va quedando atrás y el salón queda más limpio que el oro."
 fecha: 2025-02-12
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-pequena-lola.png
 borrador: false
 tipo: pareado
@@ -15,7 +15,7 @@ autor: anonimo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Tomado de El mundo de los niños: poemas y cuentos (Salvat
+nota_curador: "Tomado de *El mundo de los niños: poemas y cuentos* (Salvat
   Editores), donde figura sin autor."
 ---
 Cuando el salón barre la pequeña Lola,

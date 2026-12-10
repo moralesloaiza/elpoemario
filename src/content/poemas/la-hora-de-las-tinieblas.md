@@ -1,13 +1,8 @@
 ---
 titulo: La hora de las tinieblas
-resumen: A diferencia de la faceta más conocida de Pombo como autor de fábulas
-  infantiles, este poema revela su lado más oscuro, filosófico y atormentado. El
-  tema central es la crisis de fe y el dolor existencial. El hablante lírico se
-  pregunta por qué existe el sufrimiento humano, por qué fuimos sacados de la
-  nada para padecer y por qué un Dios supuestamente bondadoso permite el mal, el
-  pecado y la condena eterna.
+resumen: "Décimas de interpelación a Dios: el hablante pregunta por qué existe el sufrimiento, por qué fuimos sacados de la nada para padecer y por qué un Dios bondadoso consiente el mal, el pecado y la condena eterna."
 fecha: 2026-07-08
-fecha_actualizada: 2026-07-19
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-hora-de-las-tinieblas.png
 borrador: false
 tipo: decima

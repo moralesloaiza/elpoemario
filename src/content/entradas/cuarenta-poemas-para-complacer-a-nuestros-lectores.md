@@ -1,7 +1,7 @@
 ---
 titulo: Cuarenta poemas para complacer a nuestros lectores
 fecha: 2026-11-26
-fecha_actualizada: 2026-11-25
+fecha_actualizada: 2026-12-10
 resumen: Preguntamos en Instagram qué poema querían leer o escuchar nuestros
   lectores. Aquí están los cuarenta que nos pidieron y que ya viven en El
   Poemario, con el nombre de quien pidió cada uno.
@@ -106,7 +106,7 @@ En noviembre preguntamos en Instagram: «¿Qué poema quisieras leer o escuchar?
 
 ## De la tradición oral
 
-* [«Negra fue Santa Ifigenia»](https://elpoemario.com/poemas/negra-fue-santa-ifigenia/), anónimo venezolano. Pedido por @manuelguzmansosa70.
+* [«Negra fue santa Ifigenia»](https://elpoemario.com/poemas/negra-fue-santa-ifigenia/), anónimo venezolano. Pedido por @manuelguzmansosa70.
 * [«Camina la Virgen pura»](https://elpoemario.com/poemas/camina-la-virgen-pura/), anónimo. Pedido por @yameirabracho.
 * [«Un par de botas»](https://elpoemario.com/poemas/un-par-de-botas/), anónimo. Pedido por @dorkayrc.
 

@@ -1,9 +1,9 @@
 ---
 titulo: Noche oscura del alma
-resumen: "«Noche oscura», de San Juan de la Cruz (h. 1578): ocho liras en que el
+resumen: "«Noche oscura», de san Juan de la Cruz (h. 1578): ocho liras en que el
   alma escapa a oscuras de la casa dormida para hallarse con el Amado."
 fecha: 2026-08-14
-fecha_actualizada: 2026-08-14
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-noche-oscura-del-alma.png
 borrador: false
 tipo: lira

@@ -1,7 +1,7 @@
 ---
 nombre: Ricardo Miró
 tipo: clasico
-descripcion: Poeta panameño, autor de "Patria", poeta nacional de Panamá.
+descripcion: Poeta panameño, autor de «Patria», poeta nacional de Panamá.
 nacionalidad: Panamá
 nacimiento: 1883
 muerte: 1940

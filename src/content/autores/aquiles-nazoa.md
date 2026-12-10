@@ -12,6 +12,6 @@ imagen: ../../assets/uploads/autor-aquiles-nazoa.png
 sameAs: []
 tambien_en: elfabulario.com
 ---
-Nació en el barrio caraqueño de El Guarataro en 1920, en la pobreza, y se hizo así mismo a fuerza de lectura. Fue el poeta del humor y la ternura venezolanos:bajo la risa de sus versos —reunidos en *Humor y amor*— late una defensaluminosa de la gente sencilla, de «las cosas más sencillas», de la culturapopular frente a la pompa. Periodista y cronista mordaz, pagó con cárcel y exiliosu independencia.
+Nació en el barrio caraqueño de El Guarataro en 1920, en la pobreza, y se hizo a sí mismo a fuerza de lectura. Fue el poeta del humor y la ternura venezolanos: bajo la risa de sus versos —reunidos en *Humor y amor*— late una defensa luminosa de la gente sencilla, de «las cosas más sencillas», de la cultura popular frente a la pompa. Periodista y cronista mordaz, pagó con cárcel y exilio su independencia.
 
-Su obra, hoy parte del cariño colectivo del país, hace de lo cotidiano y lohumilde materia de gracia y de bondad. Murió en un accidente de tránsito en laautopista Caracas-Valencia en 1976.
+Su obra, hoy parte del cariño colectivo del país, hace de lo cotidiano y lo humilde materia de gracia y de bondad. Murió en un accidente de tránsito en la autopista Caracas-Valencia en 1976.

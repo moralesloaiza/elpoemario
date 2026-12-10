@@ -1,9 +1,10 @@
 ---
 titulo: La costurerita que dio aquel mal paso
 resumen: "«La costurerita que dio aquel mal paso», de Evaristo Carriego
-  (Misas herejes, 1908): el rumor del barrio sobre la muchacha que se fue
+  («Misas herejes», 1908): el rumor del barrio sobre la muchacha que se fue
   hace dos días y no piensa volver."
 fecha: 2026-09-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-costurerita-que-dio-aquel-mal-paso.png
 borrador: false
 tipo: soneto

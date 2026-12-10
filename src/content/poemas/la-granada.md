@@ -1,9 +1,10 @@
 ---
-titulo: La Granada
-resumen: "«La Granada», de Salvador Rueda: en los granos de rubí de la fruta,
+titulo: La granada
+resumen: "«La granada», de Salvador Rueda: en los granos de rubí de la fruta,
   la imagen soñada de una sociedad perfecta e igualitaria que se deshace al
   despertar."
 fecha: 2026-09-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-granada.png
 borrador: false
 tipo: romancillo

@@ -6,7 +6,7 @@ nacionalidad: Chile
 nacimiento: 1893
 muerte: 1948
 siglo: 20
-lugar_nacimiento: Santiago de Chile
+lugar_nacimiento: Santiago de Chile, Chile
 lugar_muerte: Cartagena, Chile
 imagen: ../../assets/uploads/autor-vicente-huidobro.png
 sameAs: []

@@ -1,8 +1,8 @@
 ---
 titulo: Rima LII
-resumen: "«Rima LII», de Gustavo Adolfo Bécquer (Rimas, 1885): el alma pide a las olas, al huracán y a la tempestad que la arranquen de su dolor a solas."
+resumen: "«Rima LII», de Gustavo Adolfo Bécquer («Rimas», 1885): el alma pide a las olas, al huracán y a la tempestad que la arranquen de su dolor a solas."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-rima-lii.png
 borrador: false
 tipo: polimetrico

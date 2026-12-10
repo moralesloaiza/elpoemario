@@ -1,9 +1,9 @@
 ---
-titulo: El Tabaco
+titulo: El tabaco
 resumen: "Poema festivo anónimo en pareados: Ursulina prohíbe a Paco fumar y
   descubre, tras la boda, que el tabaco era el secreto de su ardor."
 fecha: 2025-02-17
-fecha_actualizada: 2026-08-01
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-el-tabaco.png
 spotify_url: https://open.spotify.com/episode/3JE3KJD9f7kYfV2Z05SoaJ?si=Ghpx63iqTs2GK8xQoRUegw
 borrador: false

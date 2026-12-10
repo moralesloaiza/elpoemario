@@ -1,7 +1,7 @@
 ---
 titulo: ¿Por qué debemos leer a los poetas?
 fecha: 2011-10-25
-fecha_actualizada: 2026-07-07
+fecha_actualizada: 2026-12-10
 resumen: «Los buenos poetas son pocos, y sería necio suponer que, por el hecho
   de saber nosotros cómo se riman las palabras unas con otras, podemos escribir
   buenos versos. La poesía no consiste en la rima solamente, y aun se da el caso
@@ -13,7 +13,7 @@ curador: El tesoro de la juventud
 es_seudonimo: false
 tipo: bitacora
 ---
-## El Libro de la poesía*
+## El libro de la poesía
 
 ### *La poesía y el sentimiento*
 
@@ -41,4 +41,4 @@ Bendigamos, pues, a la poesía y a los hombres que supieron expresar sus sentimi
 
 - - -
 
-*\*El tesoro de la juventud o Enciclopedia de conocimientos. Tomo V, p 1575. Sección “El Libro de la Poesía”. - W.M. JACKSON, Inc., Editores.*
+*Extraído de «El tesoro de la juventud o Enciclopedia de conocimientos», tomo V, p. 1575, sección «El libro de la poesía». W. M. Jackson, Inc., editores.*

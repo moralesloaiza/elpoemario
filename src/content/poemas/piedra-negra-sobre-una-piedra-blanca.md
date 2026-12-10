@@ -1,8 +1,8 @@
 ---
 titulo: Piedra negra sobre una piedra blanca
-resumen: "«Piedra negra sobre una piedra blanca», de César Vallejo (Poemas humanos, 1939): se profetiza muerto en París un jueves de aguacero."
+resumen: "«Piedra negra sobre una piedra blanca», de César Vallejo («Poemas humanos», 1939): se profetiza muerto en París un jueves de aguacero."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-piedra-negra-sobre-una-piedra-blanca.png
 borrador: false
 tipo: soneto
@@ -19,7 +19,7 @@ autor: cesar-vallejo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Vallejo escribe su propia esquela en tercera persona y se equivoca solo en el día: murió un viernes santo de 1938, en París, con aguacero."
+nota_curador: "Vallejo escribe su propia esquela en tercera persona y se equivoca solo en el día: murió un Viernes Santo de 1938, en París, con aguacero."
 ---
 
 Me moriré en París con aguacero,

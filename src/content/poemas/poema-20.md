@@ -1,7 +1,8 @@
 ---
 titulo: "Poema 20"
-resumen: "«Puedo escribir los versos más tristes esta noche», poema 20 de Pablo Neruda (Veinte poemas de amor, 1924): el amor corto y el olvido largo."
+resumen: "«Puedo escribir los versos más tristes esta noche», poema 20 de Pablo Neruda («Veinte poemas de amor», 1924): el amor corto y el olvido largo."
 fecha: 2012-01-07
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-poema-20.png
 borrador: false
 tipo: verso-libre

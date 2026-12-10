@@ -1,7 +1,7 @@
 ---
 nombre: Guillermo Valencia
 tipo: clasico
-descripcion: Poeta, traductor y político colombiano, modernismo parnasiano.
+descripcion: Poeta modernista colombiano, autor de «Los camellos».
 nacionalidad: Colombia
 nacimiento: 1873
 muerte: 1943

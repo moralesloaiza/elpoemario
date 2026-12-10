@@ -4,7 +4,7 @@ resumen: "Retrato de la amistad en clave de fábula: un cisne llamado Genoveva
   —viajera, serena, madre de un hijo mitad oso— y la voz de quien la contempla
   desde su propia aspereza y encuentra en sus alas el descanso del viaje."
 fecha: 2026-08-02
-fecha_actualizada: 2026-08-02
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-genoveva-es-un-cisne.png
 borrador: false
 tipo: cuarteto
@@ -26,7 +26,7 @@ nota_curador: >-
 
   \
 
-  Geny fue, durante más de una década, miembro de un grupo literario llamado *Whiskey Jack Writers Collective*, con el que publicó una historia llamada *Good Morning, Honey* (Buenos días, cariño), parte de la antología *Midwinter Cache (2015)*. Su historia comienza, si mal no recuerdo, diciendo... «Mi esposo es un oso pardo», y de ahí desarrolla una elegante historia cuya metáfora leí como experiencia matrimonial de muchas mujeres en Norteamérica.\
+  Geny fue, durante más de una década, miembro de un grupo literario llamado *Whiskey Jack Writers Collective*, con el que publicó una historia llamada *Good Morning, Honey* (Buenos días, cariño), parte de la antología *Midwinter Cache* (2015). Su historia comienza, si mal no recuerdo, diciendo... «Mi esposo es un oso pardo», y de ahí desarrolla una elegante historia cuya metáfora leí como experiencia matrimonial de muchas mujeres en Norteamérica.\
 
   \
 

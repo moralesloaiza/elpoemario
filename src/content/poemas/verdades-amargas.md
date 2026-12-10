@@ -2,9 +2,9 @@
 titulo: Verdades amargas
 resumen: Un poema de autoría discutida que mira con pesimismo las realidades del
   mundo, con incómoda franqueza en algunos versos, lo cual podría explicar por
-  qué su autor haya decidido permanecer anónimo.
+  qué su autor decidió permanecer anónimo.
 fecha: 2011-10-26
-fecha_actualizada: 2026-07-05
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-verdades-amargas.png
 borrador: false
 tipo: serventesio

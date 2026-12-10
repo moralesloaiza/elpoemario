@@ -4,7 +4,7 @@ tipo: clasico
 descripcion: Poeta cubano del siglo XIX.
 nacionalidad: Cuba
 nacimiento: 1820
-muerte: 1858
+muerte: 1857
 siglo: 19
 lugar_nacimiento: Matanzas, Cuba
 lugar_muerte: Matanzas, Cuba
