@@ -2,6 +2,7 @@
 titulo: Caupolicán
 resumen: "Soneto de Rubén Darío sobre el caudillo mapuche Caupolicán, que carga un tronco a cuestas de día y de noche hasta que la aurora lo consagra toqui."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-caupolican.png
 borrador: false
 tipo: soneto
@@ -35,5 +36,5 @@ le vio la tarde pálida, le vio la noche fría,
 y siempre el tronco de árbol a cuestas del titán.
 
 «¡El Toqui, el Toqui!», clama la conmovida casta.
-Anduvo, anduvo, anduvo. La aurora dijo: «Basta»,
+Anduvo, anduvo, anduvo. La Aurora dijo: «Basta»,
 e irguiose la alta frente del gran Caupolicán.

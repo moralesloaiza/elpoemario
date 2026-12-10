@@ -2,6 +2,7 @@
 titulo: Rima VII
 resumen: "«Del salón en el ángulo oscuro», Rima VII de Bécquer (Rimas, 1871): un arpa olvidada guarda notas dormidas, como el genio que espera una voz que lo despierte."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-rima-vii.png
 borrador: false
 tipo: romance
@@ -32,5 +33,5 @@ que sabe arrancarlas!
 
 ¡Ay!, pensé; ¡cuántas veces el genio
 así duerme en el fondo del alma,
-y una voz como Lázaro espera
-que le diga «Levántate y anda»!
+y una voz, como Lázaro, espera
+que le diga: «¡Levántate y anda!»
