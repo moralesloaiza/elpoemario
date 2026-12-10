@@ -2,6 +2,7 @@
 titulo: Es hielo abrasador
 resumen: "Soneto de Quevedo que define el amor por una cadena de contrarios: fuego helado, herida que no se siente, libertad encarcelada."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-es-hielo-abrasador.png
 borrador: false
 tipo: soneto
@@ -24,7 +25,7 @@ es un soñado bien, un mal presente,
 es un breve descanso muy cansado;
 
 es un descuido que nos da cuidado,
-un cobarde con nombre de valiente,
+un cobarde, con nombre de valiente,
 un andar solitario entre la gente,
 un amar solamente ser amado;
 
