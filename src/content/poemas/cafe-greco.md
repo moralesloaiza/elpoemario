@@ -16,7 +16,7 @@ motivos:
   - corazon
   - sombra
   - espejo
-ilustracion: ../../assets/uploads/dama-art-deco-entre-onades-violetes.png
+ilustracion: ../../assets/uploads/poema-cafe-greco.png
 nota_curador: El Café Greco es el de Roma, donde la autora vivió entre 1953 y
   1964; el subtítulo nombra a su hermana Araceli. Recogido en *Poemas*, edición
   de Javier Sánchez Menéndez (La Isla de Siltolá, Sevilla, 2018).
