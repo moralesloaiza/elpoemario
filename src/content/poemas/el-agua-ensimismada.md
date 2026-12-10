@@ -1,8 +1,12 @@
 ---
 titulo: El agua ensimismada
-resumen: "«El agua ensimismada», de María Zambrano: el agua, el árbol, el mármol y el oro parecen contemplarse en lo que fueron, y la pregunta se vuelve hacia quien se mira."
+autor: maria-zambrano
 fecha: 2026-12-10
+fecha_actualizada: 2026-12-10
 borrador: false
+resumen: "«El agua ensimismada», de María Zambrano: el agua, el árbol, el mármol
+  y el oro parecen contemplarse en lo que fueron, y la pregunta se vuelve hacia
+  quien se mira."
 tipo: verso-libre
 movimiento: contemporaneo
 temas:
@@ -13,11 +17,12 @@ motivos:
   - fuego
   - ave
   - lagrima
-autor: maria-zambrano
+ilustracion: ../../assets/uploads/dama-art-deco-davant-l-aigua-taciturna.png
+nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla
+  de Siltolá, Sevilla, 2018).
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla de Siltolá, Sevilla, 2018).
 ---
 
 (Para Edison Simons)
