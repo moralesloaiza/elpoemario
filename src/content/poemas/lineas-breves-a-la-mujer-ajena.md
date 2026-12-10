@@ -16,7 +16,7 @@ motivos:
   - beso
   - boca
   - yo-lirico
-ilustracion: ../../assets/uploads/peto-art-deco-en-tons-sapphire-i-daurat.png
+ilustracion: ../../assets/uploads/poema-lineas-breves-a-la-mujer-ajena.png
 nota_curador: "Originalmente: «Líneas breves a la mujer ajena». Dedicadas a un
   amor cortés de los llanos venezolanos, mudado hacia los valles del centro, en
   2011."
