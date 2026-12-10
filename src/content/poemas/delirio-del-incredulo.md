@@ -22,7 +22,7 @@ motivos:
   - sangre
   - corazon
   - ventana
-ilustracion: ../../assets/uploads/dama-art-deco-entre-cintes-et-somnis.png
+ilustracion: ../../assets/uploads/poema-delirio-del-incredulo.png
 nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla
   de Siltolá, Sevilla, 2018).
 curador: Don Alejandro
