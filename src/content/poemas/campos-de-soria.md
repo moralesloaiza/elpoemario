@@ -2,7 +2,7 @@
 titulo: Campos de Soria
 resumen: "«Campos de Soria» es un poema en nueve partes de Antonio Machado, de «Campos de Castilla» (1912): el retrato de una tierra pobre y áspera que el poeta acaba llevándose en el alma."
 fecha: 2026-07-17
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-campos-de-soria.png
 borrador: false
 tipo: polimetrico
@@ -53,7 +53,7 @@ entre plomizos peñascales, siembran
 el sueño alegre de infantil Arcadia.
 En los chopos lejanos del camino,
 parecen humear las yertas ramas
-como un glauco vapor—las nuevas hojas—,
+como un glauco vapor —las nuevas hojas—,
 y en las quiebras de valles y barrancas
 blanquean los zarzales florecidos
 y brotan las violetas perfumadas.
@@ -169,7 +169,7 @@ He vuelto a ver los álamos dorados,
 álamos del camino en la ribera
 del Duero, entre San Polo y San Saturio,
 tras las murallas viejas
-de Soria—barbacana
+de Soria —barbacana
 hacia Aragón, en castellana tierra—.
 
 Estos chopos del río, que acompañan

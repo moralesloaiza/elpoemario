@@ -6,7 +6,7 @@ fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-oruga-y-la-presumida.png
 borrador: false
 tipo: redondilla
-movimiento: renacimiento
+movimiento: barroco
 temas:
   - belleza
 motivos:

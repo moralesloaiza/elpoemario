@@ -4,7 +4,7 @@ resumen: "Segundo poema del autor, dedicado a la ilusión del amor presente, con
   tono elegíaco ante la fugacidad de sus expresiones, y matices de inspiración
   oscura. "
 fecha: 2011-05-13
-fecha_actualizada: 2026-07-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-poema-ii.png
 borrador: false
 tipo: cuarteto
@@ -27,7 +27,7 @@ nota_curador: >-
   corresponder al sentimiento.
 
 
-  Considerada una genialidad de la lengua francesa, este sería el primer y hasta ahora único préstamo que hiciera de la elisión, que sirvió de licencia poética sincera de mi composición.
+  De la lengua francesa tomé aquí la elisión («que’l»), considerada una de sus genialidades: fue mi primer y hasta ahora único préstamo, y me sirvió de licencia poética sincera.
 
 
   En cuanto a la musa, solo nos veríamos una vez. Y el tiempo —y la compartida soberbia— rehusaron concedernos un beso.

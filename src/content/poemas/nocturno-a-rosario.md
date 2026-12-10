@@ -19,7 +19,7 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: Originalmente intitulado «Nocturno», dedicado a Rosario de la Peña y
-  Llerena. Este nocturno sirvió asimismo como la carta de suicidio de su autor.
+  Llerena. La tradición lo leyó como la despedida de su autor, que se quitó la vida en diciembre de 1873.
 ---
 ## I
 

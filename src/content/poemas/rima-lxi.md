@@ -2,7 +2,7 @@
 titulo: Rima LXI
 resumen: "La Rima LXI de Gustavo Adolfo Bécquer, «Al ver mis horas de fiebre», pregunta estrofa a estrofa quién acompañará al poeta en la agonía, en la fosa y en el olvido."
 fecha: 2011-10-31
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-rima-lxi.png
 borrador: false
 tipo: romance
@@ -19,7 +19,7 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: Agradecimiento especial al doctor José Alejandro Brito Boadas, por
-  el aporte de este poema a El Fabulario en 2011.
+  el aporte de este poema a El Poemario en 2011.
 ---
 Al ver mis horas de fiebre
 e insomnio lentas pasar,
