@@ -4,7 +4,7 @@ resumen: "«Alas de mariposa», de Domingo Ramón Hernández: un niño arranca l
 fecha: 2026-12-07
 ilustracion: ../../assets/uploads/poema-alas-de-mariposa.png
 foco: 0
-borrador: true
+borrador: false
 tipo: redondilla
 movimiento: romanticismo
 temas:

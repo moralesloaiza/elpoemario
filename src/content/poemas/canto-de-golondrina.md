@@ -4,7 +4,7 @@ resumen: "«Canto de golondrina», de Domingo Ramón Hernández: la golondrina v
 fecha: 2026-12-07
 ilustracion: ../../assets/uploads/poema-canto-de-golondrina.png
 foco: 5
-borrador: true
+borrador: false
 tipo: serventesio
 movimiento: romanticismo
 temas:
