@@ -2,6 +2,7 @@
 titulo: "¡Ah de la vida!"
 resumen: "El hablante llama a la vida y nadie responde: el ayer se fue, el mañana no ha llegado y el hoy se le escapa, hasta sentirse una sucesión de difuntos."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-ah-de-la-vida.png
 borrador: false
 tipo: soneto
 movimiento: barroco

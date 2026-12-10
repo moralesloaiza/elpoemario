@@ -2,6 +2,7 @@
 titulo: Llama de amor viva
 resumen: "El alma, herida por la llama del amor divino, pide que se rompa la última tela que la separa de Dios y celebra cómo esa herida la enciende y la llena de luz."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-llama-de-amor-viva.png
 borrador: false
 tipo: lira
 movimiento: renacimiento

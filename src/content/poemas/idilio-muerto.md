@@ -2,6 +2,7 @@
 titulo: Idilio muerto
 resumen: "Lejos, en la ciudad, el hablante se pregunta qué hará a esa hora su dulce Rita andina, y la imagina en la puerta, temblando de frío, mientras llora un pájaro en las tejas."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-idilio-muerto.png
 borrador: false
 tipo: polimetrico
 movimiento: vanguardia

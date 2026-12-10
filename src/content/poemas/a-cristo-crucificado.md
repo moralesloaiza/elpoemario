@@ -2,6 +2,7 @@
 titulo: A Cristo crucificado
 resumen: "El hablante declara que no ama a Dios por el cielo prometido ni lo teme por el infierno, sino por verlo clavado en la cruz, y que lo amaría aunque no hubiera premio ni castigo."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-a-cristo-crucificado.png
 borrador: false
 tipo: soneto
 movimiento: barroco

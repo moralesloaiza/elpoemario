@@ -2,6 +2,7 @@
 titulo: Ir y quedarse
 resumen: "Una cadena de contradicciones (partir sin alma, arder y consumirse, llamar eterno a lo pasajero) define lo que el mundo llama ausencia."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-ir-y-quedarse.png
 borrador: false
 tipo: soneto
 movimiento: barroco

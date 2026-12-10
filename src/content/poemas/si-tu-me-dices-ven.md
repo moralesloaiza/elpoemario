@@ -2,6 +2,7 @@
 titulo: Si tú me dices «¡ven!»
 resumen: "El hablante promete dejarlo todo si Cristo lo llama con fuerza, y compensar con su entrega la tardanza de llegar ya casi viejo a su altar."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-si-tu-me-dices-ven.png
 borrador: false
 tipo: soneto
 movimiento: modernismo

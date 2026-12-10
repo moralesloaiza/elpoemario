@@ -2,6 +2,7 @@
 titulo: Ándeme yo caliente
 resumen: "Frente a las ambiciones de príncipes, mercaderes y amantes, el hablante prefiere el pan tierno, el brasero y el vino, y que la gente se ría."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-andeme-yo-caliente.png
 borrador: false
 tipo: letrilla
 movimiento: barroco

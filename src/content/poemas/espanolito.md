@@ -2,6 +2,7 @@
 titulo: "Españolito que vienes al mundo"
 resumen: "«Españolito que vienes al mundo» es el poema LIII de «Proverbios y cantares», de Antonio Machado, recogido en «Campos de Castilla»: al niño que nace lo espera una de las dos Españas."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-espanolito.png
 borrador: false
 tipo: cuarteta
 movimiento: generacion-98
