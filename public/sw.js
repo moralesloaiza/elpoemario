@@ -13,6 +13,10 @@
  *   · /pagefind/*          → SIN CACHÉ (passthrough). El índice de búsqueda
  *     cambia en cada build con el mismo nombre de fichero; cachearlo daría
  *     resultados viejos. La búsqueda ya requiere conexión.
+ *   · /buscar/entidades.json → SIN CACHÉ, por la misma razón: con
+ *     stale-while-revalidate la primera búsqueda tras un despliegue mostraba
+ *     la lista vieja de autores y taxonomías (p. ej., un autor recién
+ *     publicado no salía hasta la segunda visita).
  *   · Resto mismo-origen   → STALE-WHILE-REVALIDATE (imágenes, iconos, logo…):
  *     sirve de caché al instante y refresca en segundo plano para la próxima.
  *
@@ -109,6 +113,7 @@ self.addEventListener('fetch', (event) => {
   // El índice de Pagefind cambia en cada build con el mismo nombre: nunca se
   // cachea para no servir resultados de búsqueda obsoletos.
   if (url.pathname.startsWith('/pagefind/')) return;
+  if (url.pathname === '/buscar/entidades.json') return;
 
   if (esNavegacion(request)) {
     event.respondWith(networkFirst(request));
