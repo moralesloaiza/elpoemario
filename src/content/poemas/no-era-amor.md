@@ -2,6 +2,7 @@
 titulo: "No era amor"
 resumen: "No era amor sino mirar sus ojos sin decir nada: dos ciegos que se dan la mano, y la tristeza final de que nadie llegara a creerlo."
 fecha: 2011-10-30
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-no-era-amor.png
 borrador: false
 tipo: cuarteto
@@ -25,7 +26,7 @@ yo cometí el delito de inventarte una estrella,
 y fue tuyo el pecado de ofrecerme una rosa.
 
 No era amor, no era eso
-que se encuende en la sangre como una llamarada;
+que se enciende en la sangre como una llamarada;
 era mirar tus ojos y no decirte nada,
 o acercarme a tu boca sin codiciar un beso.
 
