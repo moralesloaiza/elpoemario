@@ -1,8 +1,12 @@
 ---
 titulo: Delirio del incrédulo
-resumen: "«Delirio del incrédulo», de María Zambrano: el alma busca qué hay más allá de la flor, la estrella y el viento, y solo halla la nada, a la que no consigue llegar."
+autor: maria-zambrano
 fecha: 2026-12-10
+fecha_actualizada: 2026-12-10
 borrador: false
+resumen: "«Delirio del incrédulo», de María Zambrano: el alma busca qué hay más
+  allá de la flor, la estrella y el viento, y solo halla la nada, a la que no
+  consigue llegar."
 tipo: verso-libre
 movimiento: contemporaneo
 temas:
@@ -18,11 +22,12 @@ motivos:
   - sangre
   - corazon
   - ventana
-autor: maria-zambrano
+ilustracion: ../../assets/uploads/poema-delirio-del-incredulo.png
+nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla
+  de Siltolá, Sevilla, 2018).
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla de Siltolá, Sevilla, 2018).
 ---
 
 Bajo la flor, la rama,
