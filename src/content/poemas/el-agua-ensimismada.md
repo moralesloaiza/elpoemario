@@ -17,7 +17,7 @@ motivos:
   - fuego
   - ave
   - lagrima
-ilustracion: ../../assets/uploads/dama-art-deco-davant-l-aigua-taciturna.png
+ilustracion: ../../assets/uploads/poema-el-agua-ensimismada.png
 nota_curador: Recogido en *Poemas*, edición de Javier Sánchez Menéndez (La Isla
   de Siltolá, Sevilla, 2018).
 curador: Don Alejandro
