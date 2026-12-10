@@ -2,6 +2,7 @@
 titulo: De qué callada manera
 resumen: "El hablante ve entrar sonriendo a la persona amada como si fuera la primavera, mientras él se muere de amor, y agradece la rosa que ella le ofrece."
 fecha: 2026-12-10
+ilustracion: ../../assets/uploads/poema-de-que-callada-manera.png
 borrador: false
 tipo: polimetrico
 movimiento: contemporaneo

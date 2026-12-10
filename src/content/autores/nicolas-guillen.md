@@ -7,6 +7,7 @@ nacimiento: 1902
 muerte: 1989
 lugar_nacimiento: Camagüey, Cuba
 lugar_muerte: La Habana, Cuba
+imagen: ../../assets/uploads/autor-nicolas-guillen.png
 sameAs: []
 ---
 Nació en Camagüey en 1902 y es la voz mayor de la poesía afrocubana. Con *Motivos de son* (1930) llevó a la página el ritmo, el habla y la vida de los barrios negros de La Habana, y con *Sóngoro cosongo* (1931) propuso una poesía mulata, en la que lo africano y lo español se funden como se funden en la isla. El son, la décima y el romance fueron sus formas; la musicalidad, su sello.
