@@ -1,7 +1,7 @@
 ---
 titulo: Origen de la poesía
 fecha: 2011-11-15
-fecha_actualizada: 2026-07-07
+fecha_actualizada: 2026-12-10
 resumen: «(...) El instinto poético, el sentimiento, tiene sus raíces en el
   fondo de la naturaleza humana; y aunque en edades remotísimas no se supiera
   leer ni escribir, de alguna manera se buscó expresión adecuada para los
@@ -20,7 +20,7 @@ Y pues ya sabemos cómo comenzó la poesía, digamos algo de lo que significa é
 
 ¿Y qué son los versos? Unos renglones cortos y desiguales, de palabras bellas que tienen cierta música, porque dichas palabras están ordenadas de modo que sus acentos se suceden conforme a ciertas leyes, y algunas coinciden en su sonido, produciendo una asonancia o consonancia y halagando nuestro oído con su armonía. Por ejemplo, podríamos decir en prosa poética:
 
-« ¿Qué se hicieron las auras llenas de delicia, henchidas de perfume, que se perdían entre los lirios y frescas rosas que rodeaban el ameno huerto? »
+«¿Qué se hicieron las auras llenas de delicia, henchidas de perfume, que se perdían entre los lirios y frescas rosas que rodeaban el ameno huerto?»
 
 Y en verso escribió D. José Zorrilla:
 
@@ -29,12 +29,12 @@ Y en verso escribió D. José Zorrilla:
 >    Entre los lirios y las frescas rosas,
 > Que en el huerto ameno en derredor ceñían?
 
-De igual manera, se escriben versos que no son verdaderamente poéticos, ya por falta de inspiración y sentimiento, o bien porque tratran un asunto vulgar o festivo; pero, ello no obstante, en verso se expresan generalmente las ideas más hermosas, aquellas que, por su elevación moral, por su contenido de soñación, porque son hijas de lo que llamamos nuestro mundo *ideal*, o reino de la fantasía, requieren se expresadas en un lenguaje que se parezca a la música, el más puro y divino de los lenguajes.
+De igual manera, se escriben versos que no son verdaderamente poéticos, ya por falta de inspiración y sentimiento, o bien porque tratan un asunto vulgar o festivo; pero, ello no obstante, en verso se expresan generalmente las ideas más hermosas, aquellas que, por su elevación moral, por su contenido de soñación, porque son hijas de lo que llamamos nuestro mundo *ideal*, o reino de la fantasía, requieren ser expresadas en un lenguaje que se parezca a la música, el más puro y divino de los lenguajes.
 
 Téngase presente que ahora, al tratar de la poesía en particular, nos referimos al lenguaje en verso, y exclusivamente a los versos poéticos.
 
-Hay tres clases de poesía: la *dramática*, que es la que se escribe para el teatro; la *épica*; que se inspira en los grandes acontecimientos de la historia de los pueblos y nos habla de los héroes y las más famosas batallas, y la *lírica*, la más musical de todas, inspirada en hermosos sueños, en los más puros ideales, la que *canta* la vida. Se llama *lírica* porque con esta palabra se recuerda la lira de los primeros poetas, que no escribían sus versos, sino que los cantaban en la plaza pública.
+Hay tres clases de poesía: la *dramática*, que es la que se escribe para el teatro; la *épica*, que se inspira en los grandes acontecimientos de la historia de los pueblos y nos habla de los héroes y las más famosas batallas, y la *lírica*, la más musical de todas, inspirada en hermosos sueños, en los más puros ideales, la que *canta* la vida. Se llama *lírica* porque con esta palabra se recuerda la lira de los primeros poetas, que no escribían sus versos, sino que los cantaban en la plaza pública.
 
 - - -
 
-\*El tesoro de la juventud o Enciclopedia de conocimientos. Tomo I, p 116. Sección “El Libro de la Poesía”. - W.M. JACKSON, Inc., Editores.
+*Extraído de «El tesoro de la juventud o Enciclopedia de conocimientos», tomo I, p. 116, sección «El libro de la poesía». W. M. Jackson, Inc., editores.*

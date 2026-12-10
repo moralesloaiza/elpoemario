@@ -1,9 +1,9 @@
 ---
 titulo: Yo soy aquel que ayer no más decía
-resumen: "«Yo soy aquel», de Rubén Darío (Cantos de vida y esperanza, 1905): el
+resumen: "«Yo soy aquel», de Rubén Darío («Cantos de vida y esperanza», 1905): el
   poeta hace balance de su propio modernismo y no lo abjura."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-21
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-yo-soy-aquel-que-ayer-no-mas-decia.png
 borrador: false
 tipo: serventesio

@@ -1,8 +1,8 @@
 ---
-titulo: Gratia Plena
-resumen: "«Gratia Plena», de Amado Nervo: el retrato de la esposa amada, grabado en el estribillo «Era llena de gracia como el Ave María»."
+titulo: Gratia plena
+resumen: "«Gratia plena», de Amado Nervo: el retrato de la esposa amada, grabado en el estribillo «Era llena de gracia como el Ave María»."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-gratia-plena.png
 borrador: false
 tipo: quinteto

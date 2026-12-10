@@ -1,9 +1,9 @@
 ---
 titulo: Detente, sombra de mi bien esquivo
-resumen: "«Detente, sombra de mi bien esquivo», de Sor Juana Inés de la Cruz:
+resumen: "«Detente, sombra de mi bien esquivo», de sor Juana Inés de la Cruz:
   soneto en que se abraza la imagen del amado ausente sabiéndola ilusión."
 fecha: 2026-08-16
-fecha_actualizada: 2026-08-16
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-detente-sombra-de-mi-bien-esquivo.png
 borrador: false
 tipo: soneto

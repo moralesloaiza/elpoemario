@@ -1,9 +1,9 @@
 ---
 titulo: Vivo sin vivir en mí
-resumen: "«Vivo sin vivir en mí», de Santa Teresa de Jesús: glosa del deseo de
+resumen: "«Vivo sin vivir en mí», de santa Teresa de Jesús: glosa del deseo de
   morir para acabar de vivir enteramente en Dios."
 fecha: 2026-08-16
-fecha_actualizada: 2026-08-16
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-vivo-sin-vivir-en-mi.png
 borrador: false
 tipo: glosa

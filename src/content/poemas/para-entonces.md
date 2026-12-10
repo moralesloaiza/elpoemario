@@ -3,7 +3,7 @@ titulo: Para entonces
 resumen: "«Para entonces», de Manuel Gutiérrez Nájera: pedir la muerte joven, en
   alta mar y de cara al cielo, antes de que el día decline."
 fecha: 2026-08-19
-fecha_actualizada: 2026-08-19
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-para-entonces.png
 borrador: false
 tipo: serventesio
@@ -24,7 +24,7 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: "Pidió morir joven y mirando el mar, y el destino cumplió la mitad
-  del encargo: murió a los treinta y cinco, en tierra adentro. El poema se lee
+  del encargo: murió a los treinta y cinco, tierra adentro. El poema se lee
   distinto sabiéndolo."
 ---
 Quiero morir cuando decline el día,

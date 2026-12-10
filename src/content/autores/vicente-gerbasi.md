@@ -6,7 +6,7 @@ nacionalidad: Venezuela
 nacimiento: 1913
 muerte: 1992
 siglo: 20
-lugar_nacimiento: Canoabo, Venezuela
+lugar_nacimiento: Canoabo, Carabobo, Venezuela
 lugar_muerte: Caracas, Venezuela
 imagen: ../../assets/uploads/autor-vicente-gerbasi.png
 ---

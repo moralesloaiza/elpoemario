@@ -1,8 +1,8 @@
 ---
-titulo: Una noche de verano en el Golfo de Nápoles
+titulo: Una noche de verano en el golfo de Nápoles
 resumen: "El poeta pide al barquero que se aleje de la ciudad; el estribillo «Boga, boga, barquerol» mide una noche de contemplación en el golfo."
 fecha: 2012-05-20
-fecha_actualizada: 2026-07-16
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-una-noche-de-verano-en-el-golfo-de-napoles.png
 borrador: false
 tipo: romance
@@ -25,8 +25,8 @@ nota_curador: "*«Mar adentro, en una barquichuela suavemente mecida por la bris
   Rivas](https://elpoemario.com/autores/duque-de-rivas/), autor de esta preciosa
   canción, nos describe el bellísimo paisaje que ofrece Nápoles, tendido entre
   el pintoresco Posilipo y el temeroso Vesubio, al contemplarlo a la luz de la
-  luna, en una serena noche de verano».*—El Tesoro de la Juventud o Enciclopedia
-  de Conocimientos. El Libro de la Poesía. Tomo III. pp 854-856."
+  luna, en una serena noche de verano».* —*El tesoro de la juventud o Enciclopedia
+  de conocimientos*, sección «El libro de la poesía», tomo III, pp. 854-856."
 ---
    Pues no te fatiga el sol,
    Boga, boga, barquerol.

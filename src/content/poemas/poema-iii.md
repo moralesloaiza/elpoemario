@@ -2,7 +2,7 @@
 titulo: Poema III
 resumen: "Romance del amor adolescente: la parada del autobús, la despedida de cada tarde y la gratitud a la muchacha que enseñó a querer."
 fecha: 2014-10-27
-fecha_actualizada: 2026-07-12
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-poema-iii.png
 borrador: false
 tipo: romance
@@ -29,7 +29,7 @@ nota_curador: >-
   > *Ahora entiendes que para mí estás en todos los autobuses que ruedan por el mundo… Y siento que vienes a verme en cada uno de ellos.*
 
 
-  Tras haber compartido la historia con el gran *Danny Ruggiero —*uno de esos bardos que solo tienen por lenguaje el amor a la vida y que rara vez se conocen—, por esas mismas fechas él escribiría un Haiku en inglés que parece haberse perdido entre las redes sociales y que llevaba por motivo el **autobús número 2**.
+  Tras haber compartido la historia con el gran *Danny Ruggiero* —uno de esos bardos que solo tienen por lenguaje el amor a la vida y que rara vez se conocen—, por esas mismas fechas él escribiría un haiku en inglés que parece haberse perdido entre las redes sociales y que llevaba por motivo el **autobús número 2**.
 ---
 Cuando tú empezaste a amarme,
 cuando yo empecé a quererte,

@@ -2,7 +2,7 @@
 titulo: Amor de madre (III)
 resumen: "Versión de Joaquín Dicenta de la balada del corazón materno: la mujer lo exige como prueba de amor y, ya en el suelo, el corazón pregunta por el hijo."
 fecha: 2011-10-30
-fecha_actualizada: 2026-06-06
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-amor-de-madre-3.png
 borrador: false
 tipo: silva
@@ -22,7 +22,7 @@ es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: >-
   Versión de Joaquín Dicenta (h. 1904) sobre la misma leyenda; la más extensa y
-  narrativa de las tres ramas.
+  narrativa de las cuatro versiones.
 
 
   Dicenta toma la leyenda y la despliega despacio, como quien no quiere perder ningún paso del horror. Es la versión que más se demora; también la que más se atreve a mirar de frente.

@@ -3,9 +3,9 @@ titulo: Poema I
 resumen: Un primer poema del autor dedicado al amor en la distancia, sostenido
   en la primera edad de la comunicación digital, con la lejanía nutrida por la
   miseria y comodidad del autor, la afanosa modestia de su amante y la naciente
-  crisis de un país divido.
+  crisis de un país dividido.
 fecha: 2009-01-22
-fecha_actualizada: 2026-07-04
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-poema-i.png
 borrador: false
 tipo: cuarteto
@@ -36,10 +36,10 @@ nota_curador: >-
   Y así, recibí por toda respuesta:
 
 
-  > « Está muy lindo. Gracias ».
+  > «Está muy lindo. Gracias».
 
 
-  Era evidente que no podía esperar más de ella. Entre sus limitaciones estaba el no mostrarse nunca demasiado sublime. Yo lo entendía y, aún así, la amaba. Me contentaba con mostrar mi cariño sin demasiados reconocimientos ni retribuciones.
+  Era evidente que no podía esperar más de ella. Entre sus limitaciones estaba el no mostrarse nunca demasiado sublime. Yo lo entendía y, aun así, la amaba. Me contentaba con mostrar mi cariño sin demasiados reconocimientos ni retribuciones.
 
 
   Nunca llegaríamos a vernos.

@@ -4,7 +4,7 @@ resumen: «Canción de otoño en primavera» es un poema de Rubén Darío, de «
   de vida y esperanza» (1905), sobre el paso de la juventud y los amores
   perdidos, con el estribillo «Juventud, divino tesoro».
 fecha: 2026-07-19
-fecha_actualizada: 2026-07-19
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-cancion-de-otono-en-primavera.png
 borrador: false
 tipo: cuarteta
@@ -24,7 +24,7 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: Poema VI de «Cantos de vida y esperanza» (1905), con la
-  dedicatoria «A Martínez Sierra». Estribillo de variantes.
+  dedicatoria «A Martínez Sierra». El estribillo vuelve con variantes a lo largo del poema.
 ---
 Juventud, divino tesoro,
 ya te vas para no volver!

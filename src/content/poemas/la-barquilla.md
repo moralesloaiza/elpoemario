@@ -2,10 +2,11 @@
 titulo: "La barquilla"
 resumen: "«Pobre barquilla mía», de Lope de Vega: la barca rota que se engolfa en alta mar, advertida de que presumir de nave ocasiona fortunas."
 fecha: 2011-11-15
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-la-barquilla.png
 borrador: false
 tipo: romance
-movimiento: renacimiento
+movimiento: barroco
 temas:
   - mar
   - poesia-misma

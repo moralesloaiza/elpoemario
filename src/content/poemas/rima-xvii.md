@@ -1,7 +1,8 @@
 ---
 titulo: Rima XVII
-resumen: "«Hoy la tierra y los cielos me sonríen», Rima XVII de Bécquer (Rimas, 1871): una sola mirada de la amada basta para que el poeta crea en Dios."
+resumen: "«Hoy la tierra y los cielos me sonríen», Rima XVII de Bécquer («Rimas», 1871): una sola mirada de la amada basta para que el poeta crea en Dios."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-rima-xvii.png
 borrador: false
 tipo: cuarteta

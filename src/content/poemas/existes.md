@@ -2,7 +2,7 @@
 titulo: Existes
 resumen: "Seis estrofas que enumeran lo que existe —miradas, labios, manos, oídos, cuerpos— para desembocar en un tú cuyo sí vence al no del que habla."
 fecha: 2025-03-05
-fecha_actualizada: 2026-07-05
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-existes.png
 borrador: false
 tipo: cuarteto
@@ -25,7 +25,7 @@ nombre_real: Alejandro Morales Loaiza
 nota_curador: Este poema se erige como la contrapartida dialéctica de mis
   composiciones previas sobre el amor imposible o lejano. Si aquellos versos
   idealizaban la distancia, estos cantan a un amor presente, tangible y a ratos
-  irresistible, del que el yo lírico siente la paradojal necesidad de escapar
+  irresistible, del que el yo lírico siente la paradojal necesidad de escapar.
 ---
 Existen miradas que en el alma se nos posan,
 que imploran como plegaria el amor sincero;

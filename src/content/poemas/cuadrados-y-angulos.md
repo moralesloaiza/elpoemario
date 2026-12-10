@@ -1,9 +1,9 @@
 ---
 titulo: Cuadrados y ángulos
-resumen: "«Cuadrados y ángulos», de Alfonsina Storni (El dulce daño, 1918): las
+resumen: "«Cuadrados y ángulos», de Alfonsina Storni («El dulce daño», 1918): las
   casas en fila, las almas en fila y una lágrima cuadrada."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-cuadrados-y-angulos.png
 borrador: false
 tipo: verso-libre

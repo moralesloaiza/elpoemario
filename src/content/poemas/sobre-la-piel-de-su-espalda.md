@@ -2,7 +2,7 @@
 titulo: Sobre la piel de su espalda
 resumen: "El día después del beso: los dedos reclaman la memoria de los caminos que trazaron sobre la espalda de la mujer recordada."
 fecha: 2014-04-05
-fecha_actualizada: 2026-07-14
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-sobre-la-piel-de-su-espalda.png
 borrador: false
 tipo: quintilla
@@ -19,8 +19,8 @@ curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: "**«Muchos caminos le hacían / sobre la piel de su
-  espalda».** *Originalmente escrito en 2014, este poema fue publicado en  2017
-  en el ejemplar n.°19 (pág. 24) de la revista Fatum, de la Universidad autónoma
+  espalda».** *Originalmente escrito en 2014, este poema fue publicado en 2017
+  en el ejemplar n.º 19 (pág. 24) de la revista Fatum, de la Universidad Autónoma
   de Baja California Sur (UABCS), México.*"
 ---
 Heme aquí y en ella pienso,

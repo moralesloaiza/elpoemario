@@ -1,9 +1,8 @@
 ---
 titulo: De mis pupilas a las tuyas
-resumen: Un poema a verso libre que empezó como prosa poética y fue publicado
-  como unas líneas breves a la mujer ajena.
+resumen: "Si la tuviera a la distancia de una mirada, no la dejaría terminar la primera frase: le callaría la boca con un beso."
 fecha: 2012-03-01
-fecha_actualizada: 2026-07-06
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-lineas-breves-a-la-mujer-ajena.png
 borrador: false
 tipo: verso-libre

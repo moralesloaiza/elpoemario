@@ -1,8 +1,8 @@
 ---
 titulo: Hombres necios
-resumen: "«Hombres necios» es la sátira en redondillas de Sor Juana Inés de la Cruz que acusa a los hombres de reprochar a la mujer aquello mismo que ellos provocan."
+resumen: "«Hombres necios» es la sátira en redondillas de sor Juana Inés de la Cruz que acusa a los hombres de reprochar a la mujer aquello mismo que ellos provocan."
 fecha: 2012-05-05
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-hombres-necios.png
 borrador: false
 tipo: redondilla

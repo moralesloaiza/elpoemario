@@ -1,9 +1,9 @@
 ---
 titulo: Yo voy soñando caminos
-resumen: "«Yo voy soñando caminos», de Antonio Machado (Soledades, 1907): la
+resumen: "«Yo voy soñando caminos», de Antonio Machado («Soledades», 1907): la
   copla de la espina arrancada, y el arrepentimiento de haberla arrancado."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-20
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-yo-voy-sonando-caminos.png
 borrador: false
 tipo: cuarteta

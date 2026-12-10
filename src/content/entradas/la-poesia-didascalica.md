@@ -1,7 +1,7 @@
 ---
 titulo: La poesía didascálica
 fecha: 2011-10-28
-fecha_actualizada: 2026-07-24
+fecha_actualizada: 2026-12-10
 resumen: Los versos que enseñan son anteriores a la prosa y, lejos de ser
   áridos, ofrecen un deleite sereno cuando quien los escribe tiene alma de
   poeta. De Hesíodo y Virgilio a Martínez de la Rosa, esta nota ofrece un breve
@@ -9,7 +9,7 @@ resumen: Los versos que enseñan son anteriores a la prosa y, lejos de ser
 ilustracion: ../../assets/uploads/entrada-la-poesia-didascalica.png
 borrador: false
 curador: El tesoro de la juventud
-es_seudonimo: true
+es_seudonimo: false
 tipo: bitacora
 ---
 ## El libro de la poesía
@@ -32,7 +32,7 @@ En nuestra lengua tenemos también varios poemas didácticos, entre los que mere
 
 - - -
 
-*Extraído de EL TESORO DE LA JUVENTUD o ENCICLOPEDIA DE CONOCIMIENTOS, Tomo XVIII, p 6329. Sección “El Libro de la Poesía”. - W.M. JACKSON, Inc., Editores.*\
+*Extraído de «El tesoro de la juventud o Enciclopedia de conocimientos», tomo XVIII, p. 6329, sección «El libro de la poesía». W. M. Jackson, Inc., editores.*\
 \
 **Los poetas de lengua castellana citados en este capítulo**
 

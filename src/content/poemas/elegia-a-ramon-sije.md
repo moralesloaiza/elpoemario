@@ -1,10 +1,10 @@
 ---
 titulo: Elegía a Ramón Sijé
-resumen: Elegía escrita por Miguel Hernández en 1935 a la muerte de su amigo
+resumen: Elegía escrita por Miguel Hernández en 1936 a la muerte de su amigo
   Ramón Sijé. En tercetos encadenados endecasílabos, une el dolor de la pérdida
   con la rebeldía ante la muerte y el anhelo de recobrar al compañero.
 fecha: 2026-07-21
-fecha_actualizada: 2026-07-21
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-elegia-a-ramon-sije.png
 borrador: false
 tipo: elegia

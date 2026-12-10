@@ -3,7 +3,7 @@ nombre: Sor Juana Inés de la Cruz
 tipo: clasico
 descripcion: Poeta mexicana del siglo XVII.
 nacionalidad: México
-nacimiento: 1651
+nacimiento: 1648
 muerte: 1695
 siglo: 17
 lugar_nacimiento: San Miguel Nepantla, México

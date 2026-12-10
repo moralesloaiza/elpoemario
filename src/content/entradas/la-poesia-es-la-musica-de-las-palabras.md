@@ -1,9 +1,9 @@
 ---
 titulo: La poesía es la música de las palabras
 fecha: 2011-11-15
-fecha_actualizada: 2026-08-16
+fecha_actualizada: 2026-12-10
 resumen: "Por qué el sentimiento elevado exige un lenguaje distinto del
-  cotidiano: páginas de El Tesoro de la Juventud sobre poesía y prosa, con
+  cotidiano: páginas de «El tesoro de la juventud» sobre poesía y prosa, con
   Campoamor de testigo."
 ilustracion: ../../assets/uploads/entrada-la-poesia-es-la-musica-de-las-palabras.png
 borrador: false
@@ -29,8 +29,8 @@ En el hombre hay sentimientos vulgares y los hay nobles y dignos; y, por tanto, 
 
 Esos sentimientos elevados son los que hallaremos bellamente expresados en las mejores obras poéticas que se han escrito; y así, hemos de leerlas procurando que nuestro espíritu se asimile su regenerador contenido, porque ellas nos enseñarán a ser buenos y felices.
 
-En este libro se expondrán algunas nociones sobre el modo de escribir versos, y una selecta colección de hermosas poesía. Y, a poco que nos aficionemos a ellas, veremos que cada vez nos gustarán más, porque la belleza siempre enamora y cautiva.
+En este libro se expondrán algunas nociones sobre el modo de escribir versos, y una selecta colección de hermosas poesías. Y, a poco que nos aficionemos a ellas, veremos que cada vez nos gustarán más, porque la belleza siempre enamora y cautiva.
 
 - - -
 
-*Extraído de EL TESORO DE LA JUVENTUD o ENCICLOPEDIA DE  CONOCIMIENTOS, Tomo I, p 115. Sección “El Libro de la Poesía”. - W.M.  JACKSON, Inc., Editores.*
+*Extraído de «El tesoro de la juventud o Enciclopedia de conocimientos», tomo I, p. 115, sección «El libro de la poesía». W. M. Jackson, Inc., editores.*

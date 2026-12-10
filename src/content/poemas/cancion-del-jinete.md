@@ -1,9 +1,9 @@
 ---
 titulo: Canción del jinete
-resumen: "«Canción del jinete», de Federico García Lorca (Canciones, 1927): el
+resumen: "«Canción del jinete», de Federico García Lorca («Canciones», 1927): el
   jinete sabe los caminos y sabe también que no llegará nunca a Córdoba."
 fecha: 2026-08-20
-fecha_actualizada: 2026-08-21
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-cancion-del-jinete.png
 borrador: false
 tipo: polimetrico

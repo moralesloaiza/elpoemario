@@ -1,9 +1,9 @@
 ---
 titulo: Masa
-resumen: "«Masa», de César Vallejo (España, aparta de mí este cáliz, 1939): un
+resumen: "«Masa», de César Vallejo («España, aparta de mí este cáliz», 1939): un
   cadáver se incorpora y echa a andar cuando todos los hombres se lo piden."
 fecha: 2026-08-19
-fecha_actualizada: 2026-08-19
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-masa.png
 borrador: false
 tipo: verso-libre
