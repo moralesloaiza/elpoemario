@@ -20,7 +20,7 @@ autor: cesar-vallejo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "De «Los heraldos negros» (Lima, 1918), dedicado a Manuel González Prada. El dado gastado de tanto rodar sostiene todo el poema."
+nota_curador: "De «Los heraldos negros» (Lima, 1918). Se respetan las dos exclamaciones que Vallejo dejó sin signo de apertura en esa edición."
 ---
 (Para Manuel González Prada, esta emoción bravía y selecta, una de las que, con más entusiasmo, me ha aplaudido el gran maestro)
 
@@ -28,13 +28,13 @@ Dios mío, estoy llorando el ser que vivo;
 me pesa haber tomádote tu pan;
 pero este pobre barro pensativo
 no es costra fermentada en tu costado:
-¡tú no tienes Marías que se van!
+tú no tienes Marías que se van!
 
 Dios mío, si tú hubieras sido hombre,
 hoy supieras ser Dios;
 pero tú, que estuviste siempre bien,
 no sientes nada de tu creación.
-¡Y el hombre sí te sufre: el Dios es él!
+y el hombre sí te sufre: el Dios es él!
 
 Hoy que en mis ojos brujos hay candelas,
 como en un condenado,

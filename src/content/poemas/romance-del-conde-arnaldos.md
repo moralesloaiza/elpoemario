@@ -2,6 +2,7 @@
 titulo: Romance del conde Arnaldos
 resumen: "Romance anónimo: la mañana de San Juan, el conde Arnaldos ve llegar una galera cuyo marinero calma el mar con su canto, y le pide que se lo enseñe."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-10
 ilustracion: ../../assets/uploads/poema-romance-del-conde-arnaldos.png
 borrador: false
 tipo: romance
@@ -19,7 +20,7 @@ autor: anonimo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Versión del «Cancionero de romances» (Amberes, c. 1548), que corta en la respuesta del marinero. La tradición sefardí conserva un desenlace más largo; el silencio de esta versión breve es lo que la hizo célebre."
+nota_curador: "Se transcribe la versión difundida en las antologías, que corta en la respuesta del marinero; el «Cancionero de romances» (Amberes, c. 1548) no trae los versos de las áncoras y las tablas. La tradición sefardí conserva un desenlace más largo."
 ---
 ¡Quién hubiera tal ventura
 sobre las aguas del mar

@@ -29,7 +29,7 @@ veíase el arpa.
 ¡Cuánta nota dormía en sus cuerdas,
 como el pájaro duerme en las ramas,
 esperando la mano de nieve
-que sabe arrancarlas!
+que sabe arrancarla!
 
 ¡Ay!, pensé; ¡cuántas veces el genio
 así duerme en el fondo del alma,
