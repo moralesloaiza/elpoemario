@@ -1,10 +1,12 @@
 ---
 titulo: Amor de madre (III)
-resumen: "Versión de Joaquín Dicenta de la balada del corazón materno: la mujer lo exige como prueba de amor y, ya en el suelo, el corazón pregunta por el hijo."
+autor: joaquin-dicenta
 fecha: 2011-10-30
 fecha_actualizada: 2026-12-10
-ilustracion: ../../assets/uploads/poema-amor-de-madre-3.png
 borrador: false
+resumen: "Versión de Joaquín Dicenta de la balada del corazón materno: la mujer
+  lo exige como prueba de amor y, ya en el suelo, el corazón pregunta por el
+  hijo."
 tipo: silva
 movimiento: realismo
 temas:
@@ -16,16 +18,16 @@ motivos:
   - beso
   - boca
   - corazon
-autor: joaquin-dicenta
-curador: Don Alejandro
-es_seudonimo: true
-nombre_real: Alejandro Morales Loaiza
+ilustracion: ../../assets/uploads/poema-amor-de-madre-3.png
 nota_curador: >-
   Versión de Joaquín Dicenta (h. 1904) sobre la misma leyenda; la más extensa y
-  narrativa de las cuatro versiones.
+  narrativa de las cuatro versiones en El Poemario.
 
 
   Dicenta toma la leyenda y la despliega despacio, como quien no quiere perder ningún paso del horror. Es la versión que más se demora; también la que más se atreve a mirar de frente.
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 ---
 Te adoro mi bien, decía
 lleno de insensato ardor
