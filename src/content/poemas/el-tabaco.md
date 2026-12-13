@@ -1,12 +1,11 @@
 ---
 titulo: El tabaco
+autor: anonimo
+fecha: 2025-02-17
+fecha_actualizada: 2026-12-13
+borrador: false
 resumen: "Poema festivo anónimo en pareados: Ursulina prohíbe a Paco fumar y
   descubre, tras la boda, que el tabaco era el secreto de su ardor."
-fecha: 2025-02-17
-fecha_actualizada: 2026-12-10
-ilustracion: ../../assets/uploads/poema-el-tabaco.png
-spotify_url: https://open.spotify.com/episode/3JE3KJD9f7kYfV2Z05SoaJ?si=Ghpx63iqTs2GK8xQoRUegw
-borrador: false
 tipo: pareado
 movimiento: popular-tradicional
 temas:
@@ -15,10 +14,9 @@ motivos:
   - beso
   - boca
   - mano
-autor: anonimo
-curador: Don Alejandro
-es_seudonimo: true
-nombre_real: Alejandro Morales Loaiza
+ilustracion: ../../assets/uploads/poema-el-tabaco.png
+foco: ""
+spotify_url: https://open.spotify.com/episode/3JE3KJD9f7kYfV2Z05SoaJ?si=Ghpx63iqTs2GK8xQoRUegw
 nota_curador: >-
   Este poema festivo circula desde antiguo como anónimo, sin autor que pueda
   reclamarlo, en versiones que varían de una boca a otra. Lo escuché por primera
@@ -29,6 +27,9 @@ nota_curador: >-
 
 
   El texto que aquí se ofrece fija una de esas versiones: se regularizaron los hemistiquios y las rimas que la transmisión oral había desgastado, y se respetó íntegro el léxico recibido, con su mezcla de hablas.
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 ---
 Les voy a referir un caso curioso,
 que a muchos de ustedes será provechoso:
