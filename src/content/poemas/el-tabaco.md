@@ -14,7 +14,7 @@ motivos:
   - beso
   - boca
   - mano
-ilustracion: ../../assets/uploads/parella-art-deco-amb-cigar-i-fum.png
+ilustracion: ../../assets/uploads/poema-el-tabaco.png
 foco: ""
 spotify_url: https://open.spotify.com/episode/3JE3KJD9f7kYfV2Z05SoaJ?si=Ghpx63iqTs2GK8xQoRUegw
 nota_curador: >-
