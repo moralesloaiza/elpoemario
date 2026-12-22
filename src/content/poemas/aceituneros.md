@@ -2,9 +2,10 @@
 titulo: Aceituneros
 resumen: "Poema de Miguel Hernández que pregunta a los jornaleros de Jaén quién levantó los olivos, y responde que su trabajo y su sudor, no el dinero del terrateniente."
 fecha: 2026-12-09
+fecha_actualizada: 2026-12-22
 ilustracion: ../../assets/uploads/poema-aceituneros.png
 borrador: false
-tipo: redondilla
+tipo: cuarteta
 movimiento: generacion-27
 temas:
   - trabajo
