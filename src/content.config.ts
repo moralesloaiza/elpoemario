@@ -87,6 +87,8 @@ const poemas = defineCollection({
   schema: ({ image }) =>
     z.object({
       titulo: z.string(),
+      // <title> propio para buscadores; sin él, el patrón de utils/seo.ts.
+      titulo_seo: optionalString(),
       resumen: optionalString(),
       fecha: z.coerce.date(),
       fecha_actualizada: optionalDate(),
@@ -249,6 +251,11 @@ const formas = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/formas' }),
   schema: z.object({
     descripcion: z.string(),
+    // <title> y meta description propios de /tipos/<slug>/ (opcionales).
+    titulo_seo: optionalString(),
+    descripcion_seo: optionalString(),
+    // Markdown largo (## apartados) bajo el ejemplo: esquema, origen, ejemplos.
+    ampliacion: optionalString(),
     ejemplo_autor: z.string(),
     ejemplo_obra: optionalString(),
     // Optional structured metrics. Decap sends "" / null when the object or

@@ -13,7 +13,7 @@ const TITULO_MAX = 60;
 // Id de la ficha de autor que agrupa la poesía de autoría desconocida.
 const ID_ANONIMO = 'anonimo';
 
-function conMarca(base: string): string {
+export function conMarca(base: string): string {
   const completo = `${base} · ${MARCA}`;
   return completo.length > TITULO_MAX ? base : completo;
 }

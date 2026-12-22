@@ -1,6 +1,6 @@
 ---
 forma: cuarteta
-descripcion: La *cuarteta* es la estrofa de cuatro octosílabos con rima consonante cruzada (abab). Su andadura popular y sentenciosa la hizo molde natural de la copla y del epigrama.
+descripcion: La *cuarteta* es la estrofa de cuatro octosílabos con rima consonante cruzada (abab), a diferencia de la [redondilla](/tipos/redondilla/), que la abraza (abba). Su andadura popular y sentenciosa la hizo molde natural de la copla y del epigrama.
 ejemplo_autor: Ramón de Campoamor
 ejemplo_obra: Las dos linternas (fragmento)
 metrica:

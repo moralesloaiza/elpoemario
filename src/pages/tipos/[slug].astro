@@ -7,6 +7,7 @@ import BloqueDidacticoForma from '../../components/BloqueDidacticoForma.astro';
 import LlamadaTaller from '../../components/LlamadaTaller.astro';
 import { buildBreadcrumbJsonLd } from '../../utils/jsonld';
 import { getForma } from '../../utils/formas';
+import { conMarca } from '../../utils/seo';
 import { getPagina } from '../../utils/paginas';
 import { TIPOS_DISPLAY, type Tipo } from '../../utils/taxonomia';
 
@@ -60,8 +61,8 @@ const breadcrumbLd = buildBreadcrumbJsonLd(
 ---
 
 <Base
-  titulo={`Forma: ${display} · El Poemario`}
-  descripcion={`Poemas en ${displayLower} en El Poemario.`}
+  titulo={forma?.data.titulo_seo ? conMarca(forma.data.titulo_seo) : `Forma: ${display} · El Poemario`}
+  descripcion={forma?.data.descripcion_seo ?? `Poemas en ${displayLower} en El Poemario.`}
 >
   <JsonLd slot="head" data={breadcrumbLd} />
   <ListadoPoemasTaxonomia
