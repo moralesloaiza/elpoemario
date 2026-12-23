@@ -117,7 +117,7 @@ no venga a despertar una memoria,
 ni hay ola que en la arena humedecida
 no escriba con espuma alguna historia
 de los alegres tiempos de mi vida.
-Todo me habla de sueño y cantares,
+Todo me habla de sueños y cantares,
 de paz, de amor y de tranquilos bienes,
 y el aura fugitiva de los mares
 que viene, leda, a acariciar mis sienes,
@@ -187,7 +187,7 @@ dejan oír en la alameda umbría;
 los menudos insectos de las flores
 a los dorados pístilos se abrazan;
 besa el aura amorosa el manso Guaire,
-y con los rayos de luz se enlazan
+y con los rayos de la luz se enlazan
 los impalpables átomos del aire.
 ¡Apura, apura, postillón, agita
 el látigo inclemente!
@@ -198,13 +198,13 @@ de mí, que en mi soñar hube olvidado
 que ya no tengo hogar…! Para, cochero;
 tomemos cada cual nuestro destino;
 tú, al lecho lisonjero
-donde te aguarda la madre, el ser divino
+do te aguarda la madre, el ser divino
 que es de la vida centro de alegría,
 y yo…, yo al cementerio
 donde tengo la mía.
 ¡Oh, insoluble misterio
 que trueca el gozo en lágrimas ardientes!
-¿En dónde está, Señor, ésa tu santa
+¿En dónde está, Señor, esa tu santa
 infinita bondad, que así consientes
 junto a tanto placer, tristeza tanta?
 Ya no hay fiesta en los aires; ya no alegra
@@ -271,7 +271,7 @@ morir de sentimiento.
 Yo fuerte me juzgaba,
 mas, cuando fuera me encontré y aislado,
 el vértigo sentí del pajarillo
-que en jaula criado,
+que en la jaula criado,
 se ve de pronto en la extensión perdido
 de las etéreas salas,
 sin saber dónde encontrará otro nido
@@ -284,7 +284,7 @@ Después, la nave me llevó a los mares,
 y llegamos al fin, un triste día
 a una tierra muy lejos de la mía,
 donde en vez de perfumes y cantares,
-en vez de cielo y verdes palmas,
+en vez de cielo azul y verdes palmas,
 hallé nieblas y ábregos, y un frío
 que helaba los espacios y las almas.
 Mucho, madre, sufrí con pecho fuerte,
@@ -334,7 +334,7 @@ cual la reclina, por la muerte herido,
 tras el combate rudo,
 risueño, el gladiador sobre su escudo!
 Esa, madre, es tu gloria
-y alta recompensa de tu historia,
+y la alta recompensa de tu historia,
 que el premio sólo del deber sagrado
 que impone el cristianismo
 está en el hecho mismo
@@ -351,9 +351,9 @@ su brillo siempre nuevo
 derrama el sol por el cerúleo espacio…
 Ya lejos de los túmulos me encuentro,
 ya me retiro, solitario y triste;
-mas, ¡ay! ¿a dónde voy? ¡si no existe
+mas, ¡ay! ¿a dónde voy? ¡si ya no existe
 de hogar y madre el venturoso centro!...
 ¿A dónde? ¡A la corriente de la vida,
 a luchar con las ondas brazo a brazo
 hasta caer en su mortal regazo
-con el alma en paz y con la frente erguida!
+con alma en paz y con la frente erguida!

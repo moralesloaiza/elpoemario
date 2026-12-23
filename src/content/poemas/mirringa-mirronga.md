@@ -38,7 +38,7 @@ que no estén rajadas, ni rotas ni viejas.
 »Venid mis michitos Mirrón y Mirrín,
 traed la canasta y el dindirindín,
 ¡y zape, al mercado! que faltan lechugas
-y nabos y coles y arroz y tortugas.
+y nabos y coles y arroz y tortuga.
 
 »Decid a mi amita que tengo visita,
 que no venga a verme, no sea que enferme,
