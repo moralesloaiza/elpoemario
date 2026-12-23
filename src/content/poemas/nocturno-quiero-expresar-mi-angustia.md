@@ -2,6 +2,7 @@
 titulo: Nocturno
 resumen: "«Nocturno», de Rubén Darío («Cantos de vida y esperanza», 1905): el poeta repasa su juventud perdida, sus viajes y su bohemia, y confiesa el horror de saberse pasajero."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-nocturno-quiero-expresar-mi-angustia.png
 borrador: false
 tipo: serventesio
 movimiento: modernismo

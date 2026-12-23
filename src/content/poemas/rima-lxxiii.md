@@ -2,6 +2,7 @@
 titulo: Rima LXXIII
 resumen: "«Rima LXXIII», de Gustavo Adolfo Bécquer («Rimas», 1871): del lecho a la capilla y de la capilla al nicho, el poeta sigue el entierro de una joven y piensa en la soledad de los muertos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-rima-lxxiii.png
 borrador: false
 tipo: romancillo
 movimiento: romanticismo

@@ -2,6 +2,7 @@
 titulo: Melancolía
 resumen: "«Melancolía», de Rubén Darío («Cantos de vida y esperanza», 1905): ciego de ensueño y loco de armonía, el poeta le pide luz a un amigo y nombra su mal, la poesía."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-melancolia.png
 borrador: false
 tipo: soneto
 movimiento: modernismo
