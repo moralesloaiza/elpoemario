@@ -2,6 +2,7 @@
 titulo: Mi prima Águeda
 resumen: "«Mi prima Águeda», de Ramón López Velarde («La sangre devota», 1916): un muchacho de provincia contempla a su prima enlutada, de ojos verdes y mejillas encendidas, que pasa el día en la casa."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-mi-prima-agueda.png
 borrador: false
 tipo: silva
 movimiento: posmodernismo

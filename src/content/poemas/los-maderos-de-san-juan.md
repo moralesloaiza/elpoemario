@@ -2,6 +2,7 @@
 titulo: Los maderos de San Juan
 resumen: "«Los maderos de San Juan», de José Asunción Silva («El libro de versos»): una abuela mece al nieto en las rodillas con una rima infantil mientras teme por lo que le guarda el futuro."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-los-maderos-de-san-juan.png
 borrador: false
 tipo: polimetrico
 movimiento: modernismo

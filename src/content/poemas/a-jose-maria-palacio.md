@@ -2,6 +2,7 @@
 titulo: A José María Palacio
 resumen: "«A José María Palacio», de Antonio Machado («Campos de Castilla»): desde Baeza, el poeta pregunta a un amigo de Soria por la primavera y le pide que lleve flores al Espino, el cementerio donde está enterrada Leonor."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-a-jose-maria-palacio.png
 borrador: false
 tipo: silva
 movimiento: generacion-98

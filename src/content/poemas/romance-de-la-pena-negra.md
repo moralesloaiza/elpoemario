@@ -2,6 +2,7 @@
 titulo: Romance de la pena negra
 resumen: "«Romance de la pena negra», de Federico García Lorca («Romancero gitano», 1928): Soledad Montoya baja del monte antes del alba y responde a quien le pregunta por su pena."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-romance-de-la-pena-negra.png
 borrador: false
 tipo: romance
 movimiento: generacion-27
