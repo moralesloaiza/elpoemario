@@ -244,6 +244,21 @@
       "slug": "rayo",
       "nombre": "El rayo",
       "definicion": "El rayo o el relámpago como figura del poema."
+    },
+    {
+      "slug": "cuerpo",
+      "nombre": "El cuerpo",
+      "definicion": "El cuerpo humano como figura del poema."
+    },
+    {
+      "slug": "casa",
+      "nombre": "La casa",
+      "definicion": "La casa o el hogar como lugar del poema."
+    },
+    {
+      "slug": "lluvia",
+      "nombre": "La lluvia",
+      "definicion": "La lluvia como figura o ambiente del poema."
     }
   ]
 }
