@@ -3,7 +3,7 @@ titulo: Yo soy un hombre sincero
 resumen: "«Yo soy un hombre sincero», primer poema de los «Versos sencillos» de
   José Martí (1891): un hombre se retrata entero antes de morir."
 fecha: 2026-08-18
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-yo-soy-un-hombre-sincero-1.png
 borrador: false
 tipo: cuarteta
@@ -25,6 +25,7 @@ autor: jose-marti
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Varias de estas estrofas se cantan en todo el mundo con la música de la «Guantanamera». Martí las había publicado en Nueva York en 1891, cuatro años antes de morir en Dos Ríos."
 ---
 Yo soy un hombre sincero
 De donde crece la palma,

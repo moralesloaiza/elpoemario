@@ -4,6 +4,7 @@ resumen: "«Delectación morosa», de Leopoldo Lugones (Los crepúsculos del
   jardín, 1905): la tarde que enciende un deseo inmóvil, resuelto en un río
   que corre sin rumor hacia la muerte."
 fecha: 2026-09-04
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-delectacion-morosa.png
 borrador: false
 tipo: soneto
@@ -20,6 +21,7 @@ autor: leopoldo-lugones
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "El título viene de la teología moral, que llama así al complacerse en un pensamiento prohibido sin llegar a cumplirlo. El soneto se detiene justamente ahí."
 ---
 
 La tarde, con ligera pincelada

@@ -2,7 +2,7 @@
 titulo: Niágara
 resumen: "«Niágara», de José María Heredia (1824): ante la catarata, el desterrado recobra la inspiración perdida y echa de menos las palmas de su tierra."
 fecha: 2026-07-07
-fecha_actualizada: 2026-07-13
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-niagara.png
 borrador: false
 tipo: silva
@@ -24,6 +24,7 @@ autor: jose-maria-heredia
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Heredia tenía veinte años y vivía desterrado en Estados Unidos cuando visitó las cataratas. Décadas más tarde, Juan Antonio Pérez Bonalde les dedicaría también su «Poema del Niágara»."
 ---
 
 Templad mi lira, dádmela, que siento

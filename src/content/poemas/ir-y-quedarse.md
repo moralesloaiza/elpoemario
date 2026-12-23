@@ -2,6 +2,7 @@
 titulo: Ir y quedarse
 resumen: "Una cadena de contradicciones (partir sin alma, arder y consumirse, llamar eterno a lo pasajero) define lo que el mundo llama ausencia."
 fecha: 2026-12-10
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-ir-y-quedarse.png
 borrador: false
 tipo: soneto
@@ -17,6 +18,7 @@ autor: lope-de-vega
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Lope define la ausencia por acumulación de contrarios, como definió el amor en [«Desmayarse, atreverse, estar furioso»](https://elpoemario.com/poemas/desmayarse-atreverse-estar-furioso/). En ambos sonetos la respuesta se guarda para el último verso."
 ---
 
 Ir y quedarse, y con quedar partirse,

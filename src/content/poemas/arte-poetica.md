@@ -3,7 +3,7 @@ titulo: Arte poética
 resumen: "«Arte poética», de Vicente Huidobro: el manifiesto creacionista en
   verso —el poeta como pequeño Dios que crea, no que canta lo ya existente."
 fecha: 2026-09-03
-fecha_actualizada: 2026-09-04
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-arte-poetica.png
 borrador: false
 tipo: verso-libre
@@ -17,6 +17,7 @@ autor: vicente-huidobro
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Publicado en *El espejo de agua*. Su mandato más citado, no cantar la rosa sino hacerla florecer en el poema, resume el creacionismo: el poeta no imita a la naturaleza, compite con ella."
 ---
 
 Que el verso sea como una llave
