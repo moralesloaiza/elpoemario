@@ -2,6 +2,7 @@
 titulo: "A una golondrina"
 resumen: "«A una golondrina», de Juan Clemente Zenea: desde su celda, el poeta habla con una golondrina y le confía la nostalgia de los suyos y el presentimiento de su muerte."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-a-una-golondrina.png
 borrador: false
 tipo: quintilla
 movimiento: romanticismo

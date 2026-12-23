@@ -2,6 +2,7 @@
 titulo: "Todo nos llega tarde"
 resumen: "«Todo nos llega tarde», de Julio Flórez: la esperanza, la bonanza, la justicia y la gloria llegan cuando ya no pueden disfrutarse."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-todo-nos-llega-tarde.png
 borrador: false
 tipo: soneto
 movimiento: modernismo

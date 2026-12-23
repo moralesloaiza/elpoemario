@@ -2,6 +2,7 @@
 titulo: "A Gloria"
 resumen: "«A Gloria», de Salvador Díaz Mirón: el poeta responde a los temores de una mujer con una defensa altiva de su orgullo, su vocación y su lucha."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-a-gloria.png
 borrador: false
 tipo: serventesio
 movimiento: modernismo

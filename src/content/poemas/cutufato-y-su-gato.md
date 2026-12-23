@@ -2,6 +2,8 @@
 titulo: "Cutufato y su gato"
 resumen: "Poema infantil de Rafael Pombo: Cutufato arroja a un gato al río y, esa noche, un gato enorme viene en sueños a pagarle con la misma moneda."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-cutufato-y-su-gato.png
+foco: 35
 borrador: false
 tipo: sextilla
 movimiento: romanticismo

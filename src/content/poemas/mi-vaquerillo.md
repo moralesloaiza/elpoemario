@@ -2,6 +2,8 @@
 titulo: "Mi vaquerillo"
 resumen: "«Mi vaquerillo», de José María Gabriel y Galán: el amo pasa una noche en el monte con el niño que cuida sus vacas y su conciencia le reprocha lo poco que le paga."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-mi-vaquerillo.png
+foco: 37
 borrador: false
 tipo: silva
 temas:

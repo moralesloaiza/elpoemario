@@ -2,6 +2,7 @@
 titulo: "Este era un rey"
 resumen: "«Este era un rey», de Juan de Dios Peza: un padre intenta contar un cuento a su hijo, que no lo deja pasar de la primera frase."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-este-era-un-rey.png
 borrador: false
 tipo: redondilla
 movimiento: realismo

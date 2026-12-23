@@ -2,6 +2,7 @@
 titulo: "Nostalgia"
 resumen: "«Nostalgia», de José Santos Chocano: tras diez años recorriendo el mundo, un viajero cansado envidia al árbol y sueña con volver junto a los suyos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-nostalgia.png
 borrador: false
 tipo: silva
 movimiento: modernismo

@@ -2,6 +2,7 @@
 titulo: "Mi padre"
 resumen: "«Mi padre», de Juan de Dios Peza: retrato de un padre anciano, pobre y honrado, y de los consejos que dejó como herencia a sus hijos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-mi-padre.png
 borrador: false
 tipo: serventesio
 movimiento: realismo

@@ -2,6 +2,7 @@
 titulo: "Pastorcita"
 resumen: "Poema infantil de Rafael Pombo: una pastora pierde sus ovejas, las recupera sin cola y se ingenia para devolvérselas."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-pastorcita.png
 borrador: false
 tipo: sexteto
 movimiento: romanticismo

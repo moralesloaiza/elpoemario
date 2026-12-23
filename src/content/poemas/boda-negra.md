@@ -2,6 +2,7 @@
 titulo: "Boda negra"
 resumen: "«Boda negra», de Carlos Borges: un amante roba del cementerio el esqueleto de su amada, lo adorna con cintas y flores y se acuesta a su lado para siempre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-boda-negra.png
 borrador: false
 tipo: serventesio
 movimiento: romanticismo

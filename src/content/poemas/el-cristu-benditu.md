@@ -2,6 +2,7 @@
 titulo: "El Cristu benditu"
 resumen: "«El Cristu benditu», de José María Gabriel y Galán: un campesino triste pide consuelo al Cristo de una ermita y lo encuentra en el nacimiento de su hijo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-cristu-benditu.png
 borrador: false
 tipo: silva
 temas:
