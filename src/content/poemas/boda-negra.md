@@ -18,7 +18,7 @@ autor: carlos-borges
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "También circula a nombre del colombiano Julio Flórez."
+nota_curador: "Durante años circuló a nombre del colombiano Julio Flórez, pero Borges lo reclamó como suyo. El cubano Alberto Villalón le puso música, y de ahí el bolero «Bodas negras»."
 ---
 Oye la historia que contóme un día
 el viejo enterrador de la comarca:
@@ -28,24 +28,24 @@ su dulce bien le arrebató la parca.
 Todas las noches iba al cementerio
 a visitar la tumba de la hermosa;
 la gente murmuraba con misterio:
-es un muerto escapado de la fosa.
+«Es un muerto escapado de la fosa».
 
-En una horrenda noche hizo pedazos
+En una noche horrenda hizo pedazos
 el mármol de la tumba abandonada,
-cavó la tierra… y se llevó en los brazos
-el rígido esqueleto de la amada.
+cavó la tierra… y se llevó en sus brazos
+el rígido esqueleto de su amada.
 
-Y allá en la oscura habitación sombría,
+Y allá en su triste habitación sombría,
 de un cirio fúnebre a la llama incierta,
-dejó a su lado la osamenta fría
+sentó a su lado la osamenta fría
 y celebró sus bodas con la muerta.
 
-Ató con cintas los desnudos huesos,
+La horrible boca la cubrió de besos,
 el yerto cráneo coronó de flores,
-la horrible boca le cubrió de besos
+ató con cintas sus desnudos huesos
 y le contó sonriendo sus amores.
 
-Llevó a la novia al tálamo mullido,
+Llevó la novia al tálamo mullido,
 se acostó junto a ella enamorado,
 y para siempre se quedó dormido
 al esqueleto rígido abrazado.

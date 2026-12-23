@@ -28,7 +28,7 @@ firmeza y luz como el cristal de roca.
 Semejante al nocturno peregrino,
 mi esperanza inmortal no mira el suelo;
 no viendo más que sombra en el camino,
-sólo contempla el esplendor del cielo.
+solo contempla el esplendor del cielo.
 
 Vanas son las imágenes que entraña
 tu espíritu infantil, santuario oscuro.
@@ -82,10 +82,10 @@ El mérito es el náufrago del alma:
 
 ¡Depón el ceño y que tu voz me arrulle!
 ¡Consuela el corazón del que te ama!
-¡Dios dijo al agua del torrente: bulle!;
-¡y al río de la margen: embalsama!
+Dios dijo al agua del torrente: «¡Bulle!»,
+y al lirio de la margen: «¡Embalsama!»
 
-Confórmate, mujer! Hemos venido
+¡Confórmate, mujer! Hemos venido
 a este valle de lágrimas que abate,
 tú, como la paloma, para el nido,
 y yo, como el león, para el combate.

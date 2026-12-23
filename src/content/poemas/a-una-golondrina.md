@@ -30,7 +30,7 @@ Has venido a esta región
 en pos de flores y espumas,
 y yo clamo en mi prisión
 por las nieves y las brumas
-del cielo del Septembrión.
+del cielo del Septentrión.
 
 ¡Bien quisiera contemplar
 lo que tú dejar quisiste;

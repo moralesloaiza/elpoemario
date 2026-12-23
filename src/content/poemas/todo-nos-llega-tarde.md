@@ -19,19 +19,19 @@ nombre_real: Alejandro Morales Loaiza
 nota_curador: "El primer verso y el último son el mismo, pero ya no dicen lo mismo: al principio parece una queja; al final, una conclusión."
 ---
 Todo nos llega tarde… ¡hasta la muerte!
-Nunca se satisface ni alcanza
+Nunca se satisface ni se alcanza
 la dulce posesión de una esperanza
 cuando el deseo acósanos más fuerte.
 
-Todo puede llegar: pero se advierte
+Todo puede llegar; pero se advierte
 que todo llega tarde: la bonanza,
-después de la tragedia: la alabanza
-cuando ya está la inspiración inerte.
+después de la tragedia; la alabanza,
+cuando está ya la aspiración inerte.
 
 La justicia nos muestra su balanza
 cuando sus siglos en la Historia vierte
 el Tiempo mudo que en el orbe avanza;
 
-Y la gloria, esa ninfa de la suerte,
-solo en las sepulturas danza.
+y la gloria, esa ninfa de la suerte,
+solo en las viejas sepulturas danza.
 Todo nos llega tarde… ¡hasta la muerte!

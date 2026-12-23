@@ -19,43 +19,43 @@ nombre_real: Alejandro Morales Loaiza
 nota_curador: "El castigo repite la travesura punto por punto, con los papeles cambiados. Pombo no añade moraleja."
 ---
 Quiso el niño Cutufato
-Divertirse con un gato;
-Le ató piedras al pescuezo,
-Y riéndose el impío
-Desde lo alto de un cerezo
-Lo echó al río.
+divertirse con un gato;
+le ató piedras al pescuezo,
+y riéndose el impío
+desde lo alto de un cerezo
+lo echó al río.
 
 Por la noche se acostó;
-Todo el mundo se durmió,
-Y entró a verlo un visitante
-El espectro de un amigo,
-Que le dijo: «¡Hola! Al instante
+todo el mundo se durmió,
+y entró a verlo un visitante,
+el espectro de un amigo,
+que le dijo: «¡Hola! Al instante
 ¡ven conmigo!»
 
 Perdió el habla; ni un saludo
 Cutufato hacerle pudo.
 Tiritando y sin resuello
-Se ocultó bajo la almohada;
-Mas salió, de una tirada
-Del cabello
+se ocultó bajo la almohada;
+mas salió, de una tirada
+del cabello.
 
 Resistido estaba el chico;
-Pero el otro callandico,
-Con la cola haciendo un nudo
-De una pierna lo amarró,
-Y, ¡qué horror! casi desnudo
-Lo arrastró.
+pero el otro callandico,
+con la cola haciendo un nudo
+de una pierna lo amarró,
+y, ¡qué horror! casi desnudo
+lo arrastró.
 
 Y voló con él al río,
 con un tiempo oscuro y frío,
-Y colgándolo a manera
-De un ramito de cereza
-Lo echó al agua horrenda y fiera
-De cabeza
+y colgándolo a manera
+de un ramito de cereza
+lo echó al agua horrenda y fiera
+de cabeza.
 
 ¡Oh! ¡qué grande se hizo el gato!
 ¡qué chiquito el Cutufato!
 ¡Y qué caro al bribonzuelo
 su barbarie le costó!
 Mas fue un sueño, y en el suelo
-Despertó.
+despertó.

@@ -65,7 +65,7 @@ con el pecho jechito una breva
 y la cara jaciendo pucheros
 lo mesmito que un niño de teta,
 juíme ampié del Cristu,
-me jinqué en la tierra.
+me jinqué en la tierra
 y jaciendo la crus, recé un Creo
 pa que Dios quisiera
 jacelme la vía
@@ -135,7 +135,7 @@ A vecis su madri
 en cuerinos del to me lo quea,
 se poni un pañali tendío en las sayas
 y allí me lo jecha
-¡Paecí un angelino
+¡Paeci un angelino
 de los de la inglesia!
 Yo quería que asín, en coretis,
 siempre lo tuviera:
@@ -181,19 +181,19 @@ pa que prontu se jaga tallúo
 y amarri los chotos a puro de juerza.
 ¡Miali qué prontino
 jizu ya la presa!
-Miali cómo traga; mia qué cachetinos
+Miali cómo traga; ¡miá qué cachetinos
 mientris mama en el pecho te pega!
-¡Mia que arrempujonis da con la carina
+¡Miá qué arrempujonis da con la carina
 pa que salga la lechi con priesa!
 ¡Asín jacin también los chotinos
 pa que baji el galro seguío y con juerza!
-Ya se va jartando ¡Mia cómo se ríe,
+Ya se va jartando. ¡Miá cómo se ríe,
 miale cómo enrea!
 Jasta el guarguerino
 la lechi le llega,
 porque va poniendo cara de jartura
 y el piquino del pecho ya eja.
-Quitalo en seguía pa que no se empachi
+Quítalo en seguía pa que no se empachi
 y trai que lo tenga…
 ¡Clavelino querío del güerto!,
 ven que yo te quiera,
@@ -216,7 +216,7 @@ si tu padri en la boca te besa…
 
 ## IV
 
-Mujer, ¡mia qué lindu
+Mujer, ¡miá qué lindu
 cuando ya está dormío se quea!
 ¿Tú no sabis por qué se sonríe?
 Es porque se sueña

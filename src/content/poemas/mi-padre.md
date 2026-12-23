@@ -38,7 +38,7 @@ y pasa, como Cristo el Tiberiades,
 de pie sobre las ondas encrespadas.
 
 Seca su llanto, calla sus dolores,
-y sólo en el deber sus ojos fijos,
+y solo en el deber sus ojos fijos,
 recoge espinas y derrama flores
 sobre la senda que trazó a sus hijos.
 
@@ -47,17 +47,17 @@ jamás en llanto sus mejillas moja:
 en el mundo la flor de la ventura
 al más ligero soplo se deshoja.
 
-»Haz el bien sin temer al sacrificio,
+»Haz el bien sin temer el sacrificio,
 el hombre ha de luchar sereno y fuerte,
 y halla quien odia la maldad y el vicio
 un tálamo de rosas en la muerte.
 
-«Si eres pobre confórmate y sé bueno;
-si eres rico protege al desgraciado,
+»Si eres pobre, confórmate y sé bueno;
+si eres rico, protege al desgraciado,
 y lo mismo en tu hogar que en el ajeno
-guarda tu honor para vivir honrado.»
+guarda tu honor para vivir honrado.
 
-«Ama la libertad, libre es el hombre
+»Ama la libertad, libre es el hombre
 y su juez más severo es la conciencia;
 tanto como tu honor guarda tu nombre,
 pues mi nombre y mi honor forman tu herencia».
@@ -85,4 +85,4 @@ la más sagrada inspiración del hombre.
 Quiera el cielo que el canto que me inspira
 siempre sus ojos con amor lo vean,
 y de todos los versos de mi lira
-éstos los dignos de su nombre sean.
+estos los dignos de su nombre sean.
