@@ -2,7 +2,7 @@
 titulo: Espergesia
 resumen: "«Espergesia», de César Vallejo (1918): el nacimiento como accidente cósmico, bajo el estribillo «Yo nací un día que Dios estuvo enfermo»."
 fecha: 2026-08-27
-fecha_actualizada: 2026-08-27
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-espergesia.png
 borrador: false
 tipo: verso-libre
@@ -18,6 +18,7 @@ autor: cesar-vallejo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Es el poema que cierra *Los heraldos negros*. El título es un término raro, que suele entenderse como voz jurídica: la sentencia que declara una pena."
 ---
 
 Yo nací un día

@@ -1,0 +1,15 @@
+---
+nombre: Medardo Ángel Silva
+tipo: clasico
+descripcion: Poeta modernista ecuatoriano, autor de «El alma en los labios».
+nacionalidad: Ecuador
+nacimiento: 1898
+muerte: 1919
+lugar_nacimiento: Guayaquil, Ecuador
+lugar_muerte: Guayaquil, Ecuador
+sameAs: 
+  - https://es.wikipedia.org/wiki/Medardo_Ángel_Silva
+---
+Nació en Guayaquil en 1898, en un hogar modesto, y se formó casi por su cuenta: fue maestro de escuela y escribió en la prensa de su ciudad. Es la voz más recordada del modernismo ecuatoriano y uno de los poetas de la llamada «generación decapitada», junto a Arturo Borja, Ernesto Noboa y Caamaño y Humberto Fierro, muertos todos antes de tiempo.
+
+En vida publicó un solo libro de poemas, *El árbol del bien y del mal* (1918), donde la música aprendida en Darío y en los simbolistas franceses sirve a una melancolía propia, atenta a la muerte y al paso de las horas. Murió en Guayaquil en junio de 1919, a los veintiún años. «El alma en los labios», convertido en pasillo, llevó su nombre mucho más allá de los lectores de poesía.

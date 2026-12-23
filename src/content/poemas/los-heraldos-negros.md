@@ -2,7 +2,7 @@
 titulo: Los heraldos negros
 resumen: "«Los heraldos negros», de César Vallejo (1918): los golpes de la vida como heraldos que manda la Muerte, y el «yo no sé» que abre y cierra el poema."
 fecha: 2026-07-18
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-los-heraldos-negros.png
 borrador: false
 tipo: polimetrico
@@ -15,6 +15,7 @@ autor: cesar-vallejo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Abre el libro al que da título. Vallejo no explica los golpes de la vida: los compara, duda y se rinde en un «¡Yo no sé!» que dice más que cualquier respuesta."
 ---
 Hay golpes en la vida, tan fuertes... Yo no sé!
 Golpes como del odio de Dios; como si ante ellos,

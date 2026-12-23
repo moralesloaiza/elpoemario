@@ -2,7 +2,7 @@
 titulo: "La barquilla"
 resumen: "«Pobre barquilla mía», de Lope de Vega: la barca rota que se engolfa en alta mar, advertida de que presumir de nave ocasiona fortunas."
 fecha: 2011-11-15
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-la-barquilla.png
 borrador: false
 tipo: romance
@@ -14,9 +14,10 @@ autor: lope-de-vega
 curador: "Don Alejandro"
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Lope la incluyó en *La Dorotea* (1632), obra de su vejez. Bajo la barca rota suele leerse su propia vida, y en la pérdida que lamenta, la muerte de Marta de Nevares."
 ---
 
-Pobre, barquilla mía
+Pobre barquilla mía
 Entre peñascos rota,
 Sin velas desvelada,
 Y entre las olas sola;

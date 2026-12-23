@@ -2,7 +2,7 @@
 titulo: Sonatina
 resumen: "«Sonatina» es un poema de Rubén Darío, de «Prosas profanas y otros poemas» (1896): la princesa triste que, presa en su jaula de oro, aguarda al caballero que la despierte."
 fecha: 2026-07-18
-fecha_actualizada: 2026-08-13
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-sonatina.png
 borrador: false
 tipo: sexteto
@@ -25,6 +25,7 @@ autor: ruben-dario
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "El título promete música, y el poema cumple: cada verso, de catorce sílabas, marca sus acentos con la regularidad de un compás. Darío hizo aquí del castellano un instrumento."
 ---
 La princesa está triste... ¿qué tendrá la princesa?
 Los suspiros se escapan de su boca de fresa,

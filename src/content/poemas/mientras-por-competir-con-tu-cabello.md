@@ -3,7 +3,7 @@ titulo: Mientras por competir con tu cabello
 resumen: "«Mientras por competir con tu cabello», de Luis de Góngora (1582): el
   elogio de la hermosura desemboca en tierra, humo, polvo, sombra, nada."
 fecha: 2026-08-16
-fecha_actualizada: 2026-08-16
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-mientras-por-competir-con-tu-cabello.png
 borrador: false
 tipo: soneto
@@ -23,6 +23,7 @@ autor: luis-de-gongora
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Góngora responde al [Soneto XXIII](https://elpoemario.com/poemas/soneto-xxiii/) de Garcilaso. Los dos invitan a gozar la juventud; pero donde Garcilaso anuncia la vejez, Góngora llega hasta la nada."
 ---
 Mientras por competir con tu cabello,
 oro bruñido, el sol relumbra en vano

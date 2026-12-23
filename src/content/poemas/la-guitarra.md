@@ -4,7 +4,7 @@ resumen: "«La guitarra», de Federico García Lorca («Poema del cante jondo»,
   el llanto imposible de callar de la guitarra, corazón malherido por cinco
   espadas."
 fecha: 2026-08-27
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-la-guitarra.png
 foco: 50
 borrador: false
@@ -23,6 +23,7 @@ autor: federico-garcia-lorca
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "Pertenece al «Poema de la siguiriya gitana», una de las secciones de *Poema del cante jondo*, escrito en 1921, poco antes del concurso de cante jondo que García Lorca y Manuel de Falla impulsaron en Granada."
 ---
 
 Empieza el llanto

@@ -3,7 +3,7 @@ titulo: Romance sonámbulo
 resumen: "«Romance sonámbulo», de Federico García Lorca («Romancero gitano»,
   1928): la gitana espera en la baranda mientras la muerte trabaja abajo."
 fecha: 2026-08-19
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-romance-sonambulo.png
 borrador: false
 tipo: romance
@@ -25,6 +25,7 @@ autor: federico-garcia-lorca
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
+nota_curador: "García Lorca decía que nadie, ni siquiera él, sabía qué ocurre en este romance. Conviene leerlo así: como un sueño que se cuenta sin explicarlo."
 ---
 *A Gloria Giner
 y
