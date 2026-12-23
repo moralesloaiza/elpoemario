@@ -16,7 +16,7 @@ autor: antonio-machado
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Machado lo escribió años antes de la Guerra Civil, y muchos lo leyeron después como una profecía. Joan Manuel Serrat lo llevó a la canción en 1969, en el disco que dedicó al poeta."
+nota_curador: "Las «dos Españas» de estos versos acabaron dando nombre a la división que llevó a la Guerra Civil. Joan Manuel Serrat hizo del poema una canción en 1969, en el disco que dedicó a Machado."
 ---
 
 Ya hay un español que quiere

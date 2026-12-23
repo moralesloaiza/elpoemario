@@ -22,7 +22,7 @@ autor: francisco-de-quevedo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "La «patria» puede ser España, pero también la casa y el cuerpo de quien mira. El soneto avanza de fuera hacia dentro, y en cada paso encuentra la misma ruina."
+nota_curador: "La «patria» puede leerse como España, pero también como la casa, y aun la persona, de quien mira. El soneto avanza de fuera hacia dentro, y en cada paso encuentra la misma ruina."
 ---
 Miré los muros de la Patria mía,
 si un tiempo fuertes, ya desmoronados,

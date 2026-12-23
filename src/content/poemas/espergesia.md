@@ -18,7 +18,7 @@ autor: cesar-vallejo
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Es el poema que cierra *Los heraldos negros*. El título es un término raro, que suele entenderse como voz jurídica: la sentencia que declara una pena."
+nota_curador: "Es el poema que cierra *Los heraldos negros*. El título es un término antiguo de la retórica: decir de nuevo una misma idea con más palabras, para darle expresión y adorno."
 ---
 
 Yo nací un día

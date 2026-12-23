@@ -19,7 +19,7 @@ autor: medardo-angel-silva
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Silva murió en Guayaquil en junio de 1919, recién cumplidos los veintiún años. Con música de Francisco Paredes Herrera, el poema se convirtió en uno de los pasillos más cantados del Ecuador."
+nota_curador: "Silva murió en Guayaquil en junio de 1919, recién cumplidos los veintiún años. Francisco Paredes Herrera puso música al poema, y Julio Jaramillo hizo famoso el pasillo."
 ---
 (A mi amada)
 

@@ -14,7 +14,7 @@ autor: lope-de-vega
 curador: "Don Alejandro"
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Lope la incluyó en *La Dorotea* (1632), obra de su vejez. Bajo la barca rota suele leerse su propia vida. Aquí se recoge el comienzo del romance."
+nota_curador: "Es una de las «barquillas» de *La Dorotea* (1632), que la crítica lee como elegías a Marta de Nevares. Aquí se recoge solo el comienzo del romance, antes de que asome el duelo."
 ---
 
 Pobre barquilla mía

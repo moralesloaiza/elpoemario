@@ -15,7 +15,7 @@ autor: jose-maria-gabriel-y-galan
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Escrito en el habla popular del norte de Extremadura, que aquí se conserva. El labrador entrega sus herramientas sin discutir: solo defiende lo que no tiene precio."
+nota_curador: "Pertenece a *Extremeñas* y está escrito en el habla popular de Extremadura, que aquí se conserva. El labrador entrega sus herramientas sin discutir: solo defiende lo que no tiene precio."
 ---
 Señol jues, pasi usté más alanti
 y que entrin tos esos,
