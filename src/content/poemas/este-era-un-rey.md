@@ -77,9 +77,9 @@ y pienso al ver sus cariños:
 los cuentos para los niños,
 no requieren argumento.
 
-Basta con entender
+Basta con entretener
 su espíritu de tal modo
-que nos puedan hacer todo
+que nos pueden hacer todo
 lo que nos quieran hacer.
 
 Con lenguaje grato o rudo

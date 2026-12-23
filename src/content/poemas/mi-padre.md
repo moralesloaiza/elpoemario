@@ -19,7 +19,7 @@ nota_curador: "La herencia de este padre cabe en cuatro estrofas de consejos. El
 ---
 Yo tengo en el hogar un soberano,
 único a quien venera el alma mía;
-es su corona su cabello cano,
+es su corona de cabello cano,
 la honra su ley y la virtud su guía.
 
 En lentas horas de miseria y duelo,
