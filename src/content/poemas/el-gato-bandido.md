@@ -2,6 +2,7 @@
 titulo: "El gato bandido"
 resumen: "Poema infantil de Rafael Pombo: el gato Michín se marcha de casa para hacerse bandolero y vuelve maltrecho a pedir perdón a su madre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-gato-bandido.png
 borrador: false
 tipo: decima
 movimiento: romanticismo

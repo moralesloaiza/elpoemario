@@ -7,6 +7,7 @@ nacimiento: 1894
 muerte: 1945
 lugar_nacimiento: Guareña, Badajoz, España
 lugar_muerte: Madrid, España
+imagen: ../../assets/uploads/autor-luis-chamizo.png
 sameAs: 
   - https://es.wikipedia.org/wiki/Luis_Chamizo
 ---

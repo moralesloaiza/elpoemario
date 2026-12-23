@@ -2,6 +2,7 @@
 titulo: "Paquito"
 resumen: "«Paquito», de Salvador Díaz Mirón: un niño de la calle le cuenta a su madre, ante la tumba, el hambre y el miedo que pasa sin ella."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-paquito.png
 borrador: false
 tipo: romancillo
 movimiento: modernismo

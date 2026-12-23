@@ -7,6 +7,7 @@ nacimiento: 1898
 muerte: 1919
 lugar_nacimiento: Guayaquil, Ecuador
 lugar_muerte: Guayaquil, Ecuador
+imagen: ../../assets/uploads/autor-medardo-angel-silva.png
 sameAs: 
   - https://es.wikipedia.org/wiki/Medardo_Ángel_Silva
 ---

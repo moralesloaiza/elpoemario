@@ -2,6 +2,7 @@
 titulo: "Vuelta a la patria"
 resumen: "«Vuelta a la patria», de Juan Antonio Pérez Bonalde: el desterrado divisa la costa de Venezuela, sube hacia Caracas y recuerda, ya a sus puertas, que quien lo esperaba es la tumba de su madre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-vuelta-a-la-patria.png
 borrador: false
 tipo: silva
 movimiento: romanticismo

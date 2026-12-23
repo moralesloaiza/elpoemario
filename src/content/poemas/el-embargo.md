@@ -2,6 +2,7 @@
 titulo: "El embargo"
 resumen: "«El embargo», de José María Gabriel y Galán: un viudo deja que el juez se lo lleve todo menos la cama en que murió su mujer."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-embargo.png
 borrador: false
 tipo: silva
 temas:

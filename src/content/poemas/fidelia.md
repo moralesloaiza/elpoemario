@@ -2,6 +2,7 @@
 titulo: "Fidelia"
 resumen: "«Fidelia», de Juan Clemente Zenea: diez años después de jurarse amor junto a un río, un hombre vuelve para cumplir su promesa ante la tumba de la amada."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-fidelia.png
 borrador: false
 tipo: romance
 movimiento: romanticismo

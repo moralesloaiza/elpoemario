@@ -2,6 +2,7 @@
 titulo: "Mirringa Mirronga"
 resumen: "Poema infantil de Rafael Pombo: la gata Mirringa Mirronga da un gran convite de gatos en casa ajena, con sopa, pescado y baile, hasta que aparece la dueña."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-mirringa-mirronga.png
 borrador: false
 tipo: pareado
 movimiento: romanticismo

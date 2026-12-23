@@ -2,6 +2,7 @@
 titulo: "El alma en los labios"
 resumen: "«El alma en los labios», de Medardo Ángel Silva: declaración de un amor absoluto, en la que el amante anuncia que se quitará la vida si llega a faltarle la amada."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-alma-en-los-labios.png
 borrador: false
 tipo: serventesio
 movimiento: modernismo

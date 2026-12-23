@@ -2,6 +2,8 @@
 titulo: "La nacencia"
 resumen: "«La nacencia», de Luis Chamizo: un campesino extremeño cuenta cómo nació su hijo de noche, bajo una encina, sin médico ni comadre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-la-nacencia.png
+foco: 32
 borrador: false
 tipo: silva
 temas:

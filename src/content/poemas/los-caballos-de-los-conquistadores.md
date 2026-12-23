@@ -2,6 +2,7 @@
 titulo: "Los caballos de los conquistadores"
 resumen: "«Los caballos de los conquistadores», de José Santos Chocano: la conquista de América contada como hazaña de los caballos andaluces que la hicieron posible."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-los-caballos-de-los-conquistadores.png
 borrador: false
 tipo: polimetrico
 movimiento: modernismo
