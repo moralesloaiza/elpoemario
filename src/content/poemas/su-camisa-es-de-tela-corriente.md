@@ -17,7 +17,7 @@ autor: maria-calcano
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "Es el número 8 de los cuarenta poemas del libro, que no llevan título; aquí se le da por título sus dos primeros versos."
+nota_curador: "Es el número 8 de *Canciones que oyeron mis últimas muñecas* (1956), cuarenta poemas sin título; aquí lleva por título su comienzo."
 ---
 Su camisa es de tela
 corriente.
