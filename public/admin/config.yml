@@ -82,6 +82,8 @@ collections:
       - { label: "Versos", name: body, widget: markdown, hint: "Un salto de línea es un verso nuevo; una línea en blanco, una estrofa nueva. Partes numeradas: «## I», «## II»… (con subtítulo: el subtítulo en «##» y las partes en «###»). Epígrafe: «> » con la atribución en su última línea («> —Autor»). Dedicatoria: «(A Fulano)» antes del primer verso." }
       - { label: "Resumen", name: resumen, widget: text, required: false, hint: "Una o dos frases que dicen de qué trata el poema, sin juicios. Es la descripción que ven Google y quien recibe el enlace (precedida de «Poema de [Autor].»), y el texto de portada si el poema destacado no tiene extracto." }
 
+      - { label: "Título para Google", name: titulo_seo, widget: string, required: false, hint: "Opcional. Vacío: «[Título], de [Autor]». Hasta 45 caracteres, para que quepa «· El Poemario»." }
+
       # --- Catalogación ---
       - label: "Forma métrica o estrófica"
         name: tipo
@@ -165,6 +167,9 @@ collections:
         options_length: 200
         hint: "El archivo se guarda con este nombre y la ficha aparece en /tipos/<forma>/."
       - { label: "Descripción", name: descripcion, widget: text, hint: "Prosa breve que explica en qué consiste la forma. Admite *cursiva* para títulos de obra (p. ej. *Cantos de vida y esperanza*)." }
+      - { label: "Título para Google", name: titulo_seo, widget: string, required: false, hint: "Opcional. Sustituye a «Forma: …» en los resultados de búsqueda. Hasta 45 caracteres, para que quepa «· El Poemario»." }
+      - { label: "Descripción para Google", name: descripcion_seo, widget: text, required: false, hint: "Opcional. Texto bajo el título en los resultados de búsqueda. Hasta 155 caracteres." }
+      - { label: "Desarrollo", name: ampliacion, widget: markdown, required: false, hint: "Opcional. Esquema, origen y más ejemplos, con apartados en «##». Aparece bajo el verso de ejemplo." }
       - { label: "Autor del ejemplo", name: ejemplo_autor, widget: string, hint: "Regla editorial: el verso debe ser de un autor en dominio público. Reproduce el texto tal cual." }
       - { label: "Obra del ejemplo", name: ejemplo_obra, widget: string, required: false, hint: "Opcional. Título de la obra o del poema del que procede el ejemplo." }
       - label: "Métrica"

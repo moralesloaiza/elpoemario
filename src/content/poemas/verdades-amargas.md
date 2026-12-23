@@ -1,10 +1,9 @@
 ---
 titulo: Verdades amargas
-resumen: Un poema de autoría discutida que mira con pesimismo las realidades del
-  mundo, con incómoda franqueza en algunos versos, lo cual podría explicar por
-  qué su autor decidió permanecer anónimo.
+titulo_seo: "Verdades amargas: poema completo y autoría"
+resumen: "«Amigos: es mentira, no hay amigos». Poema anónimo sobre la amistad interesada y el poder del dinero, atribuido a menudo al hondureño Ramón Ortega."
 fecha: 2011-10-26
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-22
 ilustracion: ../../assets/uploads/poema-verdades-amargas.png
 borrador: false
 tipo: serventesio
@@ -25,7 +24,18 @@ nota_curador: "*Verdades amargas* permanece catalogado como
   primaria —edición firmada, manuscrito, archivo— la sostiene sin margen de
   duda. El propio texto circula en variantes discordantes entre sí, señal de una
   obra transmitida de memoria antes que de imprenta. **Se prefiere la humildad
-  del anónimo a la certeza prestada.**"
+  del anónimo a la certeza prestada.**
+
+
+  Las variantes empiezan en el primer verso, que se lee también «Yo no quiero
+  mirar lo que he mirado». Son doce estrofas, en su mayoría de endecasílabos,
+  que van de la amistad interesada al poder del dinero y se cierran con una
+  petición de perdón.
+
+
+  Sobre la amistad, en otro tono: [«Cultivo una rosa
+  blanca»](https://elpoemario.com/poemas/cultivo-una-rosa-blanca/), de José
+  Martí. Más [poemas sobre la amistad](https://elpoemario.com/temas/amistad/)."
 ---
 
 Yo no quiero ver lo que he mirado
@@ -64,7 +74,7 @@ lo que no perdonamos en la vida
 es el atroz delito de ser pobre.
 
 Nada en el mundo es perfecto, puro y sano;
-todo se halla alo impuro entremezclado;
+todo se halla a lo impuro entremezclado;
 el mismo corazón, con ser tan noble,
 cuántas veces se encuentra enmascarado.
 

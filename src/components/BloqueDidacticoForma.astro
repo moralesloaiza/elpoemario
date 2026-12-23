@@ -2,13 +2,14 @@
 import { render, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
 import DOMPurify from 'isomorphic-dompurify';
+import { parseMarkdownField } from '../utils/markdown';
 
 interface Props {
   forma: CollectionEntry<'formas'>;
 }
 
 const { forma } = Astro.props;
-const { descripcion, ejemplo_autor, ejemplo_obra, metrica } = forma.data;
+const { descripcion, ejemplo_autor, ejemplo_obra, metrica, ampliacion } = forma.data;
 
 // Inline markdown for the prose description: allows *italics* for work titles
 // without wrapping the text in a <p> (parseInline emits no block wrapper).
@@ -26,6 +27,9 @@ const { Content } = await render(forma);
 // Metric line joins `medida` and `rima` with a middot; omit the whole line
 // when neither is present (e.g. verso-libre, prosa-poetica).
 const metricaTexto = [metrica?.medida, metrica?.rima].filter(Boolean).join(' · ');
+
+// Desarrollo opcional (esquema, origen, ejemplos) bajo el espécimen.
+const ampliacionHtml = ampliacion ? await parseMarkdownField(ampliacion) : null;
 ---
 
 <section class="bloque-forma" aria-label="Sobre esta forma">
@@ -41,6 +45,8 @@ const metricaTexto = [metrica?.medida, metrica?.rima].filter(Boolean).join(' · 
       {ejemplo_autor}{ejemplo_obra && <>, <cite>{ejemplo_obra}</cite></>}
     </p>
   </figure>
+
+  {ampliacionHtml && <div class="ampliacion" set:html={ampliacionHtml} />}
 </section>
 
 <style>
@@ -110,5 +116,46 @@ const metricaTexto = [metrica?.medida, metrica?.rima].filter(Boolean).join(' · 
   }
   .atribucion cite {
     font-style: italic;
+  }
+
+  /* Desarrollo: misma columna y voz que la descripción. */
+  .ampliacion {
+    max-width: var(--measure-grid);
+    margin: var(--space-2xl) auto 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    line-height: var(--lh-prosa);
+    color: var(--text-soft);
+  }
+  .ampliacion :global(h2) {
+    font-family: var(--font-body);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-xl);
+    line-height: var(--lh-snug);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--text);
+    margin-block: var(--space-xl) var(--space-sm);
+  }
+  .ampliacion :global(p) {
+    margin: 0 0 var(--space-md);
+  }
+  .ampliacion :global(blockquote) {
+    margin: var(--space-md) 0 var(--space-lg);
+    padding: 0 0 0 var(--space-md);
+    border-left: 2px solid var(--accent);
+    font-style: normal;
+    line-height: var(--lh-poema);
+    color: var(--verse);
+  }
+  .ampliacion :global(ul) {
+    margin: 0 0 var(--space-md);
+    padding-inline-start: var(--space-lg);
+  }
+  .ampliacion :global(li) {
+    margin-bottom: var(--space-2xs);
+  }
+  .ampliacion :global(a) {
+    color: var(--link);
   }
 </style>

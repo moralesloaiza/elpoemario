@@ -14,7 +14,7 @@ import TarjetaCita from '../components/TarjetaCita.astro';
 import { getImage } from 'astro:assets';
 
 import { buildPoemaJsonLd, buildBreadcrumbJsonLd } from '../utils/jsonld';
-import { tituloPoema, descripcionPoema } from '../utils/seo';
+import { conMarca, tituloPoema, descripcionPoema } from '../utils/seo';
 import { parseMarkdownField } from '../utils/markdown';
 import {
   TIPOS_DISPLAY,
@@ -40,6 +40,7 @@ const props = Astro.props;
 const {
   id,
   titulo,
+  titulo_seo,
   resumen,
   fecha,
   fecha_actualizada,
@@ -146,7 +147,10 @@ const bodyClass = tipo === 'prosa-poetica' ? 'prose' : 'prose prose--verso';
 const descripcion = descripcionPoema(resumen, autor.id, autor.data.nombre);
 
 // <title> con el patrón de búsqueda «[Título], de [Autor]» (ver utils/seo).
-const tituloPagina = tituloPoema(titulo, autor.id, autor.data.nombre);
+// `titulo_seo` lo sustituye cuando la ficha pide un título propio.
+const tituloPagina = titulo_seo
+  ? conMarca(titulo_seo)
+  : tituloPoema(titulo, autor.id, autor.data.nombre);
 
 // URL canónica absoluta para compartir (misma forma con barra final que usa
 // Base para el canonical y el sitemap).

@@ -1,6 +1,6 @@
 ---
 forma: oda
-descripcion: "La *oda* no es una estrofa sino un género: el canto elevado de alabanza o meditación heredado de Horacio. En castellano adoptó de preferencia la lira y la silva, y su cumbre clásica es la escuela salmantina."
+descripcion: "La *oda* no es una estrofa sino un género: el canto elevado de alabanza o meditación heredado de Horacio. En castellano adoptó de preferencia la [lira](/tipos/lira/) y la [silva](/tipos/silva/), y su cumbre clásica es la escuela salmantina."
 ejemplo_autor: Fray Luis de León
 ejemplo_obra: Oda a la vida retirada (fragmento)
 metrica:
