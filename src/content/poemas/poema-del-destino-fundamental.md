@@ -8,7 +8,7 @@ movimiento: vanguardia
 temas:
   - amor
   - alegria
-  - familia
+  - maternidad
 motivos:
   - cuerpo
   - espejo
