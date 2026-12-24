@@ -2,6 +2,7 @@
 titulo: "Se había levantado del asiento de piedra"
 resumen: "«Se había levantado del asiento de piedra», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre se marcha al atardecer, y la mujer sigue con los brazos levantados."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-se-habia-levantado-del-asiento-de-piedra.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

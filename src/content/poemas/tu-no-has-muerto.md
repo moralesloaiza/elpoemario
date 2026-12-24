@@ -2,6 +2,7 @@
 titulo: "Tú no has muerto"
 resumen: "«Tú no has muerto», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): quienes quedan niegan la muerte del amado y no saben qué hacer con su amor."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-tu-no-has-muerto.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

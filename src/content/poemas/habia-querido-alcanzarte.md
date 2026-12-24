@@ -2,6 +2,7 @@
 titulo: "Había querido alcanzarte"
 resumen: "«Había querido alcanzarte», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer anda toda la tarde hacia el palacio de su señor y solo trae polvo en la túnica."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-habia-querido-alcanzarte.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Camino por donde pasa él todos los días"
 resumen: "«Camino por donde pasa él todos los días», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer sembraría de lirios y palmas el camino por donde pasa su amado."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-camino-por-donde-pasa-el-todos-los-dias.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

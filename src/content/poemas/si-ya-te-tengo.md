@@ -2,6 +2,7 @@
 titulo: "Si ya te tengo"
 resumen: "«Si ya te tengo», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer lleva al hombre amado escondido en el pecho, como un pajarito."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-si-ya-te-tengo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

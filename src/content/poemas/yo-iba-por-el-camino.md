@@ -2,6 +2,7 @@
 titulo: "Yo iba por el camino"
 resumen: "«Yo iba por el camino», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): tras muchos años de espera llega el hombre amado, y la mujer se echa a sus pies."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-yo-iba-por-el-camino.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Esta mañana montando tu negro caballo"
 resumen: "«Esta mañana montando tu negro caballo», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una madre envejecida recuerda al hijo adolescente que ahora pasa a caballo sin verla."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-esta-manana-montando-tu-negro-caballo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

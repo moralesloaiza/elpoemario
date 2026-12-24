@@ -2,6 +2,8 @@
 titulo: "Tiendo los brazos"
 resumen: "«Tiendo los brazos», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): al caer la noche, una mujer aguarda lo que el amor le dará."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-tiendo-los-brazos.png
+foco: 3
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

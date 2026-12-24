@@ -2,6 +2,7 @@
 titulo: "Me ha mandado esta flor"
 resumen: "«Me ha mandado esta flor», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer pasa la noche abrazada a la flor que le ha enviado su amado."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-me-ha-mandado-esta-flor.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

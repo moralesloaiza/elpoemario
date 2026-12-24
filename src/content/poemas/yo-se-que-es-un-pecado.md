@@ -2,6 +2,8 @@
 titulo: "Yo sé que es un pecado"
 resumen: "«Yo sé que es un pecado», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer celebra, sin remedio ni arrepentimiento, la alegría que la desborda."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-yo-se-que-es-un-pecado.png
+foco: 3
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

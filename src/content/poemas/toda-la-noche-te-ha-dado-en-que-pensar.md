@@ -2,6 +2,8 @@
 titulo: "Toda la noche te ha dado en qué pensar"
 resumen: "«Toda la noche te ha dado en qué pensar», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre escribe en la arena que ella ha perdido la sencillez, y ella corre a abrazarlo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-toda-la-noche-te-ha-dado-en-que-pensar.png
+foco: 0
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia
