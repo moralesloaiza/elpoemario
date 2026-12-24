@@ -2,7 +2,8 @@
 titulo: "María Calcaño, a setenta años de su muerte"
 resumen: "Nota biográfica sobre la poeta venezolana María Calcaño (1906-1956), en el septuagésimo aniversario de su muerte."
 fecha: 2026-12-23
-ilustracion: ../../assets/uploads/autor-maria-calcano.png
+ilustracion: ../../assets/uploads/entrada-maria-calcano-setenta-anos.png
+foco: 2
 borrador: false
 curador: Don Alejandro
 es_seudonimo: true
