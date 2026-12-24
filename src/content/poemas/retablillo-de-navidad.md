@@ -2,6 +2,8 @@
 titulo: Retablillo de Navidad
 resumen: "«Retablillo de Navidad», de Aquiles Nazoa: María y José piden posada de puerta en puerta y solo un pastor los acoge, la noche en que nace el Niño en Belén."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-retablillo-de-navidad.png
+foco: 0
 borrador: false
 tipo: decima
 movimiento: contemporaneo
