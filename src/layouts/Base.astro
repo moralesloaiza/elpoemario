@@ -1,6 +1,7 @@
 ---
 import '../styles/tokens.css';
 import Header from '../components/Header.astro';
+import FraseDelDia from '../components/FraseDelDia.astro';
 import Footer from '../components/Footer.astro';
 import BotonCrear from '../components/BotonCrear.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
@@ -49,6 +50,9 @@ interface Props {
   /* Tipo Open Graph: 'article' para una obra o entrada, 'website' para índices
      y portada (por defecto). */
   ogTipo?: 'website' | 'article';
+  /* «Frase del día» sobre el pie. Activa en todo el sitio salvo en los poemas y
+     en /sobre/, que tienen su propio cierre, y en /frases/, que ya las reúne. */
+  fraseDelDia?: boolean;
 }
 
 const {
@@ -61,6 +65,7 @@ const {
   imagen,
   imagenAlt,
   ogTipo = 'website',
+  fraseDelDia = true,
 } = Astro.props;
 
 // Canonical absoluto, siempre en forma con barra final (coherente con
@@ -176,6 +181,7 @@ const twitterCard = imagen ? 'summary_large_image' : 'summary';
       <slot />
     </main>
 
+    {fraseDelDia && <FraseDelDia />}
     <Footer />
     <BotonCrear />
 

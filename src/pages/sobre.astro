@@ -11,7 +11,7 @@ const { rotulo, titulo, subtitulo, descripcion } = pagina.data;
 const { Content } = await render(pagina);
 ---
 
-<Base titulo="Acerca de · El Poemario" descripcion={descripcion}>
+<Base fraseDelDia={false} titulo="Acerca de · El Poemario" descripcion={descripcion}>
   <div class="sobre">
     <header class="title">
       {rotulo && <p class="rotulo">{rotulo}</p>}

@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getFrases } from '../../utils/frases';
+
+// Página sin listar: reúne las frases activas de la «Frase del día». Sin
+// enlaces desde el sitio, con noindex, fuera del sitemap (astro.config.mjs) y
+// del buscador interno (Pagefind solo indexa páginas con data-pagefind-body).
+// No bloquearla en robots.txt: Google dejaría de ver el noindex.
+const frases = await getFrases();
+---
+
+<Base fraseDelDia={false} titulo="Frases · El Poemario" descripcion="Las frases del día de El Poemario.">
+  <meta slot="head" name="robots" content="noindex" />
+  <h1>Frases</h1>
+  <ol class="frases" role="list">
+    {frases.map((frase) => (
+      <li>
+        <figure>
+          <blockquote>
+            {frase.parrafos.map((p) => <p>{p}</p>)}
+          </blockquote>
+          <figcaption>
+            {frase.href ? <a href={frase.href}>{frase.firma}</a> : frase.firma}
+          </figcaption>
+        </figure>
+      </li>
+    ))}
+  </ol>
+</Base>
+
+<style>
+  h1 {
+    margin: 0 0 var(--space-2xl);
+    text-align: center;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: var(--fs-3xl);
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .frases {
+    list-style: none;
+    max-width: 36rem;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
+  }
+  .frases li {
+    margin-bottom: var(--space-2xl);
+  }
+  figure,
+  blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  blockquote p {
+    margin: 0 0 0.6em;
+    font-family: var(--font-prose);
+    font-style: italic;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--text);
+    white-space: pre-line;
+    text-wrap: balance;
+  }
+  figcaption {
+    margin-top: var(--space-sm);
+    font-family: var(--font-meta);
+    font-size: 0.75rem;
+    letter-spacing: var(--ls-wider);
+    text-transform: uppercase;
+    color: var(--oro-texto);
+    text-wrap: balance;
+  }
+  figcaption a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: none;
+  }
+</style>
