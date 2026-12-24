@@ -214,6 +214,11 @@
       "slug": "maternidad",
       "nombre": "Maternidad",
       "definicion": "La experiencia de ser madre: el deseo del hijo, el parto, la crianza o la pérdida."
+    },
+    {
+      "slug": "navidad",
+      "nombre": "Navidad",
+      "definicion": "El nacimiento de Jesús y la celebración navideña."
     }
   ]
 }
