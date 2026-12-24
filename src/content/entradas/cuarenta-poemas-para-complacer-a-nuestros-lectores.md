@@ -1,7 +1,7 @@
 ---
 titulo: Cuarenta poemas para complacer a nuestros lectores
 fecha: 2026-11-26
-fecha_actualizada: 2026-12-10
+fecha_actualizada: 2026-12-23
 resumen: Preguntamos en Instagram qué poema querían leer o escuchar nuestros
   lectores. Aquí están los cuarenta que nos pidieron y que ya viven en El
   Poemario, con el nombre de quien pidió cada uno.
@@ -82,7 +82,7 @@ En noviembre preguntamos en Instagram: «¿Qué poema quisieras leer o escuchar?
 
 ## Chile
 
-* [«Oración al Cristo del Calvario»](https://elpoemario.com/poemas/al-cristo-del-calvario/), de [Gabriela Mistral](https://elpoemario.com/autores/gabriela-mistral/). Pedido por @neyesenia.
+* [«Oración al Cristo del Calvario»](https://elpoemario.com/poemas/al-cristo-del-calvario/), atribuida a [Gabriela Mistral](https://elpoemario.com/autores/gabriela-mistral/). Pedido por @neyesenia.
 * [«El amor que calla»](https://elpoemario.com/poemas/el-amor-que-calla/), de Gabriela Mistral. Pedido por @ruthaidee.navarrocruz.
 
 ## México
