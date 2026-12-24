@@ -8,45 +8,52 @@
       "activa": true
     },
     {
-      "texto": "Esto es amor, quien lo probó lo sabe.",
-      "autor": "lope-de-vega",
+      "texto": "Lo que hay que hacer es amar\nlo libre en el ser humano.",
+      "autor": "andres-eloy-blanco",
       "procedencia": "",
-      "poema": "desmayarse-atreverse-estar-furioso",
+      "poema": "coloquio-bajo-la-palma",
       "activa": true
     },
     {
-      "texto": "Quiero dedicar el resto de mis días a ser feliz contigo y a hacerte feliz. Si no encuentro la manera, seré feliz buscándola.",
-      "autor": "alejandro-de-morales-y-loaiza",
-      "procedencia": "en una carta",
-      "poema": "",
-      "activa": true
-    },
-    {
-      "texto": "Polvo serán, mas polvo enamorado.",
-      "autor": "francisco-de-quevedo",
+      "texto": "Era mirar tus ojos y no decirte nada.",
+      "autor": "jose-angel-buesa",
       "procedencia": "",
-      "poema": "amor-constante-mas-alla-de-la-muerte",
+      "poema": "no-era-amor",
       "activa": true
     },
     {
-      "texto": "Dios me concede que en esta lejanía pueda amarte castamente, serenamente… humildemente.",
-      "autor": "alejandro-de-morales-y-loaiza",
-      "procedencia": "en una carta",
-      "poema": "",
-      "activa": true
-    },
-    {
-      "texto": "Caminante, no hay camino,\nsino estelas en la mar.",
-      "autor": "antonio-machado",
+      "texto": "En la calle codo a codo\nsomos mucho más que dos.",
+      "autor": "mario-benedetti",
       "procedencia": "",
-      "poema": "caminante-no-hay-camino",
+      "poema": "te-quiero",
       "activa": true
     },
     {
-      "texto": "Estás llena de esas cosas sencillas y bonitas cuyo recuerdo solo tiene por efecto una breve pero muy franca sonrisa.",
-      "autor": "alejandro-de-morales-y-loaiza",
-      "procedencia": "en una carta",
-      "poema": "",
+      "texto": "¡Salud, salud dos veces\nAl que inventó la hamaca!",
+      "autor": "jose-fernandez-madrid",
+      "procedencia": "",
+      "poema": "la-hamaca",
+      "activa": true
+    },
+    {
+      "texto": "Yo tengo el corazón como la espuma.",
+      "autor": "alfonsina-storni",
+      "procedencia": "",
+      "poema": "frente-al-mar",
+      "activa": true
+    },
+    {
+      "texto": "¡De qué callada manera\nse me adentra usted sonriendo,\ncomo si fuera\nla primavera!",
+      "autor": "nicolas-guillen",
+      "procedencia": "",
+      "poema": "de-que-callada-manera",
+      "activa": true
+    },
+    {
+      "texto": "¡La alegría de vivir para quererte,\nla alegría de vivir para adorarte!",
+      "autor": "cesar-casas-medina",
+      "procedencia": "",
+      "poema": "solo-tu",
       "activa": true
     },
     {
@@ -57,10 +64,115 @@
       "activa": true
     },
     {
-      "texto": "Hay personas con sentimientos tan sublimes, con amores tan elevados, que, si en algún tiempo fueran capaces de escribirlos, superarían con mucho los idilios más bellos de la historia.",
+      "texto": "Polvo serán, mas polvo enamorado.",
+      "autor": "francisco-de-quevedo",
+      "procedencia": "",
+      "poema": "amor-constante-mas-alla-de-la-muerte",
+      "activa": true
+    },
+    {
+      "texto": "El sosiego que se guarda en el alma\nno debe malgastarse en pleitos tan ociosos.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "",
+      "poema": "genoveva-es-un-cisne",
+      "activa": true
+    },
+    {
+      "texto": "¡No mueras; te amo tanto!",
+      "autor": "cesar-vallejo",
+      "procedencia": "",
+      "poema": "masa",
+      "activa": true
+    },
+    {
+      "texto": "¡Dos pies que caben\nEn solo un beso!",
+      "autor": "jose-marti",
+      "procedencia": "",
+      "poema": "mi-caballero",
+      "activa": true
+    },
+    {
+      "texto": "Poesía… eres tú.",
+      "autor": "gustavo-adolfo-becquer",
+      "procedencia": "",
+      "poema": "rima-xxi",
+      "activa": true
+    },
+    {
+      "texto": "¡Ay, qué trabajo me cuesta\nquererte como te quiero!",
+      "autor": "federico-garcia-lorca",
+      "procedencia": "",
+      "poema": "es-verdad",
+      "activa": true
+    },
+    {
+      "texto": "Quien vive de prisa no vive de veras,\nquien no echa raíces no puede dar frutos.",
+      "autor": "jose-santos-chocano",
+      "procedencia": "",
+      "poema": "nostalgia",
+      "activa": true
+    },
+    {
+      "texto": "Que es mi barco mi tesoro,\nQue es mi Dios la libertad.",
+      "autor": "jose-de-espronceda",
+      "procedencia": "",
+      "poema": "cancion-del-pirata",
+      "activa": true
+    },
+    {
+      "texto": "Es tu risa en los ojos\nla luz del mundo.",
+      "autor": "miguel-hernandez",
+      "procedencia": "",
+      "poema": "nanas-de-la-cebolla",
+      "activa": true
+    },
+    {
+      "texto": "¡Dios te bendiga, amor, porque eres bella!\n¡Dios te bendiga, amor, porque eres mía!",
+      "autor": "eduardo-marquina",
+      "procedencia": "",
+      "poema": "salmo-del-amor",
+      "activa": true
+    },
+    {
+      "texto": "Caminante, no hay camino,\nsino estelas en la mar.",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "caminante-no-hay-camino",
+      "activa": true
+    },
+    {
+      "texto": "Quiero dedicar el resto de mis días a ser feliz contigo y a hacerte feliz. Si no encuentro la manera, seré feliz buscándola.",
       "autor": "alejandro-de-morales-y-loaiza",
       "procedencia": "en una carta",
       "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Tu sonrisa, la sombra de un pájaro en el río.",
+      "autor": "jose-pedroni",
+      "procedencia": "",
+      "poema": "maternidad",
+      "activa": true
+    },
+    {
+      "texto": "Ver otro cielo, otro monte,\notra playa, otro horizonte,\notro mar.",
+      "autor": "julian-del-casal",
+      "procedencia": "",
+      "poema": "nostalgias",
+      "activa": true
+    },
+    {
+      "texto": "¡Cuán delicadamente me enamoras!",
+      "autor": "san-juan-de-la-cruz",
+      "procedencia": "",
+      "poema": "llama-de-amor-viva",
+      "activa": true
+    },
+    {
+      "texto": "Esto es amor, quien lo probó lo sabe.",
+      "autor": "lope-de-vega",
+      "procedencia": "",
+      "poema": "desmayarse-atreverse-estar-furioso",
       "activa": true
     },
     {
@@ -71,10 +183,521 @@
       "activa": true
     },
     {
+      "texto": "Si exhalas un suspiro por mis pesares,\nmándame ese suspiro sobre las olas.",
+      "autor": "julio-florez",
+      "procedencia": "",
+      "poema": "cuando-lejos-muy-lejos",
+      "activa": true
+    },
+    {
       "texto": "Es tan corto el amor, y es tan largo el olvido.",
       "autor": "pablo-neruda",
       "procedencia": "",
       "poema": "poema-20",
+      "activa": true
+    },
+    {
+      "texto": "Lo que importa\nes que pertenezcas a la poesía.",
+      "autor": "nizar-qabbani",
+      "procedencia": "",
+      "poema": "cuando-encuentres-un-hombre",
+      "activa": true
+    },
+    {
+      "texto": "Nos quedarán las manos\ny el silencio.",
+      "autor": "andres-eloy-blanco",
+      "procedencia": "",
+      "poema": "silencio",
+      "activa": true
+    },
+    {
+      "texto": "Confieso que todo pasa\npor lo mucho que la quiero.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "",
+      "poema": "confesiones-nocturnas",
+      "activa": true
+    },
+    {
+      "texto": "Aunque no hubiera cielo, yo te amara.",
+      "autor": "anonimo",
+      "procedencia": "",
+      "poema": "a-cristo-crucificado",
+      "activa": true
+    },
+    {
+      "texto": "Venimos de la noche y hacia la noche vamos.",
+      "autor": "vicente-gerbasi",
+      "procedencia": "",
+      "poema": "mi-padre-el-inmigrante",
+      "activa": true
+    },
+    {
+      "texto": "Yo no nací sino para quereros;\nmi alma os ha cortado a su medida.",
+      "autor": "garcilaso-de-la-vega",
+      "procedencia": "",
+      "poema": "soneto-v-garcilaso",
+      "activa": true
+    },
+    {
+      "texto": "Nada te turbe,\nnada te espante,\ntodo se pasa.",
+      "autor": "santa-teresa-de-jesus",
+      "procedencia": "",
+      "poema": "nada-te-turbe",
+      "activa": true
+    },
+    {
+      "texto": "Una hoja cae; algo pasa volando.",
+      "autor": "vicente-huidobro",
+      "procedencia": "",
+      "poema": "arte-poetica",
+      "activa": true
+    },
+    {
+      "texto": "Canto de alondra al despuntar la aurora.",
+      "autor": "juan-antonio-perez-bonalde",
+      "procedencia": "",
+      "poema": "tu-voz",
+      "activa": true
+    },
+    {
+      "texto": "Si hay un alma sincera, esa es la mía.",
+      "autor": "ruben-dario",
+      "procedencia": "",
+      "poema": "yo-soy-aquel-que-ayer-no-mas-decia",
+      "activa": true
+    },
+    {
+      "texto": "Mi corazón espera\ntambién, hacia la luz y hacia la vida,\notro milagro de la primavera.",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "a-un-olmo-seco",
+      "activa": true
+    },
+    {
+      "texto": "Por una mirada, un mundo;\npor una sonrisa, un cielo.",
+      "autor": "gustavo-adolfo-becquer",
+      "procedencia": "",
+      "poema": "rima-xxiii",
+      "activa": true
+    },
+    {
+      "texto": "Dios me concede que en esta lejanía pueda amarte castamente, serenamente… humildemente.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "El único viaje es el amor.",
+      "autor": "maria-elena-walsh",
+      "procedencia": "",
+      "poema": "el-viaje",
+      "activa": true
+    },
+    {
+      "texto": "Cuando se tiene un hijo, se tiene el mundo adentro\ny el corazón afuera.",
+      "autor": "andres-eloy-blanco",
+      "procedencia": "",
+      "poema": "los-hijos-infinitos",
+      "activa": true
+    },
+    {
+      "texto": "Azul de este gran mar que me consuela.",
+      "autor": "cruz-maria-salmeron-acosta",
+      "procedencia": "",
+      "poema": "azul",
+      "activa": true
+    },
+    {
+      "texto": "Astros y fuentes y flores, no murmuréis de mis sueños;\nSin ellos, ¿cómo admiraros, ni cómo vivir sin ellos?",
+      "autor": "rosalia-de-castro",
+      "procedencia": "",
+      "poema": "dicen-que-no-hablan-las-plantas",
+      "activa": true
+    },
+    {
+      "texto": "Todo es hermoso y constante,\nTodo es música y razón.",
+      "autor": "jose-marti",
+      "procedencia": "",
+      "poema": "yo-soy-un-hombre-sincero-1",
+      "activa": true
+    },
+    {
+      "texto": "Si no aman las plantas, no amarán el ave,\nno sabrán de músicas, de rimas, de amor.",
+      "autor": "baldomero-fernandez-moreno",
+      "procedencia": "",
+      "poema": "setenta-balcones-y-ninguna-flor",
+      "activa": true
+    },
+    {
+      "texto": "Bella ilusión por quien alegre muero,\ndulce ficción por quien penosa vivo.",
+      "autor": "sor-juana-ines-de-la-cruz",
+      "procedencia": "",
+      "poema": "detente-sombra-de-mi-bien-esquivo",
+      "activa": true
+    },
+    {
+      "texto": "Por donde pasáis,\nuna flor de luz viva\ndejáis.",
+      "autor": "gabriela-mistral",
+      "procedencia": "",
+      "poema": "piececitos",
+      "activa": true
+    },
+    {
+      "texto": "El ave canta aunque la rama cruja:\ncomo que sabe lo que son sus alas.",
+      "autor": "salvador-diaz-miron",
+      "procedencia": "",
+      "poema": "a-gloria",
+      "activa": true
+    },
+    {
+      "texto": "Un beso no inicia con un encuentro de labios; inicia con un encuentro de miradas.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "",
+      "poema": "reflexion-sobre-un-beso",
+      "activa": true
+    },
+    {
+      "texto": "El universo, nuestro universo,\nestá en nosotros mismos.",
+      "autor": "alfonso-marin",
+      "procedencia": "",
+      "poema": "el-evangelio-del-olvido",
+      "activa": true
+    },
+    {
+      "texto": "El día que me quieras tendrá más luz que junio.",
+      "autor": "amado-nervo",
+      "procedencia": "",
+      "poema": "el-dia-que-me-quieras",
+      "activa": true
+    },
+    {
+      "texto": "Puedes irte y no importa, pues te quedas conmigo\ncomo queda un perfume donde había una flor.",
+      "autor": "jose-angel-buesa",
+      "procedencia": "",
+      "poema": "poema-del-amor-ajeno",
+      "activa": true
+    },
+    {
+      "texto": "Toda la vida es sueño,\ny los sueños, sueños son.",
+      "autor": "pedro-calderon-de-la-barca",
+      "procedencia": "",
+      "poema": "monologo-de-segismundo-2",
+      "activa": true
+    },
+    {
+      "texto": "Primavera tarda,\n¡pero es tan bella y dulce cuando llega!",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "a-jose-maria-palacio",
+      "activa": true
+    },
+    {
+      "texto": "No te quedes inmóvil al borde del camino.",
+      "autor": "mario-benedetti",
+      "procedencia": "",
+      "poema": "no-te-salves",
+      "activa": true
+    },
+    {
+      "texto": "Respirar en el silencio.\nDejarse quieto flotar.",
+      "autor": "maria-zambrano",
+      "procedencia": "",
+      "poema": "cafe-greco",
+      "activa": true
+    },
+    {
+      "texto": "Una noche,\nuna noche toda llena de perfumes, de murmullos y de música de alas.",
+      "autor": "jose-asuncion-silva",
+      "procedencia": "",
+      "poema": "nocturno-iii",
+      "activa": true
+    },
+    {
+      "texto": "En calles como espejos, se vacía\nel santo olor de la panadería.",
+      "autor": "ramon-lopez-velarde",
+      "procedencia": "",
+      "poema": "la-suave-patria",
+      "activa": true
+    },
+    {
+      "texto": "Estás llena de esas cosas sencillas y bonitas cuyo recuerdo solo tiene por efecto una breve pero muy franca sonrisa.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Es hielo abrasador, es fuego helado,\nes herida que duele y no se siente.",
+      "autor": "francisco-de-quevedo",
+      "procedencia": "",
+      "poema": "es-hielo-abrasador",
+      "activa": true
+    },
+    {
+      "texto": "Ándeme yo caliente\ny ríase la gente.",
+      "autor": "luis-de-gongora",
+      "procedencia": "",
+      "poema": "andeme-yo-caliente",
+      "activa": true
+    },
+    {
+      "texto": "Mientras haya en el mundo primavera,\n¡habrá poesía!",
+      "autor": "gustavo-adolfo-becquer",
+      "procedencia": "",
+      "poema": "rima-iv",
+      "activa": true
+    },
+    {
+      "texto": "Siempre es el mar donde mejor se quiere.",
+      "autor": "andres-eloy-blanco",
+      "procedencia": "",
+      "poema": "regreso-al-mar",
+      "activa": true
+    },
+    {
+      "texto": "Verde que te quiero verde.\nVerde viento. Verdes ramas.",
+      "autor": "federico-garcia-lorca",
+      "procedencia": "",
+      "poema": "romance-sonambulo",
+      "activa": true
+    },
+    {
+      "texto": "Tenemos que hablar de muchas cosas,\ncompañero del alma, compañero.",
+      "autor": "miguel-hernandez",
+      "procedencia": "",
+      "poema": "elegia-a-ramon-sije",
+      "activa": true
+    },
+    {
+      "texto": "Qué poquita es la vida para amarte.",
+      "autor": "flora-delmis",
+      "procedencia": "",
+      "poema": "asi-te-amo",
+      "activa": true
+    },
+    {
+      "texto": "Algo muy luminoso que se pierde.",
+      "autor": "manuel-gutierrez-najera",
+      "procedencia": "",
+      "poema": "para-entonces",
+      "activa": true
+    },
+    {
+      "texto": "¡Oh noche que juntaste\nAmado con amada!",
+      "autor": "san-juan-de-la-cruz",
+      "procedencia": "",
+      "poema": "noche-oscura-del-alma",
+      "activa": true
+    },
+    {
+      "texto": "Contigo yo he conocido\nal amor adolescente.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "",
+      "poema": "poema-iii",
+      "activa": true
+    },
+    {
+      "texto": "Juventud, divino tesoro,\nya te vas para no volver.",
+      "autor": "ruben-dario",
+      "procedencia": "",
+      "poema": "cancion-de-otono-en-primavera",
+      "activa": true
+    },
+    {
+      "texto": "No hay deseos cuerdos\nCon esperanzas locas.",
+      "autor": "lope-de-vega",
+      "procedencia": "",
+      "poema": "la-barquilla",
+      "activa": true
+    },
+    {
+      "texto": "Hay que poner talento.",
+      "autor": "ricardo-palma",
+      "procedencia": "",
+      "poema": "la-poesia",
+      "activa": true
+    },
+    {
+      "texto": "¡Oh patria tan pequeña, tendida sobre un istmo\ndonde es más claro el cielo y es más vibrante el sol!",
+      "autor": "ricardo-miro",
+      "procedencia": "",
+      "poema": "patria-miro",
+      "activa": true
+    },
+    {
+      "texto": "Déjame que me calle con el silencio tuyo.",
+      "autor": "pablo-neruda",
+      "procedencia": "",
+      "poema": "poema-15",
+      "activa": true
+    },
+    {
+      "texto": "Estar contigo o no estar contigo es la medida de mi tiempo.",
+      "autor": "jorge-luis-borges",
+      "procedencia": "",
+      "poema": "el-amenazado",
+      "activa": true
+    },
+    {
+      "texto": "Yo no digo mi canción\nsino a quien conmigo va.",
+      "autor": "anonimo",
+      "procedencia": "",
+      "poema": "romance-del-conde-arnaldos",
+      "activa": true
+    },
+    {
+      "texto": "Todo es según el color\nDel cristal con que se mira.",
+      "autor": "ramon-de-campoamor",
+      "procedencia": "",
+      "poema": "las-dos-linternas",
+      "activa": true
+    },
+    {
+      "texto": "Son buenas gentes que viven,\nlaboran, pasan y sueñan.",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "he-andado-muchos-caminos",
+      "activa": true
+    },
+    {
+      "texto": "Hay personas con sentimientos tan sublimes, con amores tan elevados, que, si en algún tiempo fueran capaces de escribirlos, superarían con mucho los idilios más bellos de la historia.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Quisiera hallarme en el mar,\nver de nuevo el Norte triste,\nser golondrina y volar.",
+      "autor": "juan-clemente-zenea",
+      "procedencia": "",
+      "poema": "a-una-golondrina",
+      "activa": true
+    },
+    {
+      "texto": "Cultivo una rosa blanca\nEn julio como en enero.",
+      "autor": "jose-marti",
+      "procedencia": "",
+      "poema": "cultivo-una-rosa-blanca",
+      "activa": true
+    },
+    {
+      "texto": "Moza tan fermosa\nnon vi en la frontera.",
+      "autor": "marques-de-santillana",
+      "procedencia": "",
+      "poema": "la-vaquera-de-la-finojosa",
+      "activa": true
+    },
+    {
+      "texto": "Coged de vuestra alegre primavera\nel dulce fruto.",
+      "autor": "garcilaso-de-la-vega",
+      "procedencia": "",
+      "poema": "soneto-xxiii",
+      "activa": true
+    },
+    {
+      "texto": "Vivo sin vivir en mí,\ny tan alta vida espero,\nque muero porque no muero.",
+      "autor": "santa-teresa-de-jesus",
+      "procedencia": "",
+      "poema": "vivo-sin-vivir-en-mi",
+      "activa": true
+    },
+    {
+      "texto": "La vida es clara, undívaga y abierta como un mar.",
+      "autor": "porfirio-barba-jacob",
+      "procedencia": "",
+      "poema": "cancion-de-la-vida-profunda",
+      "activa": true
+    },
+    {
+      "texto": "Hay un punto en el camino\ndonde se empieza a querer.",
+      "autor": "andres-eloy-blanco",
+      "procedencia": "",
+      "poema": "para-cantar",
+      "activa": true
+    },
+    {
+      "texto": "Y yo me iré. Y se quedarán los pájaros\ncantando.",
+      "autor": "juan-ramon-jimenez",
+      "procedencia": "",
+      "poema": "el-viaje-definitivo",
+      "activa": true
+    },
+    {
+      "texto": "En todas partes encontré cielo\ny encontré nubes, y encontré sol.",
+      "autor": "domingo-ramon-hernandez",
+      "procedencia": "",
+      "poema": "canto-de-golondrina",
+      "activa": true
+    },
+    {
+      "texto": "Mujer, no me des las gracias por quererte,\nque no me agradece el aire al respirarlo.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "",
+      "poema": "no-me-agradezcas",
+      "activa": true
+    },
+    {
+      "texto": "Cuando planté rosales, coseché siempre rosas.",
+      "autor": "amado-nervo",
+      "procedencia": "",
+      "poema": "en-paz",
+      "activa": true
+    },
+    {
+      "texto": "Los suspiros son aire, y van al aire.\nLas lágrimas son agua, y van al mar.",
+      "autor": "gustavo-adolfo-becquer",
+      "procedencia": "",
+      "poema": "rima-xxxviii",
+      "activa": true
+    },
+    {
+      "texto": "¡Sólo lo supo el agua que corría\ny una flor desvelada, que tenía\nuna cita de amor con un lucero!",
+      "autor": "jose-maria-peman",
+      "procedencia": "",
+      "poema": "revelacion",
+      "activa": true
+    },
+    {
+      "texto": "¡Qué descansada vida\nla del que huye el mundanal ruido!",
+      "autor": "fray-luis-de-leon",
+      "procedencia": "",
+      "poema": "oda-a-la-vida-retirada",
+      "activa": true
+    },
+    {
+      "texto": "¿No es cierto, ángel de amor,\nque en esta apartada orilla\nmás pura la luna brilla\ny se respira mejor?",
+      "autor": "jose-zorrilla",
+      "procedencia": "",
+      "poema": "no-es-cierto-angel-de-amor",
+      "activa": true
+    },
+    {
+      "texto": "Soñé, ¡bendita ilusión!,\nque una fontana fluía\ndentro de mi corazón.",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "anoche-cuando-dormia",
+      "activa": true
+    },
+    {
+      "texto": "Velloncito de mi carne,\nque en mi entraña yo tejí,\nvelloncito friolento,\n¡duérmete apegado a mí!",
+      "autor": "gabriela-mistral",
+      "procedencia": "",
+      "poema": "apegado-a-mi",
+      "activa": true
+    },
+    {
+      "texto": "Ojos claros, serenos,\n¡Ya que así me miráis, miradme al menos!",
+      "autor": "gutierre-de-cetina",
+      "procedencia": "",
+      "poema": "a-unos-ojos",
+      "activa": true
+    },
+    {
+      "texto": "Margarita, está linda la mar,\ny el viento\nlleva esencia sutil de azahar.",
+      "autor": "ruben-dario",
+      "procedencia": "",
+      "poema": "a-margarita-debayle",
       "activa": true
     }
   ]
