@@ -2,6 +2,7 @@
 titulo: El río y la nube
 resumen: "«El río y la nube», de Manuel Felipe Rugeles: un río se rebela contra su destino de morir en el mar, y una nube le recuerda la ley del agua."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-el-rio-y-la-nube.png
 borrador: false
 tipo: romance
 movimiento: contemporaneo

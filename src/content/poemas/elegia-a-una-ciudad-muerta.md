@@ -2,6 +2,7 @@
 titulo: Elegía a una ciudad muerta
 resumen: "«Elegía a una ciudad muerta», de Manuel Felipe Rugeles: el poeta recorre una ciudad arrasada, recuerda la vida que tuvo y ve pasar por sus ruinas el viento de la esperanza."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-elegia-a-una-ciudad-muerta.png
 borrador: false
 tipo: elegia
 movimiento: contemporaneo

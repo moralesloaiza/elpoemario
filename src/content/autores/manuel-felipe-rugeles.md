@@ -7,6 +7,8 @@ nacimiento: 1903
 muerte: 1959
 lugar_nacimiento: San Cristóbal, Táchira, Venezuela
 lugar_muerte: Caracas, Venezuela
+imagen: ../../assets/uploads/autor-manuel-felipe-rugeles.png
+foco: 33
 sameAs:
   - https://en.wikipedia.org/wiki/Manuel_Felipe_Rugeles
 ---

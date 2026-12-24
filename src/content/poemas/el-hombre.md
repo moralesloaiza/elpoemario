@@ -2,6 +2,7 @@
 titulo: El hombre
 resumen: "«El hombre», de Manuel Felipe Rugeles: el vencedor y el vencido, el bandido y el mártir son un mismo hombre a lo largo de los siglos."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-el-hombre.png
 borrador: false
 tipo: polimetrico
 movimiento: contemporaneo

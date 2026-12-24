@@ -2,6 +2,7 @@
 titulo: La aldea
 resumen: "«La aldea», de Manuel Felipe Rugeles: el poeta recuerda la niñez encerrada entre cuatro horizontes y el camino que lo llevó fuera de su aldea."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-la-aldea.png
 borrador: false
 tipo: romance
 movimiento: contemporaneo
