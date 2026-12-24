@@ -2,6 +2,8 @@
 titulo: "Aquí en silencio"
 resumen: "«Aquí en silencio», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer cuida el sueño de un niño ajeno y siente que podría ser su madre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-aqui-en-silencio.png
+foco: 18
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "No me dio tiempo para pensar"
 resumen: "«No me dio tiempo para pensar», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una muchacha amanece casada, sin saber si fue un sueño o un aire de primavera."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-no-me-dio-tiempo-para-pensar.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

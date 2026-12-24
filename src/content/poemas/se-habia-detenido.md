@@ -2,6 +2,7 @@
 titulo: "Se había detenido"
 resumen: "«Se había detenido», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre se detiene ante una muchacha, y ella no huye ni dice lo que su madre le enseñó."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-se-habia-detenido.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

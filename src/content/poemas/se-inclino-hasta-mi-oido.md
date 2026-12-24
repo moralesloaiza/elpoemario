@@ -2,6 +2,7 @@
 titulo: "Se inclinó hasta mi oído"
 resumen: "«Se inclinó hasta mi oído», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre se acerca sin decir nada, y ese instante le basta a la mujer como una eternidad."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-se-inclino-hasta-mi-oido.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

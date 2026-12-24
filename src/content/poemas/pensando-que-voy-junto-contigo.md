@@ -2,6 +2,7 @@
 titulo: "Pensando que voy junto contigo"
 resumen: "«Pensando que voy junto contigo», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer camina sin cansancio tras su amado, hasta que la tierra los convierta en flor."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-pensando-que-voy-junto-contigo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

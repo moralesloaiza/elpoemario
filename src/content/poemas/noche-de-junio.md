@@ -2,6 +2,7 @@
 titulo: "Noche de junio"
 resumen: "«Noche de junio», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una novia coronada de cayenas llora de alegría y espera el hijo que nacerá en marzo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-noche-de-junio.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

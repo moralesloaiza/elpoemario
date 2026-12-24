@@ -2,6 +2,7 @@
 titulo: "Te seguiré, rey mío"
 resumen: "«Te seguiré, rey mío», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer promete seguir a su señor a través de la noche y de los días."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-te-seguire-rey-mio.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

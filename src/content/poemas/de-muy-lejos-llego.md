@@ -2,6 +2,7 @@
 titulo: "De muy lejos llegó"
 resumen: "«De muy lejos llegó», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un forastero deja a todos los que salen a recibirlo y sigue a la mujer que estaba olvidada."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-de-muy-lejos-llego.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

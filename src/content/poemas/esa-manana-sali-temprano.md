@@ -2,6 +2,8 @@
 titulo: "Esa mañana salí temprano"
 resumen: "«Esa mañana salí temprano», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer se adorna para quien no la esperaba y vuelve sola por la playa."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-esa-manana-sali-temprano.png
+foco: 3
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

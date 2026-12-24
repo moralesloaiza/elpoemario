@@ -2,6 +2,7 @@
 titulo: "Se ha acercado el pordiosero"
 resumen: "«Se ha acercado el pordiosero», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre pobre queda ante una casa llena de risas y no se atreve a llamar."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-se-ha-acercado-el-pordiosero.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia
