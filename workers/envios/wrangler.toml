@@ -19,11 +19,25 @@ routes = [
 [[send_email]]
 name = "CORREO"
 
+# Correos de lectores pendientes de aviso (se borran al avisar o a los 12 meses).
+# Sustituye el id por el del almacén KV creado en el panel.
+[[kv_namespaces]]
+binding = "AVISOS"
+id = "ID_DEL_ALMACEN_KV"
+
+# Cada hora comprueba si se ha publicado alguna carta pendiente.
+[triggers]
+crons = ["17 * * * *"]
+
 [vars]
 SITE_URL = "https://elpoemario.com"
 # Remitente: cualquier dirección del dominio con Email Routing activo.
 REMITENTE = "formulario@elpoemario.com"
+# Aviso al lector (Resend): remitente y dirección a la que llegan las respuestas.
+REMITENTE_AVISOS = "cartas@elpoemario.com"
+RESPUESTAS = "contacto@elpoemario.com"
 
 # Secretos (wrangler secret put …):
 #   TURNSTILE_SECRET  clave secreta del widget Turnstile
 #   DESTINO           dirección de destino verificada en Email Routing
+#   RESEND_API_KEY    clave de Resend con permiso solo de envío

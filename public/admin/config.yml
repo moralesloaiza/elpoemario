@@ -292,6 +292,7 @@ collections:
 
       # --- Campos exclusivos de correspondencia ---
       - { name: "remitente", label: "Remitente", widget: "string", required: false, hint: "Solo correspondencia. Nombre publicable del autor de la carta; usa 'Un lector' para cartas anónimas. Obligatorio si Tipo = Correspondencia." }
+      - { name: "referencia", label: "Referencia del aviso", widget: "string", required: false, pattern: ['^carta-[0-9a-f]{16}$', 'Copia la referencia tal como llega con la carta (carta-…)'], hint: "Solo correspondencia. Cópiala del mensaje con el que llegó la carta: al publicarse, el lector recibe un aviso. Nunca pongas aquí su correo." }
       - name: "poema_referido"
         label: "Poema referido"
         widget: "relation"

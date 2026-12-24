@@ -6,7 +6,7 @@ descripcion: Cómo trata El Poemario los datos personales de quienes nos leen, n
 ---
 *El Poemario* es una antología de poesía sin publicidad ni cuentas de usuario. Tratamos muy pocos datos personales, y solo para lo que se explica aquí.
 
-*Última actualización: 6 de diciembre de 2026.*
+*Última actualización: 24 de diciembre de 2026.*
 
 ## Quién es el responsable
 
@@ -16,7 +16,7 @@ Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Mont
 
 **Si nos envías un texto con el formulario.** Tu nombre, tu correo, el texto y los datos que lo acompañan (título, autor, procedencia, firma y la nota opcional). El formulario no los guarda en ninguna base de datos: nos llegan como un correo a nuestro buzón.
 
-**Si nos escribes desde [Escríbenos](/correspondencia/).** Tu firma, tu correo, el asunto, el poema al que te refieres, si lo indicas, y tu carta. Igual que el formulario de envío, nos llega como un correo y no se guarda en ninguna base de datos.
+**Si nos escribes desde [Escríbenos](/correspondencia/).** Tu firma, tu correo, el asunto, el poema al que te refieres, si lo indicas, y tu carta. Igual que el formulario de envío, nos llega como un correo. Si nos autorizas a publicar la carta, guardamos además tu dirección de correo en un almacén privado, solo para avisarte cuando se publique.
 
 **Si nos escribes por correo.** Tu dirección y lo que nos cuentes en el mensaje.
 
@@ -28,6 +28,7 @@ Alejandro de Morales y Loaiza, director de *El Poemario*, con residencia en Mont
 
 - Leer y valorar el texto que nos envías y, si encaja en la antología, publicarlo.
 - Responderte, tanto si lo publicamos como si no.
+- Avisarte por correo cuando se publique tu carta.
 - Mantener el sitio seguro y saber, de forma agregada, cuántas visitas recibe.
 
 Nunca vendemos ni cedemos tus datos, ni los usamos para enviarte publicidad.
@@ -44,15 +45,17 @@ Si publicamos tu texto, solo aparecen el texto y la firma que elijas. Una carta 
 
 - Si no publicamos tu texto o tu carta, borramos tu mensaje a los doce meses.
 - Si lo publicamos, conservamos tus datos de contacto mientras el texto siga en la antología, para poder avisarte de cualquier cambio.
+- La dirección guardada para avisarte de la publicación de tu carta se borra del almacén al enviarte el aviso o, si no la publicamos, a los doce meses.
 - Los datos técnicos los conserva Cloudflare durante el tiempo que fija su propia política.
 
 ## Quién más interviene
 
-- **Cloudflare, Inc.** aloja el sitio, envía los formularios a nuestro buzón y presta los servicios de estadística y Turnstile.
+- **Cloudflare, Inc.** aloja el sitio, envía los formularios a nuestro buzón, guarda la dirección para el aviso de publicación y presta los servicios de estadística y Turnstile.
+- **Resend** envía el aviso de que tu carta se ha publicado. Recibe tu dirección de correo y el texto del aviso.
 - **GitHub, Inc.** aloja los textos de la antología y el panel editorial.
 - **Spotify**: algunos poemas incluyen un reproductor de nuestro pódcast. Al cargarse, Spotify puede instalar sus propias *cookies*; consulta su política de privacidad.
 
-Estas empresas pueden tratar los datos fuera de tu país, incluido Estados Unidos. Cloudflare y GitHub se acogen al Marco de Privacidad de Datos UE-EE. UU. y aplican cláusulas contractuales tipo.
+Estas empresas pueden tratar los datos fuera de tu país, incluido Estados Unidos. Cloudflare, GitHub y Resend se acogen al Marco de Privacidad de Datos UE-EE. UU. y aplican cláusulas contractuales tipo.
 
 ## Almacenamiento en tu navegador
 
