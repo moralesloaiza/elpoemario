@@ -19,7 +19,7 @@ autor: alejandro-de-morales-y-loaiza
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
-nota_curador: "«Confesiones nocturnas» fue el resultado de hermanar dedicatorias al mismo amor lejano, tórrido e imposible. Existió al principio como un par de prosas puestas en virtuales misivas, sin que les correspondiera nunca nada elevado, más allá del amor circunstancialmente sincero."
+nota_curador: "«Confesiones nocturnas» fue el resultado de hermanar dos dedicatorias a un mismo amor, lejano, tórrido e imposible. Existió al principio como un par de prosas puestas en virtuales misivas. Ella correspondió con igual intensidad, aunque no con iguales palabras: hay quien ama mucho y tiene pocas para decirlo."
 ---
 Confieso que todo pasa
 por lo mucho que la quiero:
