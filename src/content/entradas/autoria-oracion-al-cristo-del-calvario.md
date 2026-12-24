@@ -2,6 +2,7 @@
 titulo: "La «Oración al Cristo del Calvario», ¿es de Gabriela Mistral?"
 resumen: "Un lector advierte que la «Oración al Cristo del Calvario» no es, en su conjunto, de Gabriela Mistral. El cotejo con «Nocturno del descendimiento» le da la razón."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/entrada-autoria-oracion-al-cristo-del-calvario.png
 borrador: false
 curador: Don Alejandro
 es_seudonimo: true
