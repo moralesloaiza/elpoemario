@@ -2,6 +2,7 @@
 titulo: Música triste
 resumen: "«Música triste», de Andrés Mata: ante un amor que se va, el poeta confía en que el corazón rehaga su nido, mientras una mano amada toca un adagio al piano."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-musica-triste.png
 borrador: false
 tipo: polimetrico
 movimiento: modernismo

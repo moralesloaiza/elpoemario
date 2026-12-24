@@ -2,6 +2,7 @@
 titulo: Balada del preso insomne
 resumen: "«Balada del preso insomne», de Leoncio Martínez: un preso político sueña con el exilio, una esposa extranjera y unos nietos libres, sin poder olvidar el sol de su país."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-balada-del-preso-insomne.png
 borrador: false
 tipo: balada
 movimiento: posmodernismo

@@ -7,6 +7,7 @@ nacimiento: 1888
 muerte: 1941
 lugar_nacimiento: Caracas, Venezuela
 lugar_muerte: Caracas, Venezuela
+imagen: ../../assets/uploads/autor-leoncio-martinez.png
 sameAs:
   - https://es.wikipedia.org/wiki/Leoncio_Mart%C3%ADnez
 ---

@@ -7,6 +7,7 @@ nacimiento: 1870
 muerte: 1931
 lugar_nacimiento: Carúpano, Sucre, Venezuela
 lugar_muerte: París, Francia
+imagen: ../../assets/uploads/autor-andres-mata.png
 sameAs:
   - https://es.wikipedia.org/wiki/Andr%C3%A9s_Mata_(poeta)
 ---
