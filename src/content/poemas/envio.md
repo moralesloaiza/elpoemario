@@ -2,6 +2,7 @@
 titulo: Envío
 resumen: "«Envío», de Francisco Pimentel, «Job Pim»: desde la cárcel, un preso pregunta al tirano que no se atreve a matarlo quién de los dos es más fuerte."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-envio.png
 borrador: false
 tipo: silva
 movimiento: posmodernismo

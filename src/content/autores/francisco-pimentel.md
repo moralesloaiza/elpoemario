@@ -7,6 +7,8 @@ nacimiento: 1889
 muerte: 1942
 lugar_nacimiento: Caracas, Venezuela
 lugar_muerte: Caracas, Venezuela
+imagen: ../../assets/uploads/autor-francisco-pimentel.png
+foco: 18
 sameAs:
   - https://es.wikipedia.org/wiki/Job_Pim
 ---

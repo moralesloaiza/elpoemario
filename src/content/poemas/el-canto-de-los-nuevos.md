@@ -2,6 +2,7 @@
 titulo: El canto de los nuevos
 resumen: "«El canto de los nuevos», de Francisco Pimentel, «Job Pim»: una juventud encarcelada desafía al déspota, que no podrá acabar con todos."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-el-canto-de-los-nuevos.png
 borrador: false
 tipo: silva
 movimiento: posmodernismo

@@ -2,6 +2,7 @@
 titulo: Canto de los hijos en marcha
 resumen: "«Canto de los hijos en marcha», de Andrés Eloy Blanco: un hijo que puede morir a manos del poder pide a su madre un entierro sin luto, con caballos, flores y justicia."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-canto-de-los-hijos-en-marcha.png
 borrador: false
 tipo: verso-libre
 movimiento: modernismo
