@@ -4,7 +4,11 @@
 // 1. Acepta solo POST desde elpoemario.com.
 // 2. Valida campos, trampa antispam (honeypot) y el token de Turnstile.
 // 3. Envía un correo de texto plano al equipo con Reply-To del remitente.
-// No guarda nada: los datos solo existen en el correo que llega al buzón.
+// 4. Si el lector autoriza publicar su carta, guarda su correo en KV (AVISOS)
+//    bajo una referencia al azar. Cada hora (scheduled) consulta
+//    /cartas.json y, cuando la referencia aparece en una carta publicada,
+//    avisa al lector con Resend y borra el correo de KV.
+// Nada más se guarda: el resto solo existe en el correo que llega al buzón.
 import { EmailMessage } from 'cloudflare:email';
 
 const LIMITES = {
@@ -115,6 +119,104 @@ async function comprobarTurnstile(entrada, request, env) {
   return Boolean(token) && (await verificarTurnstile(token, ip, env.TURNSTILE_SECRET));
 }
 
+// ---- Aviso al lector cuando se publica su carta ----
+
+const PREFIJO_REF = 'carta-';
+const DOCE_MESES = 365 * 24 * 60 * 60; // segundos; plazo de /privacidad/
+const MAX_AVISOS = 10; // por ejecución; el resto espera a la hora siguiente
+
+// Guarda el correo y devuelve la referencia. Si falta el almacén o falla,
+// devuelve null: la carta debe llegar aunque no haya aviso automático.
+async function guardarAviso(env, correo) {
+  if (!env.AVISOS) return null;
+  const azar = crypto.getRandomValues(new Uint8Array(8));
+  const ref = PREFIJO_REF + [...azar].map((b) => b.toString(16).padStart(2, '0')).join('');
+  try {
+    await env.AVISOS.put(ref, correo, { expirationTtl: DOCE_MESES });
+    return ref;
+  } catch (e) {
+    console.error('No se pudo guardar el aviso:', e && e.message);
+    return null;
+  }
+}
+
+async function borrarAviso(env, ref) {
+  try {
+    await env.AVISOS.delete(ref);
+  } catch (e) {
+    console.error('No se pudo borrar el aviso', ref, e && e.message);
+  }
+}
+
+async function enviarAviso(env, ref, correo, url) {
+  const r = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.RESEND_API_KEY.trim()}`,
+      'Content-Type': 'application/json',
+      'User-Agent': 'elpoemario-envios',
+      // Si el envío salió pero no se pudo borrar de KV, el reintento no
+      // duplica el correo (Resend recuerda la clave 24 horas).
+      'Idempotency-Key': ref,
+    },
+    body: JSON.stringify({
+      from: `El Poemario <${env.REMITENTE_AVISOS}>`,
+      to: [correo],
+      reply_to: env.RESPUESTAS,
+      subject: '¡Tu carta se ha publicado!',
+      text: `¡Tu carta se ha publicado!\n\n¡Léela aquí!\n${url}\n\nGracias por escribirnos.\nEl Poemario`,
+      html: `<p>¡Tu carta se ha publicado!</p><p><a href="${url}">¡Léela aquí!</a></p><p>Gracias por escribirnos.<br>El Poemario</p>`,
+    }),
+  });
+  if (!r.ok) {
+    const res = await r.json().catch(() => ({}));
+    // Solo estado y tipo de error: nunca el correo del lector.
+    console.error('Resend rechazó el aviso', ref, r.status, res.name);
+  }
+  return r.ok;
+}
+
+async function avisarPublicadas(env) {
+  if (!env.AVISOS || !env.RESEND_API_KEY) {
+    console.error('Avisos sin configurar: falta AVISOS o RESEND_API_KEY.');
+    return;
+  }
+  const pendientes = new Set();
+  let cursor;
+  do {
+    const pagina = await env.AVISOS.list({ prefix: PREFIJO_REF, cursor });
+    for (const { name } of pagina.keys) pendientes.add(name);
+    cursor = pagina.list_complete ? undefined : pagina.cursor;
+  } while (cursor);
+  if (!pendientes.size) return;
+
+  // La lista la genera el build del sitio: lo que aparece ya está en línea.
+  const r = await fetch(`${env.SITE_URL}/cartas.json?t=${Date.now()}`);
+  if (!r.ok) {
+    console.error('No se pudo leer cartas.json:', r.status);
+    return;
+  }
+  const publicadas = (await r.json()).filter((c) => pendientes.has(c.referencia));
+
+  for (const { referencia, ruta } of publicadas.slice(0, MAX_AVISOS)) {
+    try {
+      const url = new URL(ruta, env.SITE_URL).href;
+      const pagina = await fetch(url, { method: 'HEAD' });
+      if (!pagina.ok) {
+        console.error('La carta aún no responde:', referencia, pagina.status);
+        continue;
+      }
+      const correo = await env.AVISOS.get(referencia);
+      if (correo && (await enviarAviso(env, referencia, correo, url))) {
+        await borrarAviso(env, referencia);
+      }
+    } catch (e) {
+      // Un fallo no debe impedir los demás avisos; se reintenta en una hora.
+      console.error('Fallo al avisar', referencia, e && e.message);
+    }
+  }
+}
+
 const ERROR_TURNSTILE = 'No pudimos verificar que no eres un robot. Recarga la página e inténtalo de nuevo.';
 
 // Carta de un lector (/correspondencia/). La autorización para publicar es opcional.
@@ -141,6 +243,8 @@ async function procesarCarta(entrada, request, env) {
     return json({ ok: false, error: ERROR_TURNSTILE }, 403);
   }
 
+  const ref = publicar ? await guardarAviso(env, d.correo) : null;
+
   const lineas = [
     `Firma: ${d.firma} (${MODOS[modo]})`,
     `Correo: ${d.correo}`,
@@ -148,6 +252,8 @@ async function procesarCarta(entrada, request, env) {
   if (d.poema) lineas.push(`Poema referido: ${d.poema}`);
   lineas.push(
     `Autoriza publicar la carta: ${publicar ? 'sí' : 'no'}`,
+    ...(ref ? [`Referencia para el aviso (campo «referencia» de la entrada): ${ref}`] : []),
+    ...(publicar && !ref ? ['Sin aviso automático: al publicarla, avisa al lector a mano.'] : []),
     `Fecha: ${new Date().toISOString()}`,
     '',
     '— Carta —',
@@ -158,16 +264,23 @@ async function procesarCarta(entrada, request, env) {
     'El remitente aceptó la política de privacidad (https://elpoemario.com/privacidad/).',
   );
 
-  return enviarCorreo(env, {
+  const respuesta = await enviarCorreo(env, {
     asunto: `[El Poemario · Carta] ${d.asunto}`,
     nombre: d.firma,
     correo: d.correo,
     lineas,
     errorEnvio: 'No pudimos enviar tu carta. Inténtalo más tarde o escríbenos a contacto@elpoemario.com.',
   });
+  // Sin carta en el buzón no habrá nada que avisar.
+  if (ref && !respuesta.ok) await borrarAviso(env, ref);
+  return respuesta;
 }
 
 export default {
+  async scheduled(_evento, env) {
+    await avisarPublicadas(env);
+  },
+
   async fetch(request, env) {
     if (request.method !== 'POST') {
       return json({ ok: false, error: 'Método no permitido.' }, 405);

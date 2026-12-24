@@ -175,6 +175,15 @@ const entradas = defineCollection({
         nombre_real: optionalString(),
         tipo: z.enum(['bitacora', 'correspondencia']).default('bitacora'),
         remitente: optionalString(),
+        // Referencia al azar que asigna el Worker de envíos a cada carta. Permite
+        // avisar al lector cuando se publica, sin que su correo pase por el repo.
+        referencia: z.preprocess(
+          (v) => (typeof v === 'string' ? v.trim() || undefined : (v ?? undefined)),
+          z
+            .string()
+            .regex(/^carta-[0-9a-f]{16}$/, 'La referencia tiene la forma «carta-» y 16 caracteres. Nunca el correo del lector.')
+            .optional(),
+        ),
         poema_referido: z.preprocess(
           (v) => (v === '' || v === null ? undefined : v),
           reference('poemas').optional(),
