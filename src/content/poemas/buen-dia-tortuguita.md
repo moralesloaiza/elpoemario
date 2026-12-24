@@ -2,6 +2,8 @@
 titulo: "Buen día, tortuguita"
 resumen: "«Buen día, tortuguita», de Aquiles Nazoa: un saludo a la tortuga, que es a la vez periquito, abuelita, payasito, borrachito y filósofo del agua."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-buen-dia-tortuguita.png
+foco: 3
 borrador: false
 tipo: silva
 movimiento: contemporaneo

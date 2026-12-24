@@ -2,6 +2,8 @@
 titulo: Exaltación del perro callejero
 resumen: "«Exaltación del perro callejero», de Aquiles Nazoa: elogio del perro sin amo, pobre y libre, frente al perro fino que vive entre cintas y visitas."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-exaltacion-del-perro-callejero.png
+foco: 0
 borrador: false
 tipo: lira
 movimiento: contemporaneo

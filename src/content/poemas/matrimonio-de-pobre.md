@@ -2,6 +2,7 @@
 titulo: Matrimonio de pobre
 resumen: "«Matrimonio de pobre», de Aquiles Nazoa: la boda de Petra, con champaña y azahar, y los vecinos que la comentan desde la calle."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-matrimonio-de-pobre.png
 borrador: false
 tipo: soneto
 movimiento: contemporaneo

@@ -2,6 +2,8 @@
 titulo: Caminos
 resumen: "«Caminos», de Andrés Eloy Blanco: unos presos imaginan cómo salir por la cañería, el agua, la luz y el sol, hasta que otro les muestra el camino sin atajo."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-caminos.png
+foco: 0
 borrador: false
 tipo: verso-libre
 movimiento: modernismo

@@ -2,6 +2,7 @@
 titulo: Milagro
 resumen: "«Milagro», de Manuel Felipe Rugeles: el poeta oye un canto al alba y descubre que lo cierto puede surgir de la nada."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-milagro.png
 borrador: false
 tipo: decima
 movimiento: contemporaneo

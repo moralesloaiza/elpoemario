@@ -2,6 +2,8 @@
 titulo: "¿Serás el hijo fiel?"
 resumen: "«¿Serás el hijo fiel?», de Manuel Felipe Rugeles: un padre mira jugar a su hijo único y se pregunta por el hombre que será."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-seras-el-hijo-fiel.png
+foco: 3
 borrador: false
 tipo: pareado
 movimiento: contemporaneo

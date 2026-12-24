@@ -2,6 +2,8 @@
 titulo: Silva criolla
 resumen: "«Silva criolla», de Francisco Lazo Martí: el poeta llama a un amigo a dejar los halagos de la ciudad y volver al llano, cuya vida recorre de la primavera a las lluvias."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-silva-criolla.png
+foco: 3
 borrador: false
 tipo: silva
 movimiento: nativismo
