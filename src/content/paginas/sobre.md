@@ -13,7 +13,7 @@ descripcion: "El origen de El Poemario: de una dedicatoria escrita a mano y un
   <p class="fuente"> —Johann Wolfgang von Goethe</p>
 </blockquote>
 
-El 5 de julio de 2009 se publicó por primera vez en Blogger lo que entonces se llamó **Repertorio poético hispanoamericano**, inspirado en la obra de Luis Edgardo Ramírez. Con poca modestia y mucha ambición, el sitio aspiraba a ser lugar de encuentro para bardos, literatos y otros aficionados a la poesía en español. Aunque tuvo un buen comienzo, pasó por altos y bajos hasta resurgir, en 2026, con sitio propio y bajo el discreto título de **El Poemario**.
+El 5 de julio de 2009 se publicó por primera vez en Blogger lo que entonces se llamó **Repertorio poético hispanoamericano**, inspirado en la obra de Luis Edgardo Ramírez. Con poca modestia y mucha ambición, el sitio aspiraba a ser lugar de encuentro para bardos, literatos y otros aficionados a la poesía en español. Aunque tuvo un buen comienzo, pasó por altos y bajos hasta resurgir, en 2026, con sitio propio y bajo el discreto título de **El Poemario**. Lo acompaña un portal hermano, [El Fabulario](https://elfabulario.com/), dedicado a la fábula.
 
 Aquel joven que lo fundó era bastante dogmático: advertía que el repertorio no era un recetario para conquistas apresuradas y se tenía por paladín de la lengua frente a una industria musical que, a su juicio, había arrinconado la poesía. Hoy lo recuerdo con una sonrisa. Lo que sigue en pie es aquella intención: reunir piezas que, por su trascendencia emocional, han acompañado a generaciones de lectores hispanoamericanos.
 
