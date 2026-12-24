@@ -29,7 +29,7 @@ Hemos cotejado la oración con [«Nocturno del descendimiento»](https://www.cer
 > El ímpetu del ruego que traía\
 > se me sume en la boca pedigüeña.
 
-Lo demás, incluidas las preguntas ante los pies, las manos y el corazón del crucificado, y la «llave santa» del final, no está en el poema de Mistral. Tampoco hemos hallado quién lo escribió. Hemos visto el himno sin firma en una recopilación de la *Liturgia de las Horas*; la edición de 1972 que mencionas no la hemos podido consultar.
+Lo demás, incluidas las preguntas ante los pies, las manos y el corazón del crucificado, y la «llave santa» del final, no está en el poema de Mistral. Tampoco hemos hallado quién lo escribió. Hemos visto el himno sin firma en una recopilación de la *Liturgia de las Horas*.
 
 Por eso la [«Oración al Cristo del Calvario»](/poemas/al-cristo-del-calvario/) pasa a figurar como anónima, con una nota que reconoce los versos de Mistral. Si algún lector conoce la mano que completó la plegaria, esta página queda abierta.
 
