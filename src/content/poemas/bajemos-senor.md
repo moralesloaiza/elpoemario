@@ -2,6 +2,7 @@
 titulo: "Bajemos, señor"
 resumen: "«Bajemos, señor», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): al amanecer, una mujer invita a su amado a bajar a ver el rocío de oro."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-bajemos-senor.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

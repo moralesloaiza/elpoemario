@@ -2,6 +2,7 @@
 titulo: "Dejó su reino"
 resumen: "«Dejó su reino», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un señor deja su reino para sentarse en el campo como un campesino más."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-dejo-su-reino.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

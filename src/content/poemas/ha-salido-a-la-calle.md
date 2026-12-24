@@ -2,6 +2,7 @@
 titulo: "Ha salido a la calle"
 resumen: "«Ha salido a la calle», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): a solas en casa, entre las zapatillas y la pipa del ausente, la mujer se siente mirada."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-ha-salido-a-la-calle.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Me da miedo tu casa"
 resumen: "«Me da miedo tu casa», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una muchacha compadece a quien vive solo en un palacio y no puede salir a jugar."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-me-da-miedo-tu-casa.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

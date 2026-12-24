@@ -2,6 +2,7 @@
 titulo: "En silencio tú me llamaste"
 resumen: "«En silencio tú me llamaste», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre llama a la mujer sin palabras, y al irse deja la mañana llena de luz."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-en-silencio-tu-me-llamaste.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

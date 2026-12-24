@@ -2,6 +2,7 @@
 titulo: "No atinaba a verme"
 resumen: "«No atinaba a verme», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): en la noche cerrada un hombre le dice a la mujer que es hermosa, y el alba la encuentra vencida."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-no-atinaba-a-verme.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

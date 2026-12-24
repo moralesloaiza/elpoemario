@@ -2,6 +2,7 @@
 titulo: "Tú pasaste a mi lado"
 resumen: "«Tú pasaste a mi lado», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre pasa sin mirar a la mujer, y ella lo sigue pegada a sus ojos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-tu-pasaste-a-mi-lado.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

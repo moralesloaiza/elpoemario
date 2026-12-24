@@ -2,6 +2,7 @@
 titulo: "Hasta el mismo silencio he llegado"
 resumen: "«Hasta el mismo silencio he llegado», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): en el abandono, una voz llega a la mujer sin que ella sepa desde dónde."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-hasta-el-mismo-silencio-he-llegado.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

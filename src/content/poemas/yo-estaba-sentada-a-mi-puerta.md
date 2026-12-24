@@ -2,6 +2,7 @@
 titulo: "Yo estaba sentada a mi puerta"
 resumen: "«Yo estaba sentada a mi puerta», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer ve pasar entre galas al señor que esperaba desde niña, y llora de vergüenza y de júbilo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-yo-estaba-sentada-a-mi-puerta.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

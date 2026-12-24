@@ -2,6 +2,7 @@
 titulo: "Cantabas muy bajito"
 resumen: "«Cantabas muy bajito», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): tendida junto al hombre que canta casi sin palabras, la mujer siente miedo y se desvanece."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-cantabas-muy-bajito.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

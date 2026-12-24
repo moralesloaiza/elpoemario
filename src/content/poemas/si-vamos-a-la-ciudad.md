@@ -2,6 +2,7 @@
 titulo: "Si vamos a la ciudad"
 resumen: "«Si vamos a la ciudad», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una pareja casada sin papeles ni iglesia entra en la ciudad de la mano, como en el campo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-si-vamos-a-la-ciudad.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia
