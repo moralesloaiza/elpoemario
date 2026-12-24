@@ -371,7 +371,7 @@ collections:
 
   - name: "frases"
     label: "Frases"
-    description: "Frases breves para la «Frase del día» de la portada. Cambia a medianoche y sigue el orden de esta lista; al terminar, vuelve a empezar. Arrastra para reordenar. Todas las activas se reúnen en /frases/, una página sin enlaces que no aparece en Google."
+    description: "Frases breves para la «Frase del día», que sale sobre el pie de todas las páginas salvo las de los poemas. Cambia a medianoche y sigue el orden de esta lista; al terminar, vuelve a empezar. Arrastra para reordenar. Todas las activas se reúnen en /frases/, una página sin enlaces que no aparece en Google."
     editor:
       preview: false
     files:

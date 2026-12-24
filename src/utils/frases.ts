@@ -2,7 +2,7 @@ import { getCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import datos from '../data/frases.json';
 
-// Frases de la «Frase del día» (portada) y de /frases/. Se editan en el panel,
+// Frases de la «Frase del día» (pie de página) y de /frases/. Se editan en el panel,
 // en «Frases»; el orden de la lista es el orden en que salen.
 
 // Decap guarda los campos opcionales vacíos como "" o null.
@@ -30,8 +30,7 @@ export interface Frase {
   href?: string;
 }
 
-/** Frases activas, en el orden de la lista. */
-export async function getFrases(): Promise<Frase[]> {
+async function cargarFrases(): Promise<Frase[]> {
   const autores = new Map((await getCollection('autores')).map((a) => [a.id, a.data.nombre]));
   const poemas = new Map((await getCollection('poemas')).map((p) => [p.id, p.data]));
 
@@ -56,4 +55,13 @@ export async function getFrases(): Promise<Frase[]> {
         href: poema && !poema.borrador ? `/poemas/${f.poema}/` : undefined,
       };
     });
+}
+
+let cargadas: Promise<Frase[]> | undefined;
+
+/** Frases activas, en el orden de la lista. Se cargan una sola vez por
+    compilación: las pide el pie de cada página. */
+export function getFrases(): Promise<Frase[]> {
+  if (import.meta.env.DEV) return cargarFrases();
+  return (cargadas ??= cargarFrases());
 }

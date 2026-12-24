@@ -1,9 +1,11 @@
 ---
 import { getFrases } from '../utils/frases';
 
-// «Frase del día» de la portada: una frase fija que cambia a medianoche, hora
-// local del lector, siguiendo el orden de la lista (src/data/frases.json).
+// «Frase del día», sobre el pie de página: una frase fija que cambia a
+// medianoche, hora local del lector, siguiendo el orden de la lista (src/data/frases.json).
 // Posición = días desde el 1-1-1970 según la fecha local, módulo el total.
+// data-nosnippet: se repite en muchas páginas y no debe salir en los
+// resultados de Google como resumen de ninguna.
 // El HTML trae la frase del día de la compilación, por si JavaScript falla.
 const frases = await getFrases();
 const inicial = frases[Math.floor(Date.now() / 86_400_000) % frases.length];
@@ -12,7 +14,7 @@ const json = JSON.stringify(frases).replace(/</g, '\\u003c');
 ---
 
 {inicial && (
-  <section class="frase-dia" aria-label="Frase del día">
+  <section class="frase-dia" aria-label="Frase del día" data-nosnippet>
     <figure>
       <blockquote>
         {inicial.parrafos.map((p) => <p>{p}</p>)}
@@ -52,8 +54,9 @@ const json = JSON.stringify(frases).replace(/</g, '\\u003c');
 
 <style>
   .frase-dia {
-    max-width: 36rem;
-    margin: var(--space-2xl) auto 0;
+    max-width: 32rem;
+    margin: 0 auto;
+    padding-inline: var(--space-container);
     text-align: center;
   }
   .frase-dia figure,
@@ -67,16 +70,16 @@ const json = JSON.stringify(frases).replace(/</g, '\\u003c');
     margin: 0 0 0.6em;
     font-family: var(--font-prose);
     font-style: italic;
-    font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.45rem);
+    font-size: var(--fs-md);
     line-height: 1.5;
-    color: var(--text);
+    color: var(--text-muted);
     white-space: pre-line;
     text-wrap: balance;
   }
   .frase-dia figcaption {
     margin-top: var(--space-sm);
     font-family: var(--font-meta);
-    font-size: 0.75rem;
+    font-size: var(--fs-3xs);
     letter-spacing: var(--ls-wider);
     text-transform: uppercase;
     color: var(--oro-texto);

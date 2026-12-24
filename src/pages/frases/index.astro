@@ -9,7 +9,7 @@ import { getFrases } from '../../utils/frases';
 const frases = await getFrases();
 ---
 
-<Base titulo="Frases · El Poemario" descripcion="Las frases del día de El Poemario.">
+<Base fraseDelDia={false} titulo="Frases · El Poemario" descripcion="Las frases del día de El Poemario.">
   <meta slot="head" name="robots" content="noindex" />
   <h1>Frases</h1>
   <ol class="frases" role="list">
