@@ -1,0 +1,93 @@
+---
+import { getFrases } from '../utils/frases';
+
+// «Frase del día» de la portada: una frase fija que cambia a medianoche, hora
+// local del lector, siguiendo el orden de la lista (src/data/frases.json).
+// Posición = días desde el 1-1-1970 según la fecha local, módulo el total.
+// El HTML trae la frase del día de la compilación, por si JavaScript falla.
+const frases = await getFrases();
+const inicial = frases[Math.floor(Date.now() / 86_400_000) % frases.length];
+// «<» escapado: el JSON va dentro de una etiqueta <script>.
+const json = JSON.stringify(frases).replace(/</g, '\\u003c');
+---
+
+{inicial && (
+  <section class="frase-dia" aria-label="Frase del día">
+    <figure>
+      <blockquote>
+        {inicial.parrafos.map((p) => <p>{p}</p>)}
+      </blockquote>
+      <figcaption>
+        {inicial.href ? <a href={inicial.href}>{inicial.firma}</a> : inicial.firma}
+      </figcaption>
+    </figure>
+    <script is:inline type="application/json" id="frases-datos" set:html={json} />
+    {/* En línea y justo tras la figura: elige la frase antes del primer pintado. */}
+    <script is:inline>
+      (function () {
+        var frases = JSON.parse(document.getElementById('frases-datos').textContent);
+        var hoy = new Date();
+        var dia = Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 86400000;
+        var frase = frases[dia % frases.length];
+        var figura = document.querySelector('.frase-dia figure');
+        figura.querySelector('blockquote').replaceChildren.apply(
+          figura.querySelector('blockquote'),
+          frase.parrafos.map(function (texto) {
+            var p = document.createElement('p');
+            p.textContent = texto;
+            return p;
+          })
+        );
+        var firma = frase.firma;
+        if (frase.href) {
+          firma = document.createElement('a');
+          firma.href = frase.href;
+          firma.textContent = frase.firma;
+        }
+        figura.querySelector('figcaption').replaceChildren(firma);
+      })();
+    </script>
+  </section>
+)}
+
+<style>
+  .frase-dia {
+    max-width: 36rem;
+    margin: var(--space-2xl) auto 0;
+    text-align: center;
+  }
+  .frase-dia figure,
+  .frase-dia blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  /* :global en los hijos: el script los recrea sin el atributo de ámbito. */
+  .frase-dia blockquote :global(p) {
+    margin: 0 0 0.6em;
+    font-family: var(--font-prose);
+    font-style: italic;
+    font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.45rem);
+    line-height: 1.5;
+    color: var(--text);
+    white-space: pre-line;
+    text-wrap: balance;
+  }
+  .frase-dia figcaption {
+    margin-top: var(--space-sm);
+    font-family: var(--font-meta);
+    font-size: 0.75rem;
+    letter-spacing: var(--ls-wider);
+    text-transform: uppercase;
+    color: var(--oro-texto);
+  }
+  .frase-dia figcaption :global(a) {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: none;
+  }
+  .frase-dia figcaption :global(a:hover),
+  .frase-dia figcaption :global(a:focus-visible) {
+    color: var(--oro);
+  }
+</style>

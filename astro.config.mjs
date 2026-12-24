@@ -21,7 +21,8 @@ export default defineConfig({
       // /buscar/ es una SERP (resultados de búsqueda), no contenido
       // indexable. Se excluye del sitemap para evitar que Google la
       // rastree como página de contenido.
-      filter: (page) => !page.endsWith('/buscar/'),
+      // /frases/ es una página sin listar (noindex): tampoco se anuncia.
+      filter: (page) => !page.endsWith('/buscar/') && !page.endsWith('/frases/'),
       serialize(item) {
         const ruta = decodeURI(new URL(item.url).pathname);
         const lastmod = LASTMOD.get(ruta);

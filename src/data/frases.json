@@ -1,0 +1,81 @@
+{
+  "frases": [
+    {
+      "texto": "Ámame, ámame sin condiciones. Ámame limpiamente, que solo quiero ser amado de la forma en que lo haces tú.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Esto es amor, quien lo probó lo sabe.",
+      "autor": "lope-de-vega",
+      "procedencia": "",
+      "poema": "desmayarse-atreverse-estar-furioso",
+      "activa": true
+    },
+    {
+      "texto": "Quiero dedicar el resto de mis días a ser feliz contigo y a hacerte feliz. Si no encuentro la manera, seré feliz buscándola.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Polvo serán, mas polvo enamorado.",
+      "autor": "francisco-de-quevedo",
+      "procedencia": "",
+      "poema": "amor-constante-mas-alla-de-la-muerte",
+      "activa": true
+    },
+    {
+      "texto": "Dios me concede que en esta lejanía pueda amarte castamente, serenamente… humildemente.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Caminante, no hay camino,\nsino estelas en la mar.",
+      "autor": "antonio-machado",
+      "procedencia": "",
+      "poema": "caminante-no-hay-camino",
+      "activa": true
+    },
+    {
+      "texto": "Estás llena de esas cosas sencillas y bonitas cuyo recuerdo solo tiene por efecto una breve pero muy franca sonrisa.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "Nuestras vidas son los ríos\nque van a dar en la mar\nque es el morir.",
+      "autor": "jorge-manrique",
+      "procedencia": "",
+      "poema": "coplas-a-la-muerte-de-su-padre",
+      "activa": true
+    },
+    {
+      "texto": "Hay personas con sentimientos tan sublimes, con amores tan elevados, que, si en algún tiempo fueran capaces de escribirlos, superarían con mucho los idilios más bellos de la historia.",
+      "autor": "alejandro-de-morales-y-loaiza",
+      "procedencia": "en una carta",
+      "poema": "",
+      "activa": true
+    },
+    {
+      "texto": "¡Vida, nada me debes! ¡Vida, estamos en paz!",
+      "autor": "amado-nervo",
+      "procedencia": "",
+      "poema": "en-paz",
+      "activa": true
+    },
+    {
+      "texto": "Es tan corto el amor, y es tan largo el olvido.",
+      "autor": "pablo-neruda",
+      "procedencia": "",
+      "poema": "poema-20",
+      "activa": true
+    }
+  ]
+}

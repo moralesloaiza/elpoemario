@@ -369,6 +369,29 @@ collections:
               - { name: "slug", label: "Slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Minúsculas sin tildes ni eñes, con guion como separador (p. ej. romance-heroico).'], hint: "Se guarda en los poemas y forma la URL. No lo cambies si ya hay poemas que lo usan." }
               - { name: "definicion", label: "Definición", widget: "text", required: false, hint: "Una línea que explique el valor. Ayuda a elegir bien al catalogar." }
 
+  - name: "frases"
+    label: "Frases"
+    description: "Frases breves para la «Frase del día» de la portada. Cambia a medianoche y sigue el orden de esta lista; al terminar, vuelve a empezar. Arrastra para reordenar. Todas las activas se reúnen en /frases/, una página sin enlaces que no aparece en Google."
+    editor:
+      preview: false
+    files:
+      - name: "lista"
+        label: "Frase del día"
+        file: "src/data/frases.json"
+        fields:
+          - name: "frases"
+            label: "Frases"
+            label_singular: "Frase"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.texto}} — {{fields.autor}}"
+            fields:
+              - { name: "texto", label: "Texto", widget: "text", hint: "Sin comillas: se añaden solas. Conviene que no pase de unos 220 caracteres. Salto de línea = verso nuevo; línea en blanco = párrafo nuevo." }
+              - { name: "autor", label: "Autor", widget: "relation", collection: "autores", value_field: "{{slug}}", search_fields: ["nombre"], display_fields: ["nombre"], hint: "Debe tener ficha de autor." }
+              - { name: "poema", label: "Poema de origen", widget: "relation", collection: "poemas", value_field: "{{slug}}", search_fields: ["titulo"], display_fields: ["titulo"], required: false, hint: "Si la frase sale de un poema del sitio: la firma muestra su título y enlaza a él." }
+              - { name: "procedencia", label: "Procedencia", widget: "string", required: false, hint: "Solo si no hay poema de origen. Va tras el nombre del autor, p. ej. «en una carta»." }
+              - { name: "activa", label: "Activa", widget: "boolean", default: true, required: false, hint: "Desmárcala para retirar la frase sin borrarla." }
+
   - name: "destacado"
     label: "Destacado de la home"
     description: "Singleton: el elemento curado que aparece destacado en la home. Solo uno activo a la vez. Polimórfico (poema, entrada o autor)."
