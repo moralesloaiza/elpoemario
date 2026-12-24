@@ -1,11 +1,11 @@
 ---
 titulo: Oración al Cristo del Calvario
-resumen: "«Oración al Cristo del Calvario», atribuida a Gabriela Mistral: quien venía a pedir por su cuerpo enfermo calla ante las heridas del crucificado y solo pide aprender que el dolor es la llave de su puerta."
+resumen: "«Oración al Cristo del Calvario», himno anónimo atribuido a menudo a Gabriela Mistral: quien venía a pedir por su cuerpo enfermo calla ante las heridas del crucificado y solo pide aprender que el dolor es la llave de su puerta."
 fecha: 2026-11-25
+fecha_actualizada: 2026-12-23
 ilustracion: ../../assets/uploads/poema-al-cristo-del-calvario.png
 borrador: false
 tipo: verso-libre
-movimiento: modernismo
 temas:
   - fe
   - dolor
@@ -15,7 +15,8 @@ motivos:
   - cruz
   - mano
   - corazon
-autor: gabriela-mistral
+autor: anonimo
+nota_curador: "Circula como obra de Gabriela Mistral, pero solo la primera estrofa y casi toda la cuarta proceden, con leves cambios, de su «Nocturno del descendimiento» (*Tala*, 1938). El resto es de mano desconocida; el conjunto figura sin firma entre los himnos de la *Liturgia de las Horas*. Debemos la advertencia a [la carta de un lector](/entradas/autoria-oracion-al-cristo-del-calvario/)."
 curador: Don Alejandro
 es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
