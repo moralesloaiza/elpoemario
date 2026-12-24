@@ -21,7 +21,7 @@ José Cuenca
 
 Estimado José:
 
-Tienes razón, y te la damos con gratitud: tu carta es la primera que publica El Poemario.
+Tienes razón, y te la damos con gratitud: tu carta es la primera que publica El Poemario. También agradecemos el artículo que nos enlazas, del blog *Mentiras repetidas, mentiras de internet*, que nos puso sobre la pista.
 
 Hemos cotejado la oración con [«Nocturno del descendimiento»](https://www.cervantesvirtual.com/obra-visor/tala--1/html/ff25d1ee-82b1-11df-acc7-002185ce6064_8.html), que Gabriela Mistral dedicó a Victoria Ocampo en *Tala* (1938). La primera estrofa es suya, salvo el verso inicial: donde ella escribió «Cristo del Campo, “Cristo de Calvario”», la oración dice «En esta tarde, Cristo del Calvario». También la cuarta estrofa le debe casi todo. En el *Nocturno* se lee:
 
