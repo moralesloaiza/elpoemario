@@ -7,6 +7,7 @@ nacimiento: 1869
 muerte: 1909
 lugar_nacimiento: Calabozo, Guárico, Venezuela
 lugar_muerte: Maiquetía, Venezuela
+imagen: ../../assets/uploads/autor-francisco-lazo-marti.png
 sameAs:
   - https://es.wikipedia.org/wiki/Francisco_Lazo_Mart%C3%AD
   - https://www.wikidata.org/wiki/Q5866500
