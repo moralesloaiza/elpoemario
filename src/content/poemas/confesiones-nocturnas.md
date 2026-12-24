@@ -2,6 +2,7 @@
 titulo: Confesiones nocturnas
 resumen: "Un enamorado confiesa cuánto la quiere: teme que el cielo y la tierra se abran si la nombra o la mira, y pide morir al instante si llega a olvidarla."
 fecha: 2026-12-24
+ilustracion: ../../assets/uploads/poema-confesiones-nocturnas.png
 borrador: false
 tipo: copla
 movimiento: contemporaneo
