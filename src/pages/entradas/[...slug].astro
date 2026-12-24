@@ -48,7 +48,7 @@ const volver = esCarta
   : { href: '/entradas/', label: '← Bitácora' };
 ---
 
-<Base titulo={`${titulo} · El Poemario`} descripcion={descripcion} heroInmersivo={conHero}>
+<Base fraseDelDia={false} titulo={`${titulo} · El Poemario`} descripcion={descripcion} heroInmersivo={conHero}>
   {conHero && (
     <HeroInmersivo slot="hero" imagen={ilustracion} foco={foco} align="left" maxAncho="54rem">
       <p class="hero-eyebrow">
