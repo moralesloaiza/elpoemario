@@ -259,6 +259,11 @@
       "slug": "lluvia",
       "nombre": "La lluvia",
       "definicion": "La lluvia como figura o ambiente del poema."
+    },
+    {
+      "slug": "animal",
+      "nombre": "Un animal",
+      "definicion": "Un animal como figura del poema, cuando no es caballo ni ave."
     }
   ]
 }

@@ -69,6 +69,11 @@
       "slug": "popular-tradicional",
       "nombre": "Popular y tradicional",
       "definicion": "Poesía anónima de transmisión oral: coplas, romances, canciones."
+    },
+    {
+      "slug": "nativismo",
+      "nombre": "Nativismo",
+      "definicion": "Poesía hispanoamericana que hace del paisaje y la vida del campo propio su materia."
     }
   ]
 }
