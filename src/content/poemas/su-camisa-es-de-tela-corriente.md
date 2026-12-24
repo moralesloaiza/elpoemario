@@ -2,6 +2,7 @@
 titulo: "Su camisa es de tela corriente"
 resumen: "«Su camisa es de tela corriente», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre sin nombre ni rostro pasa junto a la mujer y ella vuelve a arder."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-su-camisa-es-de-tela-corriente.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

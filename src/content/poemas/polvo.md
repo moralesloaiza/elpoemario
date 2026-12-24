@@ -2,6 +2,8 @@
 titulo: "Polvo"
 resumen: "«Polvo», de María Calcaño («Alas fatales», 1935): una mujer quiere morir sin campanas ni llanto y volver en cielo, nube, mariposa o río."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-polvo.png
+foco: 20
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

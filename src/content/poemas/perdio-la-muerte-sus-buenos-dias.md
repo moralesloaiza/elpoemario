@@ -2,6 +2,7 @@
 titulo: "Perdió la muerte sus buenos días"
 resumen: "«Perdió la muerte sus buenos días», de María Calcaño («Entre la luna y los hombres», 1961): una mujer enferma se queja de la muerte moderna, de clínica y laboratorio, y echa de menos la antigua."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-perdio-la-muerte-sus-buenos-dias.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "La mujer de fuego"
 resumen: "«La mujer de fuego», de María Calcaño («La hermética maravillada», 1938): una mujer serpiente recibe a un viejo leproso y lo devuelve a la vida, con la cara quemada."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-la-mujer-de-fuego.png
 borrador: false
 tipo: prosa-poetica
 movimiento: vanguardia

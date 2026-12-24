@@ -2,6 +2,8 @@
 titulo: "Laberinto"
 resumen: "«Laberinto», de María Calcaño («Alas fatales», 1935): una mujer oye de noche los pasos de un hombre bajo su ventana, tan cerca y tan lejos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-laberinto.png
+foco: 17
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

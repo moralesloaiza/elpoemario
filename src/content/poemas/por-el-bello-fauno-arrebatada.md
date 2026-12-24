@@ -2,6 +2,7 @@
 titulo: "Por el bello fauno arrebatada"
 resumen: "«Por el bello fauno arrebatada», de María Calcaño («Entre la luna y los hombres», 1961): una mujer sigue unas algas y el mar la arrebata como un fauno."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-por-el-bello-fauno-arrebatada.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Tercera vigilia"
 resumen: "«Tercera vigilia», de María Calcaño («Entre la luna y los hombres», 1961): una mujer espera en la noche a quien la amó y le pide que la quiera otra vez, para saber que existe."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-tercera-vigilia.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

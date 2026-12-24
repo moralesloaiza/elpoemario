@@ -2,6 +2,7 @@
 titulo: "Cosmos"
 resumen: "«Cosmos», de María Calcaño («Alas fatales», 1935): una mujer desnuda ante la noche, la espera del alba y la sombra que pesa sobre los amantes."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-cosmos.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

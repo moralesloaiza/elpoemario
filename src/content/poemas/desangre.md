@@ -2,6 +2,7 @@
 titulo: "Desangre"
 resumen: "«Desangre», de María Calcaño («Alas fatales», 1935): una mujer pierde al hijo que esperaba y habla con su propia sangre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-desangre.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

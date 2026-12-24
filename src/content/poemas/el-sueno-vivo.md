@@ -2,6 +2,7 @@
 titulo: "El sueño vivo"
 resumen: "«El sueño vivo», de María Calcaño («Alas fatales», 1935): tras un beso, la mujer queda despierta y aturdida, entre la alegría y el dolor."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-sueno-vivo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

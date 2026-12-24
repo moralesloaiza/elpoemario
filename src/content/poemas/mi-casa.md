@@ -2,6 +2,7 @@
 titulo: "Mi casa"
 resumen: "«Mi casa», de María Calcaño («Alas fatales», 1935): una casa blanca y pobre junto al camino, a la que se va arrimando la ciudad."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-mi-casa.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

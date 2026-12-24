@@ -2,6 +2,7 @@
 titulo: "Puerto"
 resumen: "«Puerto», de María Calcaño («Alas fatales», 1935): una mujer acostumbrada a otros amores encuentra al hombre que la retiene."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-puerto.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Como el viento en un pequeño marco"
 resumen: "«Como el viento en un pequeño marco», de María Calcaño («Entre la luna y los hombres», 1961): ante una acuarela nórdica, la poeta mira a un marinero de espaldas hasta que el hombre se sale del cuadro."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-como-el-viento-en-un-pequeno-marco.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

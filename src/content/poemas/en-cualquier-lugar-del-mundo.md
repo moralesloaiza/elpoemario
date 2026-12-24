@@ -2,6 +2,8 @@
 titulo: "En cualquier lugar del mundo"
 resumen: "«En cualquier lugar del mundo», de María Calcaño («Entre la luna y los hombres», 1961): la poeta destina sus canciones a los muchachos pobres, a los trabajadores y a los niños hambrientos."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-en-cualquier-lugar-del-mundo.png
+foco: 25
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

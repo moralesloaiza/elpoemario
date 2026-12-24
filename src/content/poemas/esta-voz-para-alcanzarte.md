@@ -2,6 +2,7 @@
 titulo: "Esta voz para alcanzarte"
 resumen: "«Esta voz para alcanzarte», de María Calcaño («Entre la luna y los hombres», 1961): una mujer llama al amante ausente e imagina el día de lluvia en que vendrá."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-esta-voz-para-alcanzarte.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

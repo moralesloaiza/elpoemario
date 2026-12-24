@@ -2,6 +2,7 @@
 titulo: "Zeta"
 resumen: "«Zeta», de María Calcaño («Alas fatales», 1935): la mujer imagina su muerte y pide, en lugar de llantos y campanas, un beso y una mentira alegre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-zeta.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

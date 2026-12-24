@@ -2,6 +2,7 @@
 titulo: "Pesadilla"
 resumen: "«Pesadilla», de María Calcaño («Alas fatales», 1935): una mujer sueña que pasa la noche en brazos de su amante y despierta con la vida pendiente de ese sueño."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-pesadilla.png
 borrador: false
 tipo: soneto
 movimiento: vanguardia

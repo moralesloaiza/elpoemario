@@ -2,6 +2,7 @@
 titulo: "El otro rostro"
 resumen: "«El otro rostro», de María Calcaño («Entre la luna y los hombres», 1961): un beso en la oscuridad, una noche igual a las de antes y un hombre que no era el mismo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-otro-rostro.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Piedras preciosas"
 resumen: "«Piedras preciosas», de María Calcaño («Alas fatales», 1935): en un cuarto pobre, la luz de las estrellas cubre la cama y el cuerpo de una mujer que nunca tuvo joyas."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-piedras-preciosas.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

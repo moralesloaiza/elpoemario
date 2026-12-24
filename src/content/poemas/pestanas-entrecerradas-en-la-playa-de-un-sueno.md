@@ -2,6 +2,7 @@
 titulo: "Pestañas entrecerradas en la playa de un sueño"
 resumen: "«Pestañas entrecerradas en la playa de un sueño», de María Calcaño («Entre la luna y los hombres», 1961): cae la tarde en una playa y el mar, enamorado de la tierra, se despereza para alcanzarla."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-pestanas-entrecerradas-en-la-playa-de-un-sueno.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

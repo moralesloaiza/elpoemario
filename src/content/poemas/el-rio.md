@@ -2,6 +2,7 @@
 titulo: "El río"
 resumen: "«El río», de María Calcaño («Alas fatales», 1935): una mujer se entrega a la corriente de un río crecido, que la abraza como un hombre."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-rio.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

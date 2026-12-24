@@ -2,6 +2,7 @@
 titulo: "Hacíamos los dos una sombra pequeña"
 resumen: "«Hacíamos los dos una sombra pequeña», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): dos enamorados jóvenes comparten una sola sombra, hasta que la amargura se les mete por la risa."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-haciamos-los-dos-una-sombra-pequena.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

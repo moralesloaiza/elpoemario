@@ -2,6 +2,7 @@
 titulo: "Poema para una joven judía"
 resumen: "«Poema para una joven judía», de María Calcaño («Entre la luna y los hombres», 1961): llueve frente al retrato de una muchacha ausente, y ella parece seguir viendo la lluvia."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-poema-para-una-joven-judia.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

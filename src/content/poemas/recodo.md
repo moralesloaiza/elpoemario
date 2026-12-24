@@ -2,6 +2,7 @@
 titulo: "Recodo"
 resumen: "«Recodo», de María Calcaño («Alas fatales», 1935): el amor aguarda en un rincón del camino, y después de él queda el dolor."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-recodo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

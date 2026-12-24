@@ -2,6 +2,7 @@
 titulo: "Poema del destino fundamental"
 resumen: "«Poema del destino fundamental», de María Calcaño («Entre la luna y los hombres», 1961): una mujer reconoce en el amor y la maternidad el destino que la une a la tierra."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-poema-del-destino-fundamental.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

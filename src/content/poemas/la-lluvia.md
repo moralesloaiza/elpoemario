@@ -2,6 +2,7 @@
 titulo: "La lluvia"
 resumen: "«La lluvia», de María Calcaño («Alas fatales», 1935): la lluvia persigue, busca y besa a una mujer como lo haría un amante."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-la-lluvia.png
 borrador: false
 tipo: soneto
 movimiento: vanguardia

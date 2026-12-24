@@ -2,6 +2,7 @@
 titulo: "Nardo puro"
 resumen: "«Nardo puro», de María Calcaño («Alas fatales», 1935): una mujer llega de un monte desconocido, deseante y herida, y se compara con la Magdalena."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-nardo-puro.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,8 @@
 titulo: "Había olvidado las muñecas"
 resumen: "«Había olvidado las muñecas», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una muchacha deja sus muñecas de trapo para irse con un hombre, y él se marcha después con el mismo sigilo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-habia-olvidado-las-munecas.png
+foco: 30
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

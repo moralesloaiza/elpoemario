@@ -2,6 +2,7 @@
 titulo: "Cuando me muera"
 resumen: "«Cuando me muera», de María Calcaño («Alas fatales», 1935): la hija pide a su madre que no la entierre en el cementerio, sino bajo los árboles, sin verjas ni cruces."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-cuando-me-muera.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

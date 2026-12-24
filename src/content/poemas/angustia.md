@@ -2,6 +2,8 @@
 titulo: "Angustia"
 resumen: "«Angustia», de María Calcaño («Alas fatales», 1935): el encuentro con una madre pobre y su niño lleva a la mujer a temer por el futuro de su propio hijo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-angustia.png
+foco: 28
 borrador: false
 tipo: silva
 movimiento: vanguardia

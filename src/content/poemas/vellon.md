@@ -2,6 +2,7 @@
 titulo: "Vellón"
 resumen: "«Vellón», de María Calcaño («Alas fatales», 1935): una mujer amanece con el deseo cumplido de tener un hijo."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-vellon.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -8,6 +8,7 @@ muerte: 1956
 siglo: 20
 lugar_nacimiento: Maracaibo, Zulia, Venezuela
 lugar_muerte: Maracaibo, Zulia, Venezuela
+imagen: ../../assets/uploads/autor-maria-calcano.png
 sameAs:
   - https://es.wikipedia.org/wiki/María_Calcaño
   - https://www.wikidata.org/wiki/Q3296427

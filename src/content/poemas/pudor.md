@@ -2,6 +2,7 @@
 titulo: "Pudor"
 resumen: "«Pudor», de María Calcaño («Alas fatales», 1935): una mujer camina entre los hombres del brazo de la vida, y las miradas torpes le rompen la canción."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-pudor.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

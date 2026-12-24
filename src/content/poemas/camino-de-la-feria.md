@@ -2,6 +2,8 @@
 titulo: "Camino de la feria"
 resumen: "«Camino de la feria», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una muchacha iba cantando a la feria; muerto o ausente quien la miraba, ya no le importa."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-camino-de-la-feria.png
+foco: 20
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "Me miró con cariño"
 resumen: "«Me miró con cariño», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): un hombre besa las manos de una muchacha sin conocerla; ella canta, y él se va."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-me-miro-con-carino.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

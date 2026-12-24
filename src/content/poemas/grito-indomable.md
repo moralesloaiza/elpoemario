@@ -2,6 +2,7 @@
 titulo: "Grito indomable"
 resumen: "«Grito indomable», de María Calcaño («Alas fatales», 1935): la mujer se niega a ser dócil mientras le quede un recuerdo de horizonte."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-grito-indomable.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

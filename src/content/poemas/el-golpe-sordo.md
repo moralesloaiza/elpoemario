@@ -2,6 +2,7 @@
 titulo: "El golpe sordo"
 resumen: "«El golpe sordo», de María Calcaño («Alas fatales», 1935): una mujer quiere ver llegar su muerte de frente, sin consuelo ni ayuda de nadie."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-el-golpe-sordo.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

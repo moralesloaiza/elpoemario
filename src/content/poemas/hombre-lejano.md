@@ -2,6 +2,7 @@
 titulo: "Hombre lejano"
 resumen: "«Hombre lejano», de María Calcaño («Alas fatales», 1935): del hombre que se fue queda el sabor de un beso, que vuelve al caer la noche."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-hombre-lejano.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

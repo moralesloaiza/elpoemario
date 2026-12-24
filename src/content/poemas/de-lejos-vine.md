@@ -2,6 +2,7 @@
 titulo: "De lejos vine"
 resumen: "«De lejos vine», de María Calcaño («Canciones que oyeron mis últimas muñecas», 1956): una mujer llega de lejos para encontrarse con un hombre, y él la mira sin verla."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-de-lejos-vine.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

@@ -2,6 +2,7 @@
 titulo: "La suave ternura"
 resumen: "«La suave ternura», de María Calcaño («Alas fatales», 1935): una mujer se adorna con rosas y llama a quien ama, sin saber si su canción le llega."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-la-suave-ternura.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

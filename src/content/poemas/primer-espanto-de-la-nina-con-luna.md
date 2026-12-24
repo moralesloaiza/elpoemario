@@ -2,6 +2,7 @@
 titulo: "Primer espanto de la niña con luna"
 resumen: "«Primer espanto de la niña con luna», de María Calcaño («Entre la luna y los hombres», 1961): una niña descubre que empieza a ser mujer, entre el llanto, el miedo y el asombro."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-primer-espanto-de-la-nina-con-luna.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia

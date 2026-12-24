@@ -2,6 +2,7 @@
 titulo: "Madrugada"
 resumen: "«Madrugada», de María Calcaño («Alas fatales», 1935): una mujer deja el lecho antes del amanecer y recibe en el patio, medio desnuda, la luz de la aurora."
 fecha: 2026-12-23
+ilustracion: ../../assets/uploads/poema-madrugada.png
 borrador: false
 tipo: verso-libre
 movimiento: vanguardia
