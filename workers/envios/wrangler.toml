@@ -20,10 +20,10 @@ routes = [
 name = "CORREO"
 
 # Correos de lectores pendientes de aviso (se borran al avisar o a los 12 meses).
-# Sustituye el id por el del almacén KV creado en el panel.
+# Almacén «elpoemario-avisos».
 [[kv_namespaces]]
 binding = "AVISOS"
-id = "ID_DEL_ALMACEN_KV"
+id = "320a1019b49b4de5bf1ebca0602f094b"
 
 # Cada hora comprueba si se ha publicado alguna carta pendiente.
 [triggers]
