@@ -21,8 +21,14 @@ const home = await getPagina('home');
 // «Últimos poemas» y el pozo de la rotación semanal.
 const poemasPublicados = (await getCollection('poemas', ({ data }) => !data.borrador))
   .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
-// Latest non-draft poems, newest first, capped at 6.
-const ultimos = poemasPublicados.slice(0, 6);
+// Latest non-draft poems, newest first, at most one per author, capped at 6:
+// a large same-day batch by one author must not fill the whole list.
+const autoresVistos = new Set<string>();
+const ultimos = poemasPublicados.filter(({ data }) => {
+  if (autoresVistos.has(data.autor.id)) return false;
+  autoresVistos.add(data.autor.id);
+  return true;
+}).slice(0, 6);
 // Total para la cartela de archivo, en letras («Trescientos veintitrés poemas»),
 // calculado en cada compilación como en El Fabulario.
 const totalPoemas = poemasPublicados.length;
