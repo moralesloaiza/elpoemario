@@ -1,12 +1,12 @@
 ---
 titulo: Genoveva es un cisne
+autor: alejandro-de-morales-y-loaiza
+fecha: 2026-08-02
+fecha_actualizada: 2026-12-24
+borrador: false
 resumen: "Retrato de la amistad en clave de fábula: un cisne llamado Genoveva
   —viajera, serena, madre de un hijo mitad oso— y la voz de quien la contempla
   desde su propia aspereza y encuentra en sus alas el descanso del viaje."
-fecha: 2026-08-02
-fecha_actualizada: 2026-12-10
-ilustracion: ../../assets/uploads/poema-genoveva-es-un-cisne.png
-borrador: false
 tipo: cuarteto
 movimiento: contemporaneo
 temas:
@@ -15,10 +15,7 @@ motivos:
   - alas
   - corazon
   - viento
-autor: alejandro-de-morales-y-loaiza
-curador: Don Alejandro
-es_seudonimo: true
-nombre_real: Alejandro Morales Loaiza
+ilustracion: ../../assets/uploads/poema-genoveva-es-un-cisne.png
 nota_curador: >-
   Pensé en este poema a principios de julio de 2026, durante mi estada en
   Vancouver (Columbia Británica, Canadá), de visita en la casa de la gran
@@ -35,6 +32,9 @@ nota_curador: >-
   \
 
   La historia de Geny es larga y aún para mí es inacabada, porque parece ser un gran almacén de anécdotas y memorias. Estoy casi celoso de quienes formaron parte de su vida, porque tuvieron el privilegio de conocer de primera mano sus muchas vivencias.
+curador: Don Alejandro
+es_seudonimo: true
+nombre_real: Alejandro Morales Loaiza
 ---
 Genoveva es un cisne, que en la fresca mañana
 muy sutil se despierta, el pico bajo el ala;
@@ -74,12 +74,12 @@ con su corazón de oso y de cisne las plumas.
 Su príncipe adorado responde a nombre de hombre,
 la faz dulce y jovial, muy tierna la mirada;
 mas sueña con los bosques y la montaña helada,
-pues lleva un oso dentro, aunque humano se nombre.
-
-Genoveva es mi amiga, aunque soy diferente:
-su voz parece un silbo; la mía, aquel ladrido
-de un perro que en la noche vagó solo y herido;
-mas basta con su ala posada sobre mi frente.
+pues lleva un oso dentro, aunque humano se nombre.\
+\
+Genoveva es mi amiga, aunque soy diferente:\
+su voz parece un silbo; la mía, aquel ladrido\
+de un perro que en la noche vaga solo y herido;\
+y ella tierna me calma con su pico en mi frente.
 
 Genoveva es un cisne; su plata en mi pelaje
 quedó como memoria de su amistad serena;
