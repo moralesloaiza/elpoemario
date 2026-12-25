@@ -2,9 +2,9 @@
 titulo: Cuarenta poemas para complacer a nuestros lectores
 fecha: 2026-11-26
 fecha_actualizada: 2026-12-23
-resumen: Preguntamos en Instagram qué poema querían leer o escuchar nuestros
-  lectores. Aquí están los cuarenta que nos pidieron y que ya viven en El
-  Poemario, con el nombre de quien pidió cada uno.
+resumen: Preguntamos a nuestros lectores qué poema querían leer o escuchar.
+  Aquí están los cuarenta que nos pidieron y que ya viven en El Poemario, con el
+  nombre de quien pidió cada uno.
 ilustracion: ../../assets/uploads/entrada-cuarenta-poemas-para-complacer-a-nuestros-lectores.jpg
 borrador: false
 curador: Don Alejandro
@@ -12,7 +12,7 @@ es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 tipo: bitacora
 ---
-En noviembre preguntamos en Instagram: «¿Qué poema quisieras leer o escuchar?». Muchos usuarios respondieron en los comentarios de los Reels, por mensaje directo y en el canal de difusión. De aquella lista, cuarenta poemas ya están en El Poemario. Los dejamos aquí, ordenados por país, con el nombre de quien los pidió.
+En noviembre preguntamos a nuestros lectores: «¿Qué poema quisieras leer o escuchar?». Muchos respondieron. De aquella lista, cuarenta poemas ya están en El Poemario. Los dejamos aquí, ordenados por país, con el nombre de quien los pidió.
 
 ## Venezuela
 
@@ -112,4 +112,4 @@ En noviembre preguntamos en Instagram: «¿Qué poema quisieras leer o escuchar?
 
 - - -
 
-**¿Falta el tuyo?** Seguimos buscando algunos. Si quieres un poema que no está en El Poemario, déjalo en los comentarios de cualquier Reel de [@elpoemario.oficial](https://www.instagram.com/elpoemario.oficial/), escríbenos por mensaje directo o en el canal de difusión. Con el título y el autor, si los recuerdas, lo encontraremos antes.
+**¿Falta el tuyo?** Seguimos buscando algunos. Si quieres un poema que no está en El Poemario, [escríbenos](https://elpoemario.com/correspondencia/). Con el título y el autor, si los recuerdas, lo encontraremos antes.
