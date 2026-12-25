@@ -35,8 +35,8 @@ export const PUBLISHER = {
   name: 'El Poemario',
   url: SITE_ORIGIN,
   logo: `${SITE_ORIGIN}/logo.svg`,
-  // Perfiles oficiales (mismo valor que INSTAGRAM_URL en consts.ts).
-  sameAs: ['https://www.instagram.com/elpoemario.oficial/'],
+  // Perfiles oficiales (mismo valor que SPOTIFY_SHOW_URL en consts.ts).
+  sameAs: ['https://open.spotify.com/show/033mtWcyHN6Z3STTh0xL0m'],
 } as const;
 
 // Resolve an absolute URL from a path using the configured site URL.

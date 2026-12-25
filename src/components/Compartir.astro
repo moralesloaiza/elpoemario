@@ -7,7 +7,7 @@
 //  · Botón nativo + Copiar enlace: necesitan JS. El botón nativo
 //    (navigator.share) solo se muestra si el dispositivo lo soporta —en móvil
 //    abre la bandeja del sistema, que es la ÚNICA vía honesta de compartir a
-//    Instagram y TikTok (no tienen «intent» web de publicación).
+//    las aplicaciones sin «intent» web de publicación, como TikTok.
 //
 // Los nodos existen todos en el HTML; el script solo alterna visibilidad y
 // engancha manejadores. No crea nodos con estilo (evita el gotcha de los
@@ -73,7 +73,7 @@ const urlCorreo = `mailto:?subject=${enc(`${titulo} — ${autor}`)}&body=${enc(
 
   <ul class="compartir-lista" role="list">
     {/* Compartir nativo (bandeja del SO): oculto hasta que el JS confirme
-        soporte. En móvil abre IG, TikTok, WhatsApp… todo lo instalado. */}
+        soporte. En móvil abre TikTok, WhatsApp… todo lo instalado. */}
     <li>
       <button
         type="button"
