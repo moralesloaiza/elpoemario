@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import JsonLd from '../components/JsonLd.astro';
 import HeroInmersivo from '../components/HeroInmersivo.astro';
 import FilaPoema from '../components/FilaPoema.astro';
-import { FOCO_RETRATO, SITE_TITLE, SPOTIFY_SHOW_URL, INSTAGRAM_URL } from '../consts';
+import { FOCO_RETRATO, SITE_TITLE, SPOTIFY_SHOW_URL } from '../consts';
 import { getPagina } from '../utils/paginas';
 import { buildWebSiteJsonLd } from '../utils/jsonld';
 import { poemaDeLaSemana } from '../utils/poemaSemanal';
@@ -255,9 +255,6 @@ const tieneVersos = Array.isArray(destacado.versos) && destacado.versos.length >
       <div class="podcast-botones">
         <a class="podcast-boton" href={SPOTIFY_SHOW_URL} target="_blank" rel="noopener">
           {home.data.podcast_cta}
-        </a>
-        <a class="podcast-boton" href={INSTAGRAM_URL} target="_blank" rel="noopener">
-          Seguir en Instagram
         </a>
       </div>
     </div>
