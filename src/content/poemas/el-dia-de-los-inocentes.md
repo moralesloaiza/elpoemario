@@ -1,7 +1,7 @@
 ---
 titulo: El día de los Inocentes contado por uno de ellos
 resumen: "«El día de los Inocentes contado por uno de ellos», de Aquiles Nazoa: la huida a Egipto en clave criolla, con un san José soñoliento, una Virgen que protesta y un burro que paga el viaje."
-fecha: 2026-12-28
+fecha: 2026-12-26
 ilustracion: ../../assets/uploads/poema-el-dia-de-los-inocentes.png
 borrador: false
 tipo: redondilla
