@@ -2,7 +2,9 @@
 titulo: Nuestro breve paso por Instagram
 resumen: "En menos de tres semanas, miles de personas se acercaron a la poesía en nuestra cuenta de Instagram. Después, la cuenta fue inhabilitada sin una explicación concreta. Esto es lo que ocurrió."
 fecha: 2026-12-25
+fecha_actualizada: 2026-12-26
 ilustracion: ../../assets/uploads/entrada-nuestro-breve-paso-por-instagram.png
+spotify_url: https://open.spotify.com/episode/3MzGZuQZDETJ8UGtRRNiPO
 borrador: false
 curador: Don Alejandro
 es_seudonimo: true
