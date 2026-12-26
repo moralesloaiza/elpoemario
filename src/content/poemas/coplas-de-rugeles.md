@@ -2,6 +2,7 @@
 titulo: Coplas
 resumen: "Tres coplas de Manuel Felipe Rugeles: el hombre que se entrega a su montaña, el pueblo con un árbol a la entrada y otro a la salida, y el corazón viejo que aún puede servir."
 fecha: 2026-12-26
+ilustracion: ../../assets/uploads/poema-coplas-de-rugeles.png
 borrador: false
 tipo: copla
 movimiento: contemporaneo
