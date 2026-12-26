@@ -2,6 +2,8 @@
 titulo: Elegía a la dulcera de Sociedad
 resumen: "«Elegía a la dulcera de Sociedad», de Aquiles Nazoa: el poeta pregunta qué fue de la vendedora trinitaria que endulzaba una esquina del centro de Caracas."
 fecha: 2026-12-26
+ilustracion: ../../assets/uploads/poema-elegia-a-la-dulcera-de-sociedad.png
+foco: 0
 borrador: false
 tipo: elegia
 movimiento: contemporaneo

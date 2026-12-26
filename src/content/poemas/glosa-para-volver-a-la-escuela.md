@@ -2,6 +2,7 @@
 titulo: Glosa para volver a la escuela
 resumen: "«Glosa para volver a la escuela», de Aquiles Nazoa: con el año escolar que empieza, un hombre cerca de la vejez recuerda su escuela y le pide el último lugar en el salón."
 fecha: 2026-12-26
+ilustracion: ../../assets/uploads/poema-glosa-para-volver-a-la-escuela.png
 borrador: false
 tipo: glosa
 movimiento: contemporaneo
