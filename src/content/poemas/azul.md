@@ -31,14 +31,14 @@ hacia la cual mi pensamiento vuela,
 bajo la paz azul de la mañana,
 ¡color que tantas cosas me revela!
 
-Azul que del azul cielo emana,
+Azul que del azul del cielo emana,
 y azul de este gran mar que me consuela,
 mientras diviso en él la ilusión vana
 de la visión del ala de una vela.
 
 Azul de los paisajes abrileños,
-triste azul de los líricos ensueños,
-que no calman los íntimos hastíos.
+triste azul de mis líricos ensueños,
+que me calma los íntimos hastíos.
 
 Sólo me angustias cuando sufro antojos
 de besar el azul de aquellos ojos
