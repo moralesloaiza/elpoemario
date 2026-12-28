@@ -51,7 +51,7 @@ y la quiso ir a coger.
 La quería para hacerla
 decorar un prendedor,
 con un verso y una perla,
-una pluma y una flor.
+y una pluma y una flor.
 
 Las princesas primorosas
 se parecen mucho a ti.
@@ -113,7 +113,7 @@ y luego hace desfilar
 cuatrocientos elefantes
 a la orilla de la mar.
 
-La princesa está bella,
+La princesita está bella,
 pues ya tiene el prendedor,
 en que lucen, con la estrella,
 verso, perla, pluma y flor.

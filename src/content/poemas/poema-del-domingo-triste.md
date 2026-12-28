@@ -28,13 +28,13 @@ nombre_real: Alejandro Morales Loaiza
 Este domingo triste pienso en ti dulcemente
 y mi vieja mentira de olvido, ya no miente.
 
-La soledad, a veces, es peor castigo...
+La soledad, a veces, es el peor castigo...
 Pero, ¡qué alegre todo, si estuvieras conmigo!
 
 Entonces no querría mirar las nubes grises,
 formando extraños mapas de imposibles países;
 y el monótono ruido del agua no sería
-el motivo secreto de mi melancolía.
+un motivo secreto de mi melancolía.
 
 Este domingo triste nace de algo que es mío,
 que quizás es tu ausencia y quizás es mi hastío,
