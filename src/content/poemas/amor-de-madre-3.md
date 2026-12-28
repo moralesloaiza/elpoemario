@@ -87,7 +87,7 @@ de su impuro amor maldito.
 Dormida la madre estaba
 en pobre y triste aposento,
 todavía brillaba una oración
-en su aliento,quizás si esta soñaba
+en su aliento,quizás si hasta soñaba
 la buena y santa mujer
 con el hijo que venía;
 débil luz derramaba una lamparilla,

@@ -45,7 +45,7 @@ blanca cera y dulce miel.
 
 Anoche cuando dormía
 soñé, ¡bendita ilusión!,
-que un sol ardiente lucía
+que un ardiente sol lucía
 dentro de mi corazón.
 Era ardiente porque daba
 calores de rojo hogar,

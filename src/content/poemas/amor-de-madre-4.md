@@ -30,7 +30,7 @@ Mas pide mayor ofrenda
 Que los diamantes y el oro.
 
 —Pues darás cuanto me cuadre,
-Cumplido mi anhelo sea;
+Cumplido mi deseo sea;
 Quiero, de amor en presea,
 El corazón de tu madre.
 
@@ -45,6 +45,6 @@ Y arranca del santo pecho
 De su madre el corazón.
 
 Mas ya en el umbral sombrío
-De su amada cruel, cayó;
+De su amante cruel, cayó;
 Y aquel corazón gritó:
 « ¿Te has hecho daño, hijo mío? »
