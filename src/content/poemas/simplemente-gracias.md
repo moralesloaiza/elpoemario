@@ -2,8 +2,6 @@
 titulo: Simplemente gracias
 resumen: "«Simplemente gracias», de José Julio Brossa (ByBrossa): gratitud, todavía con enfado, por los momentos de una historia compartida."
 fecha: 2026-12-29
-ilustracion: ../../assets/uploads/poema-golpe-jose-julio-brossa.jpg
-foco: 30
 borrador: false
 tipo: verso-libre
 movimiento: contemporaneo
@@ -20,10 +18,6 @@ es_seudonimo: true
 nombre_real: Alejandro Morales Loaiza
 nota_curador: |-
   De *Coplas de rojo y negro. Quejíos de amor* (Editorial Poesía eres tú, 2026, ISBN 979-13-87806-35-4), pág. 66. Publicado con autorización del autor.
-
-  ![Golpe, ilustración de José Julio Brossa (ByBrossa)](../../assets/uploads/golpe-jose-julio-brossa.jpg)
-
-  Ilustración: Golpe · José Julio Brossa (ByBrossa).
 ---
 Simplemente gracias
 por las manos en la mejilla,
