@@ -2,7 +2,7 @@
 titulo: El tabaco
 autor: anonimo
 fecha: 2025-02-17
-fecha_actualizada: 2026-12-13
+fecha_actualizada: 2026-12-29
 borrador: false
 resumen: "Poema festivo anónimo en pareados: Ursulina prohíbe a Paco fumar y
   descubre, tras la boda, que el tabaco era el secreto de su ardor."
@@ -139,4 +139,4 @@ poniendo al hablar mucho sentimiento:
 —No creas, esposa, que pueda el tabaco
 surtirme el efecto, lo mismo que a Paco.
 El ánimo mío ya no hay quien lo suba,
-¡ni fumando entera esa isla de Cuba!
+¡ni fumando entera la isla de Cuba!
