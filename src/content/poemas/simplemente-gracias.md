@@ -2,6 +2,7 @@
 titulo: Simplemente gracias
 resumen: "«Simplemente gracias», de José Julio Brossa (ByBrossa): gratitud, todavía con enfado, por los momentos de una historia compartida."
 fecha: 2026-12-29
+ilustracion: ../../assets/uploads/poema-simplemente-gracias.png
 borrador: false
 tipo: verso-libre
 movimiento: contemporaneo

@@ -2,6 +2,7 @@
 titulo: No tenerte
 resumen: "«No tenerte», de José Julio Brossa (ByBrossa): la ausencia de alguien, vista como el color que falta para completar un cuadro."
 fecha: 2026-12-29
+ilustracion: ../../assets/uploads/poema-no-tenerte.png
 borrador: false
 tipo: verso-libre
 movimiento: contemporaneo
