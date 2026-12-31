@@ -6,7 +6,7 @@ descripcion: Cómo trata El Poemario los datos personales de quienes nos leen, n
 ---
 *El Poemario* es una antología de poesía sin publicidad ni cuentas de usuario. Tratamos muy pocos datos personales, y solo para lo que se explica aquí.
 
-*Última actualización: 24 de diciembre de 2026.*
+*Última actualización: 31 de diciembre de 2026.*
 
 ## Quién es el responsable
 
@@ -59,7 +59,7 @@ Estas empresas pueden tratar los datos fuera de tu país, incluido Estados Unido
 
 ## Almacenamiento en tu navegador
 
-El sitio guarda en tu navegador, sin enviarlas a ningún servidor, algunas preferencias: el tema claro u oscuro, el estado de la guía del Taller y, si usas el panel editorial, tu sesión. Puedes borrarlas desde la configuración de tu navegador.
+El sitio guarda en tu navegador, sin enviarlas a ningún servidor, algunas preferencias: el tema claro u oscuro, el estado de la guía del Taller y, si usas el panel editorial, tu sesión. Puedes borrarlas desde la configuración de tu navegador. También guarda el poema que escribes en el Taller, para que no lo pierdas al cambiar de página; ese borrador se elimina al cerrar la pestaña.
 
 ## Tus derechos
 

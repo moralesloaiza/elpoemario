@@ -113,6 +113,18 @@ t('romance con asonancia', forma(
   'cuando canta la calandria\n' +
   'y responde el ruiseñor.'), (r) => /^Romance|^Copla/.test(r));
 
+console.log('\n— SONETO: VARIANTES —');
+t('ABAB ABAB CCD EED', forma(texto('azul.md')), 'Soneto');
+t('ABBA BAAB CCD EED', forma(texto('regreso-al-mar.md')), 'Soneto');
+// Soneto sintético ABAB CDCD EEF EFE, con blancos configurables.
+const FINALES = ['llama', 'villa', 'llama', 'villa', 'nada', 'vida', 'nada', 'vida', 'viento', 'viento', 'dueño', 'viento', 'dueño', 'viento'];
+const catorce = (cortes, finales = FINALES) => finales
+  .map((p, i) => `en la serena noche de mi ${p}` + (cortes.includes(i + 1) ? '\n' : '')).join('\n');
+for (const c of [[4, 8, 11], [4, 8], [8], [4, 8, 12], []]) t(`ABAB CDCD EEF EFE, blancos tras ${c.join(', ') || 'ninguno'}`, forma(catorce(c)), 'Soneto');
+t('blancos cada dos versos NO es soneto', forma(catorce([2, 4, 6, 8, 10, 12])), (r) => r !== 'Soneto');
+t('con un verso final suelto NO es soneto', forma(catorce([4, 8], [...FINALES.slice(0, 13), 'monte'])), (r) => r !== 'Soneto');
+t('tres serventesios (12 v.) NO son soneto', forma(catorce([4, 8], [...FINALES.slice(0, 8), 'viento', 'dueño', 'viento', 'dueño'])), '3 × serventesio');
+
 console.log('\n— SINALEFA CON «Y» —');
 // La «y» vale como vocal para la sinalefa en dos posiciones: como conjunción sola
 // (y‿a, y‿en, y‿hasta) y en final de palabra tras vocal (hay, muy, rey). Como
