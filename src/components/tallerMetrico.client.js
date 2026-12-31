@@ -593,7 +593,7 @@
     // ---- forma (ya detectada arriba) ----
     const formaSlug = formaToSlug(forma);
     const sForm = document.getElementById("s-form");
-    if (formaSlug) { sForm.innerHTML = '<a class="tm-forma-link" href="/tipos/' + formaSlug + '/">' + esc(forma) + '</a>'; sForm.classList.remove("is-empty"); }
+    if (formaSlug) { sForm.innerHTML = '<a class="tm-forma-link" href="/tipos/' + formaSlug + '/" target="_blank" rel="noopener" title="Ver la ficha en otra pestaña">' + esc(forma) + '</a>'; sForm.classList.remove("is-empty"); }
     else { sForm.textContent = vacio ? "por estimar" : forma; sForm.classList.toggle("is-empty", vacio); }
 
     // ---- manuscript ----
@@ -695,6 +695,7 @@
         const k = lineKey(a) + "|" + b;
         if (manualBreaks.has(k)) manualBreaks.delete(k); else manualBreaks.add(k);
         render();
+        guardarBorrador();
       });
     });
 
@@ -823,13 +824,30 @@
     return null;
   }
 
+  // SONETO: 14 endecasílabos. Con la octava clásica (ABBA ABBA) basta. Si no,
+  // cada cuarteto puede ser abrazado o cruzado y traer rimas propias (ABAB ABAB,
+  // ABAB CDCD, ABBA CDDC…); como esa octava ya no es inconfundible, se exige
+  // además que ningún verso final quede suelto y que los blancos caigan donde
+  // un soneto los admite: 4-4-3-3, 4-4-6, 8-6, 4-4-4-2 o todo seguido.
+  function esSoneto(active, stanzas, frac) {
+    if (active.length !== 14 || frac(11) < 0.7) return false;
+    if (schemeOf(active.slice(0, 8), "cons") === "abbaabba") return true;
+    const cuarteto = L => /^(abba|abab)$/.test(schemeOf(L, "cons"));
+    if (!cuarteto(active.slice(0, 4)) || !cuarteto(active.slice(4, 8))) return false;
+    const veces = {};
+    active.forEach(a => { veces[a.keys.cons] = (veces[a.keys.cons] || 0) + 1; });
+    if (active.slice(8).some(a => veces[a.keys.cons] < 2)) return false;
+    let fin = 0;
+    return stanzas.every(s => { fin += s.length; return [4, 8, 11, 12, 14].includes(fin); });
+  }
+
   function detectForm(active, stanzas) {
     const n = active.length;
     if (!n) return "—";
     const m = active.map(a => a.metric);
     const frac = x => active.filter(a => a.metric === x).length / n;
 
-    if (n === 14 && frac(11) >= 0.7 && schemeOf(active.slice(0, 8), "cons") === "abbaabba") return "Soneto";
+    if (esSoneto(active, stanzas, frac)) return "Soneto";
     const rom = romanceKind(active, frac);
     if (rom) return rom;
 
@@ -1169,8 +1187,29 @@
     });
   }
 
+  /* ---- borrador ----
+     El poema y las sinalefas cortadas se guardan en sessionStorage: sobreviven a
+     recargar, seguir un enlace o volver atrás, y se borran al cerrar la pestaña.
+     Nada sale del navegador. Con el editor vacío no se guarda nada. */
+  const BORRADOR_KEY = "taller:borrador";
+  function guardarBorrador() {
+    try {
+      if (editor.value.trim())
+        sessionStorage.setItem(BORRADOR_KEY, JSON.stringify({ texto: editor.value, cortes: [...manualBreaks] }));
+      else sessionStorage.removeItem(BORRADOR_KEY);
+    } catch { /* sin persistencia */ }
+  }
+  function recuperarBorrador() {
+    try {
+      const b = JSON.parse(sessionStorage.getItem(BORRADOR_KEY));
+      if (!b || typeof b.texto !== "string") return;
+      editor.value = b.texto;
+      if (Array.isArray(b.cortes)) b.cortes.forEach(k => manualBreaks.add(k));
+    } catch { /* sin borrador legible → queda la muestra */ }
+  }
+
   /* ---- eventos ---- */
-  editor.addEventListener("input", render);
+  editor.addEventListener("input", () => { render(); guardarBorrador(); });
   syllBtn.addEventListener("click", () => {
     showSyll = !showSyll;
     syllBtn.classList.toggle("on", showSyll);
@@ -1198,5 +1237,6 @@
 "se vuelva, mas tú y ello juntamente\n" +
 "en tierra, en humo, en polvo, en sombra, en nada.\n";
 
+  recuperarBorrador();
   render();
 })();
